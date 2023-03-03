@@ -290,4 +290,6 @@ En el terminal la caja se ve sin cortes:
 
 ![](https://github.com/Obijuan/Learn-python/raw/main/wiki/Image/2023-03-03-unicode-box1.png)  
 
+TODO: Cadenas literales concatenadas: "hola" "mundo"
 
+https://docs.python.org/3/tutorial/introduction.html
