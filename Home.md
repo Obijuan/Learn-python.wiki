@@ -140,4 +140,25 @@ Si se ejecuta de nuevo se reutiliza el terminal ya abierto (no se abre otro nuev
 
 ##### 3. An Informal Introduction to Python
 
+Algunos tipos básicos con:
 
+* `int`:  Número entero
+* `float`: Número en coma flotante
+* `bool`: Booleano
+* `str`: Cadenas
+
+La función `type` devuelve el tipo:
+
+```python
+In [11]: type(34)
+Out[11]: int
+
+In [12]: type(34.3)
+Out[12]: float
+
+In [13]: type(True)
+Out[13]: bool
+
+In [14]: type("hola")
+Out[14]: str
+```
