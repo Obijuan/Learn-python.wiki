@@ -162,3 +162,77 @@ Out[13]: bool
 In [14]: type("hola")
 Out[14]: str
 ```
+
+En las cadenas se usa el carácter `\` como escape, por ejemplo para mostrar comillas. Pero también es posible utilizar cadenas crudas (raw) en las que este carácter no se interpreta:
+
+```python
+In [1]: print('C:\some\name')
+C:\some
+ame
+In [2]: print(r'C:\some\name')
+C:\some\name
+```
+
+Con las 3 comillas `"""` se meten cadenas de texto incluyendo los saltos de línea
+
+```python
+#!/usr/bin/env python3
+
+BOX = """
++----------+
+|          |
++----------+
+"""
+
+print(BOX)
+print(BOX)
+```
+
+Esto es lo que se muestra al ejecutar:
+
+```
+$ ./01-string-menu.py 
+
++----------+
+|          |
++----------+
+
+
++----------+
+|          |
++----------+
+
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ 
+```
+
+Es posible eliminar los saltos de línea de alguna línea en particular (por ejemplo de la primera y de la última) usando el carácter '\' al final de la línea. Esto es muy útil, por ejemplo, para hacer que las dos cajas anteriores aparezcan unidas
+
+```python
+#!/usr/bin/env python3
+
+BOX = """\
++----------+
+|          |
++----------+\
+"""
+
+print(BOX)
+print(BOX)
+```
+Ahora obtenemos esto:
+
+```
+$ ./01-string-menu.py 
++----------+
+|          |
++----------+
++----------+
+|          |
++----------+
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ 
+```
+
+
+
