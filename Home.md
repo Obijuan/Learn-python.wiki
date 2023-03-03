@@ -285,3 +285,8 @@ $ ./02-box-unicode.py
 obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
 $ ```
 
+En el terminal la caja se ve sin cortes:
+
+![](https://github.com/Obijuan/Learn-python/raw/main/wiki/Image/2023-03-03-unicode-box1.png)  
+
+
