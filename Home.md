@@ -234,5 +234,54 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
 $ 
 ```
 
+Aprovecho este ejemplo para crear unas cajas usando caracteres UNICODE de cajas. Y ya puestos, voy a preguntarle esta información al CHatGPT
 
+```
+Pregunta: Dame información  sobre los caracteres unicode para dibujar cajas en la consola
+Respuesta: 
+¡Claro! Los caracteres Unicode que puedes utilizar para dibujar cajas en la consola dependen del conjunto de caracteres que soporta tu terminal. Sin embargo, aquí te proporcionaré algunos de los caracteres Unicode más comunes que se utilizan para dibujar cajas:
+
+    Caracteres de esquina:
+
+    ┌ U+250C : BOX DRAWINGS LIGHT DOWN AND RIGHT
+    ┐ U+2510 : BOX DRAWINGS LIGHT DOWN AND LEFT
+    └ U+2514 : BOX DRAWINGS LIGHT UP AND RIGHT
+    ┘ U+2518 : BOX DRAWINGS LIGHT UP AND LEFT
+
+    Caracteres de línea:
+
+    ─ U+2500 : BOX DRAWINGS LIGHT HORIZONTAL
+    │ U+2502 : BOX DRAWINGS LIGHT VERTICAL
+
+    Caracteres de intersección:
+
+    ├ U+251C : BOX DRAWINGS LIGHT VERTICAL AND RIGHT
+    ┤ U+2524 : BOX DRAWINGS LIGHT VERTICAL AND LEFT
+    ┬ U+252C : BOX DRAWINGS LIGHT DOWN AND HORIZONTAL
+    ┴ U+2534 : BOX DRAWINGS LIGHT UP AND HORIZONTAL
+    ┼ U+253C : BOX DRAWINGS LIGHT VERTICAL AND HORIZONTAL
+
+Ten en cuenta que la apariencia de estos caracteres puede variar según la fuente y el terminal que estés utilizando. Además, hay muchos otros caracteres Unicode que se pueden utilizar para dibujar cajas y otros símbolos gráficos.
+```
+
+Este es el ejemplo para imprimir la caja:
+
+```
+#!/usr/bin/env python3
+
+print("┌─────────┐")
+print("│         │")
+print("└─────────┘")
+
+```
+
+Al ejecutarlo se obtiene esto:
+
+```
+$ ./02-box-unicode.py 
+┌─────────┐
+│         │
+└─────────┘
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ ```
 
