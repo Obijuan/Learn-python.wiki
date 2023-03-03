@@ -77,4 +77,64 @@ Todo esto funciona, por supuesto, con el `ipython3` (mismos parámetros)
 
 Por defecto los ficheros en python se tratan con condificacion UTF-8. Esto nos permite usar los caracteres extendidos en el código, así como emoticonos 🙂️
 
+Los ejemplos que haga relacionados con este tutorial los voy a guardar en la carpeta `Examples/Python-tutorial`, organizados por capítulo. 
+
+Este es el primer ejemplo, del capítulo 2:  `01-shebang.py`
+
+```python
+#!/usr/bin/env python3
+
+print("Hola🙂️")
+```
+
+Es un hola mundo pero que incluye en la primera línea el intérprete de python. De esta forma podemos convertir directamente el archivo a ejecutable y lanzarlo desde la consola:
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-2
+$ ./01-shebang.py 
+Hola🙂️
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-2
+$ 
+```
+
+Todos los ejemplos los voy a desarrollar con VS-code. Tengo instalada la extensión de python de `intellisense` (que es la oficial). Para poder depurar y ejecutar los programas hay que crear el fichero `launch.json` dentro de la carpeta `.vscode`. Esta es la pinta que tiene:
+
+(Es un fichero JSON con comentarios)
+
+```json
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Current File",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
+```
+
+Esto hace que por defecto se ejecute el programa usando el terminal intergrado del visual. Al ejecutarlo desde el visual (desde la parte de `Run and Debug`), se abre el terminal interno y aparece esto:
+
+```
+obijuan@Hoth:~/Develop/Learn-python
+$  /usr/bin/env /bin/python3 /home/obijuan/.vscode/extensions/ms-python.python-2023.4.0/pythonFiles/lib/python/debugpy/adapter/../../debugpy/launcher 45021 -- /home/obijuan/Develop/Learn-python/Examples/Python-tutorial/Capitulo-2/01-shebang.py 
+Hola🙂️
+obijuan@Hoth:~/Develop/Learn-python
+$ 
+```
+
+Si se ejecuta de nuevo se reutiliza el terminal ya abierto (no se abre otro nuevo). También se puede hacer que se ejecute por defecto desde un terminal externo cambiando la propiedad `console` del fichero `launch.json`
+
+```json
+...
+"console": "externalTerminal",
+...
+```
 
