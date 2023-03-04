@@ -619,6 +619,29 @@ Y esto es lo que obtenemos:
 
 ![](https://github.com/Obijuan/Learn-python/raw/main/wiki/Image/2023-03-04-ansi-msg-text2.png)
 
+Vamos a preguntar a ChatGPT por los códigos de los colores más brillantes:
+
+* **PREGUNTA**
+
+> Muéstrame más códigos ANSI para el color del texto, pero que sean más brillantes
+
+* **RESPUESTA**
+
+> Claro, a continuación se muestran los códigos ANSI para los colores del texto más brillantes, disponibles en algunos terminales:
+
+```
+    \033[90m: texto gris claro
+    \033[91m: texto rojo claro
+    \033[92m: texto verde claro
+    \033[93m: texto amarillo claro
+    \033[94m: texto azul claro
+    \033[95m: texto magenta claro
+    \033[96m: texto cian claro
+    \033[97m: texto blanco brillante
+```
+
+> Al igual que los códigos ANSI anteriores, estos códigos se utilizan para establecer el color del texto correspondiente. Es importante tener en cuenta que estos códigos solo funcionarán si el terminal y el sistema operativo lo soportan. Además, no todos los terminales y sistemas operativos pueden mostrar estos colores de manera brillante o pueden mostrarlos de manera diferente.
+
 
 
 ### Tutorial python
