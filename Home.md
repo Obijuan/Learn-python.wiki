@@ -138,7 +138,7 @@ Si se ejecuta de nuevo se reutiliza el terminal ya abierto (no se abre otro nuev
 ...
 ```
 
-##### 3. An Informal Introduction to Python
+#### 3. An Informal Introduction to Python
 
 Algunos tipos básicos con:
 
@@ -163,7 +163,7 @@ In [14]: type("hola")
 Out[14]: str
 ```
 
-###### CADENAS
+##### CADENAS
 
 En las cadenas se usa el carácter `\` como escape, por ejemplo para mostrar comillas. Pero también es posible utilizar cadenas crudas (raw) en las que este carácter no se interpreta:
 
@@ -294,9 +294,9 @@ En el terminal la caja se ve sin cortes:
 
 ## 2023-03-04 (Marzo)  
 
-##### 3. An Informal Introduction to Python
+#### 3. An Informal Introduction to Python
 
-###### CADENAS
+##### CADENAS
 
 En python podemos colocar dos cadenas (literales) independientes, una a continuación de la otra. El intérprete nos las concatenará
 
@@ -507,4 +507,41 @@ En estos enlaces se puede encontrar más información sobre las cadenas:
 
     String literals that have embedded expressions
 
-###### LISTAS
+### ANSI
+
+Para imprimir colores en las consolas de texto utilizamos los códigos ANSI. Vamos a preguntarle a ChatGPG:
+
+* PREGUNTA:
+
+```
+Muéstrame los códigos ANSI para cambiar el color de los caracteres en la consola
+```
+
+* RESPUESTA:
+```
+Los códigos ANSI para cambiar el color de los caracteres en la consola dependen del sistema operativo y del lenguaje de programación que se esté utilizando. A continuación se muestran algunos ejemplos de códigos ANSI para cambiar el color de los caracteres en la consola utilizando Python en un sistema operativo Unix/Linux:
+```
+
+```python
+
+# Código ANSI para cambiar el color del texto a rojo
+print('\033[91m' + 'Texto rojo' + '\033[0m')
+
+# Código ANSI para cambiar el color del fondo a amarillo
+print('\033[43m' + 'Texto con fondo amarillo' + '\033[0m')
+
+# Código ANSI para cambiar el color del texto a verde y el fondo a azul
+print('\033[32;44m' + 'Texto verde con fondo azul' + '\033[0m')
+```
+
+```
+En estos ejemplos, \033 es el código de escape ANSI, seguido de uno o varios códigos numéricos separados por punto y coma. El código \033[0m se utiliza al final para volver al color predeterminado de la consola.
+
+Es importante tener en cuenta que no todos los sistemas operativos y terminales de consola admiten los códigos ANSI de la misma manera, por lo que es posible que estos 
+```
+
+### Tutorial python
+
+#### 3. An Informal Introduction to Python
+
+##### LISTAS
