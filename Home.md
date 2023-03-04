@@ -559,6 +559,30 @@ Y esto es lo que aparece al ejecutarse:
 
 ![](https://github.com/Obijuan/Learn-python/raw/main/wiki/Image/2023-03-04-ansi-msg-text1.png)  
 
+Le preguntamos a ChatGPT por un listado de los colores del fondo:
+
+* **PREGUNTA**:
+
+> Dame un listado de todos los códigos ANSI para el color del texto (pero no del fondo)
+
+* **RESPUESTA**:
+
+> A continuación se muestra un listado de todos los códigos ANSI para cambiar el color del texto en la consola:
+
+```
+    \033[30m: texto negro
+    \033[31m: texto rojo
+    \033[32m: texto verde
+    \033[33m: texto amarillo
+    \033[34m: texto azul
+    \033[35m: texto magenta
+    \033[36m: texto cian
+    \033[37m: texto blanco
+```
+
+> Cada uno de estos códigos se utiliza para establecer el color del texto correspondiente. Por ejemplo, si se desea cambiar el color del texto a azul, se puede utilizar el código \033[34m. Es importante tener en cuenta que, al igual que en el ejemplo anterior, se debe utilizar el código \033[0m al final para volver al color predeterminado de la consola.
+
+
 ### Tutorial python
 
 #### 3. An Informal Introduction to Python
