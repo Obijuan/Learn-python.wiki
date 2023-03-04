@@ -534,7 +534,7 @@ print('\033[32;44m' + 'Texto verde con fondo azul' + '\033[0m')
 
 > En estos ejemplos, \033 es el código de escape ANSI, seguido de uno o varios códigos numéricos separados por punto y coma. El código \033[0m se utiliza al final para volver al color predeterminado de la consola.
 
-> Es importante tener en cuenta que no todos los sistemas operativos y terminales de consola admiten los códigos ANSI de la misma manera, por lo que es posible que estos 
+> Es importante tener en cuenta que no todos los sistemas operativos y terminales de consola admiten los códigos ANSI de la misma manera, por lo que es posible que estos ejemplos no funcionen en todos los casos.
 
 ### Tutorial python
 
