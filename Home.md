@@ -290,6 +290,79 @@ En el terminal la caja se ve sin cortes:
 
 ![](https://github.com/Obijuan/Learn-python/raw/main/wiki/Image/2023-03-03-unicode-box1.png)  
 
-TODO: Cadenas literales concatenadas: "hola" "mundo"
+## 2023-03-04 (Marzo)  
 
-https://docs.python.org/3/tutorial/introduction.html
+##### 3. An Informal Introduction to Python
+
+En python podemos colocar dos cadenas (literales) independientes, una a continuación de la otra. El intérprete nos las concatenará
+
+```
+In [1]: "hola" "mundo"
+Out[1]: 'holamundo'
+```
+
+Esto es muy útil para separar líneas largas en otras más cortas, y para mejorar la legibilidad de los programas en general
+
+```python
+#!/usr/bin/env python3
+
+#-- Estos mensajes se imprimen en la misma línea
+print("-Mensaje 1-"
+      "-Mensaje 2-")
+```
+
+Y este es el resultado de la ejecución:
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ ./03-string-test.py 
+-Mensaje 1--Mensaje 2-
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ 
+```
+
+Sólo funciona con cadenas literales. Si queremos concatenar dos cadenas definidas en variables se utiliza el operandor `+`
+
+```
+In [5]: hola="hola"
+
+In [6]: mundo=" mundo"
+
+In [7]: print(hola + mundo)
+hola mundo
+
+In [8]: 
+```
+
+El operador de multiplicación `*` aplicado a cadenas nos permite repetirlas el número de veces indicado. Así, la operación 3 * 'A' genera la siguiente cadena: "AAA"
+
+```
+In [9]: print(3 * 'A')
+AAA
+```
+
+Este operador es **¡extremadamente útil!**. Con el podemos generar líneas horizontales muy fácilmente, de cualquier longitud
+
+```python
+#!/usr/bin/env python3
+
+#-- Anchura de la linea
+width = 20
+
+#-- Dibujar linea de la anchura indicada
+print("─" * width)
+```
+
+Este es el resultado
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ ./04-string-linea.py 
+────────────────────
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ 
+```
+
+
+
+
