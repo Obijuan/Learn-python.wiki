@@ -394,3 +394,101 @@ $ ./05-string-mensaje-lineas.py
 obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
 $ 
 ```
+
+Para el acceso a los caracteres individuales de la cadena se pueden usar índices positivos o negativos. Cuando se usan negativos, -1 se corresponde con el último carácter:
+
+```python
+In [20]: cad="012345"
+
+In [21]: cad[0]
+Out[21]: '0'
+
+In [22]: cad[5]
+Out[22]: '5'
+
+In [23]: cad[-1]
+Out[23]: '5'
+
+In [24]: cad[-2]
+Out[24]: '4'
+```
+
+También se pueden obtener fragmentos contiguos de caracteres (slices), indicando el índice inicial y el final (pero el final no se incluye). Si no se indica el inicial, se parte desde 0. Si no se indica el final, se parte toma el último
+
+```python
+In [1]: cad="012345"
+
+In [2]: cad[0:2]
+Out[2]: '01'
+
+In [3]: cad[1:3]
+Out[3]: '12'
+
+In [4]: cad[:3]
+Out[4]: '012'
+
+In [5]: cad[-2:]
+Out[5]: '45'
+
+In [6]:
+```
+El carácter correspondiente al índice final no se incluye en el slice para que se pueden hacer operacioens como estas:
+
+```python
+In [13]: cad="012345"
+
+In [14]: i=3
+
+In [15]: cad[:i] + cad[i:]
+Out[15]: '012345'
+
+In [16]: cad[:i] + "|" + cad[i:]
+Out[16]: '012|345'
+
+In [17]:
+```
+
+Es decir, que la cadena `cad[:i] + cad[i:]` sea siempre igual a la original
+
+**IMPORTANTE**: El uso del operador [a:b] NO GENERA UNA EXCEPCION si los índices están fuera de rango. Simplemente devolverá bien la cadena vacía o los caracteres contenidos en ese fragmento
+
+```python
+In [21]: cad="012345"
+
+In [22]: cad[4:10]
+Out[22]: '45'
+
+In [23]: cad[6:10]
+Out[23]: ''
+
+In [24]: 
+```
+
+**IMPORTANTE**: Las cadenas en python son inmutables (no se pueden modificar sus caracteres de manera aislada)
+
+```python
+In [26]: cad="012345"
+
+In [27]: cad[0]='A'
+---------------------------------------------------------------------------
+TypeError                                 Traceback (most recent call last)
+<ipython-input-27-c266e78be102> in <module>
+----> 1 cad[0]='A'
+
+TypeError: 'str' object does not support item assignment
+
+In [28]: 
+```
+
+Por ello, si para obtener una cadena modificada hay que generar una cadena nueva que copie los caracteres de la cadena origina
+
+la función `len` nos devuelve la longitud de la cadena (en número de caracteres)
+
+```python
+In [29]: cad="012345"
+
+In [30]: len(cad)
+Out[30]: 6
+```
+
+
