@@ -163,6 +163,8 @@ In [14]: type("hola")
 Out[14]: str
 ```
 
+###### CADENAS
+
 En las cadenas se usa el carácter `\` como escape, por ejemplo para mostrar comillas. Pero también es posible utilizar cadenas crudas (raw) en las que este carácter no se interpreta:
 
 ```python
@@ -293,6 +295,8 @@ En el terminal la caja se ve sin cortes:
 ## 2023-03-04 (Marzo)  
 
 ##### 3. An Informal Introduction to Python
+
+###### CADENAS
 
 En python podemos colocar dos cadenas (literales) independientes, una a continuación de la otra. El intérprete nos las concatenará
 
@@ -502,3 +506,5 @@ En estos enlaces se puede encontrar más información sobre las cadenas:
 [Formatted string literals](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)
 
     String literals that have embedded expressions
+
+###### LISTAS
