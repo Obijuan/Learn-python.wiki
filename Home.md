@@ -491,4 +491,14 @@ In [30]: len(cad)
 Out[30]: 6
 ```
 
+En estos enlaces se puede encontrar más información sobre las cadenas:
 
+[Text Sequence Type — str](https://docs.python.org/3/library/stdtypes.html#textseq)
+
+    Strings are examples of sequence types, and support the common operations supported by such types.
+[String Methods](https://docs.python.org/3/library/stdtypes.html#string-methods)
+
+    Strings support a large number of methods for basic transformations and searching.
+[Formatted string literals](https://docs.python.org/3/reference/lexical_analysis.html#f-strings)
+
+    String literals that have embedded expressions
