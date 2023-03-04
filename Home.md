@@ -536,6 +536,29 @@ print('\033[32;44m' + 'Texto verde con fondo azul' + '\033[0m')
 
 > Es importante tener en cuenta que no todos los sistemas operativos y terminales de consola admiten los códigos ANSI de la misma manera, por lo que es posible que estos ejemplos no funcionen en todos los casos.
 
+Este es un ejemplo hola mundo para imprimir un mensaje en rojo:
+
+```python
+#!/usr/bin/env python3
+
+#-- Definiciones ANSI para los colores
+RED = "\x1B[91m"  
+
+#------ Otros caracteres especiales
+#-- Volver al color por defecto
+DEFAULT = "\x1B[0m"
+
+#-- Imprimir mensaje en Rojo
+print(RED + "Mensaje en color rojo" + DEFAULT)
+
+#-- Imprimir mensaje normal
+print("Este es un mensaje normal...")
+```
+
+Y esto es lo que aparece al ejecutarse:
+
+![](https://github.com/Obijuan/Learn-python/raw/main/wiki/Image/2023-03-04-ansi-msg-text1.png)  
+
 ### Tutorial python
 
 #### 3. An Informal Introduction to Python
