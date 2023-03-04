@@ -363,6 +363,34 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
 $ 
 ```
 
+En este ejemplo se se imprime un mensaje entre dos líneas, y este mensaje se **indenta** usando el operandor `*` también:
 
+```python
+#!/usr/bin/env python3
 
+#-- Anchura de la linea
+width = 20
+MESSAGE = "MENU"
+INDENT = 3
 
+#-- Dibujar linea de la anchura indicada
+print("─" * width)
+
+#-- Imprimir el mensaje con indentado
+print (" " * INDENT + MESSAGE)
+
+#-- Dibujar linea inferior
+print("─" * width)
+```
+
+Este es el resultado:
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ ./05-string-mensaje-lineas.py 
+────────────────────
+   MENU
+────────────────────
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ 
+```
