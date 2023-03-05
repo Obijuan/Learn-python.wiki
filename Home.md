@@ -719,3 +719,133 @@ Algunos colores son iguales, como por ejemplo el gris (normal y claro) o el blan
 
 ##### LISTAS
 
+Seguimos a partir de aquí:
+
+https://docs.python.org/3/tutorial/introduction.html#lists
+
+Las listas son un tipo de secuencias. Se le pueden aplicar los operadores de las cadenas (que también son secuencias), como los fragmentos
+
+```python
+In [1]: l = [0,1,2,3,4,5,6]
+
+In [2]: l[-1]
+Out[2]: 6
+
+In [3]: l[0]
+Out[3]: 0
+
+In [4]: l[0:2]
+Out[4]: [0, 1]
+```
+
+Cuando se aplica `[]` para obtener fragmentos, estos fragmetnos son copias. Por ello, si queremos realizar una copia de una lista, usamos `[:]`
+
+
+```python
+In [1]: l1 = [0,2,3,4,5,6]
+
+In [2]: l2 = l1
+
+In [3]: l1, l2
+Out[3]: ([0, 2, 3, 4, 5, 6], [0, 2, 3, 4, 5, 6])
+
+In [4]: l2[0]='a'
+
+In [5]: l1, l2
+Out[5]: (['a', 2, 3, 4, 5, 6], ['a', 2, 3, 4, 5, 6])
+
+In [6]: l3 = l1[:]
+
+In [7]: l1,l2,l3
+Out[7]: (['a', 2, 3, 4, 5, 6], ['a', 2, 3, 4, 5, 6], ['a', 2, 3, 4, 5, 6])
+
+In [8]: l3[0]='f'
+
+In [9]: l1,l2,l3
+Out[9]: (['a', 2, 3, 4, 5, 6], ['a', 2, 3, 4, 5, 6], ['f', 2, 3, 4, 5, 6])
+```
+
+Operación de contenación con `+`:
+
+```
+In [1]: l = [0,1] + [2,3,4]
+
+In [2]: l
+Out[2]: [0, 1, 2, 3, 4]
+```
+
+Las listas son mutables (a diferencia de las cadenas). Se pueden cambiar sus elementos. Y además se pueden cambiar usando fragmentos:
+
+```python
+In [1]: l = ['a', 'b', 'c', 'd']
+
+In [2]: l[1:3]=['B', 'C']
+
+In [3]: l
+Out[3]: ['a', 'B', 'C', 'd']
+
+In [4]: l[1:3]=[]
+
+In [5]: l
+Out[5]: ['a', 'd']
+```
+
+La función `len()` también se usa
+
+```python
+In [1]:  l = ['a', 'b', 'c', 'd']
+
+In [2]: len(l)
+Out[2]: 4
+```
+
+Este es el ejemplo para calcular fibonacci:
+
+```python
+#!/usr/bin/env python3
+
+a, b = 0, 1
+while a < 10:
+    print(a)
+    a, b = b, a+b
+```
+
+El resultado de la ejecución es este:
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ ./06-fibonacci.py 
+0
+1
+1
+2
+3
+5
+8
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ 
+```
+
+Para hacer que los números salgan en horizontal, utilizando como separador por ejemplo una coma `,`, usamos el parámetro `end` de la función print()
+
+```python
+#!/usr/bin/env python3
+
+a, b = 0, 1
+while a < 10:
+    print(a, end=",")
+    a, b = b, a+b
+
+print()
+```
+
+Y esta es la nueva salida:
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ ./07-fibonacci-2.py 
+0,1,1,2,3,5,8,
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
+$ 
+```
+
