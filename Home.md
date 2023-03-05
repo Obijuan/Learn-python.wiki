@@ -849,3 +849,46 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-03
 $ 
 ```
 
+#### 4. More Control Flow Tools
+
+La función `input()` devuelve la cadena introducida por el usuario
+
+```python
+#!/usr/bin/env python3
+
+cad = input("Introduzca una cadena: ") 
+print("Has escrito: " + cad)
+```
+
+Este es el resultado:
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./01-input-string.py 
+Introduzca una cadena: hola
+Has escrito: hola
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$
+```
+
+Para leer números convertimos la cadena devuelva por `input()` a entero, usando `int()`
+
+```python
+#!/usr/bin/env python3
+
+num = int(input("Introduzca un número: "))
+print("El número es: " + str(num))
+
+```
+
+Lo probamos: 
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./02-input-int.py 
+Introduzca un número: 73
+El número es: 73
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ 
+```
+
