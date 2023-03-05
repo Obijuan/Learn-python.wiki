@@ -711,8 +711,11 @@ Este es el resultado:
 
 Algunos colores son iguales, como por ejemplo el gris (normal y claro) o el blanco
 
+## 2023-03-03 (Marzo)  
+
 ### Tutorial python
 
 #### 3. An Informal Introduction to Python
 
 ##### LISTAS
+
