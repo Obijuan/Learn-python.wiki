@@ -992,6 +992,73 @@ $
 
 ##### La función range()
 
+Esta función nos permite iterar por números enteros
+
+```python
+#!/usr/bin/env python3
+
+for i in range(10):
+    print(i)
+```
+
+Resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./06-range.py 
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$
+```
+
+En la función range() también se puede indicar el comienzo, el fin y el incremento:
+
+```python
+In [1]: list(range(5,10))
+Out[1]: [5, 6, 7, 8, 9]
+
+In [2]: list(range(0,10,3))
+Out[2]: [0, 3, 6, 9]
+
+In [3]: list(range(-10,-100,-30))
+Out[3]: [-10, -40, -70]
+```
+
+Para iterar por los índices se puede hacer así:
+
+```python
+#!/usr/bin/env python3
+
+a = ["Obijuan", "Darth Vader", "Yoda", "Han Solo"]
+
+#-- Recorrer la lista usando los índices
+for i in range(len(a)):
+    print(i, a[i])
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./07-range2.py 
+0 Obijuan
+1 Darth Vader
+2 Yoda
+3 Han Solo
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$
+```
+
+
 
 ## TODO
 
