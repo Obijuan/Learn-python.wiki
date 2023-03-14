@@ -897,6 +897,102 @@ $
 
 #### 4. More Control Flow Tools
 
+##### Sentencia if
+
+```python
+#!/usr/bin/env python3
+
+num = int(input("Introduce un número: "))
+
+if num < 0:
+    print("Número negativo")
+elif num == 0:
+    print("Es 0")
+else:
+    print("Número positivo")
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./03-input-num.py 
+Introduce un número: -5
+Número negativo
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$
+```
+
+##### Sentencia for
+
+```python
+#!/usr/bin/env python3
+
+words = ["hola", "probando", "1234567890"]
+
+for w in words:
+    print(w, len(w))
+```
+
+Resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./04-for-1.py 
+hola 4
+probando 8
+1234567890 10
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$
+```
+
+Cuando se modifica una colección a la vez que se está modificando suele dar problemas. Por eso es mejor iterar sobre una copia de la colección (o crear una nueva):
+
+```python
+#!/usr/bin/env python3
+
+#-- Crear una coleccion simple
+users = {
+    "Obijuan": "activo",
+    "Dark vader": "inactivo",
+    "Yoda": "activo",
+    "luke skywalker": "inactivo"
+}
+
+#-- Eliminar los usuarios inactivos
+
+#-- Estrategia 1: Iterar sobre una copia, 
+#-- borrar de la colección original
+#-- users.copy() es una copia
+for user, estado in users.copy().items():
+    if estado == "inactivo":
+        del users[user]
+
+print(users)
+
+#-- Estrategia 2: Crear una lista nueva
+user_activos = {}
+for user, estado in users.items():
+    if estado == "activo":
+        user_activos[user] = estado
+
+print(user_activos)
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./05-for-copy.py 
+{'Obijuan': 'activo', 'Yoda': 'activo'}
+{'Obijuan': 'activo', 'Yoda': 'activo'}
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ 
+```
+
+##### La función range()
+
+
 ## TODO
 
 https://docs.python.org/3/tutorial/controlflow.html
