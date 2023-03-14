@@ -1058,8 +1058,15 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $
 ```
 
+La función `sum()` toma como argumeto un iterable y realiza la suma
+
+```python
+In [1]: sum(range(4))
+Out[1]: 6
+```
+
+##### 4.4. break y continue
+
+https://docs.python.org/3/tutorial/controlflow.html#break-and-continue-statements-and-else-clauses-on-loops
 
 
-## TODO
-
-https://docs.python.org/3/tutorial/controlflow.html
