@@ -1112,5 +1112,40 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $
 ```
 
+Con `continue` se evalúa la siguiente iteración
 
+```python
+#!/usr/bin/env python3
+
+#-- Catalogar los números del 2 al 10
+#-- entre pares e impares
+for n in range(2,10):
+
+    #-- Divisible entre 2: par
+    if n % 2 == 0:
+        print(n, "es par")
+
+        #-- Pasar a la siguiente iteración
+        continue
+
+    #-- Es impar
+    print(n, "es Impar")
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./09-continue.py 
+2 es par
+3 es Impar
+4 es par
+5 es Impar
+6 es par
+7 es Impar
+8 es par
+9 es Impar
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$
+```
 
