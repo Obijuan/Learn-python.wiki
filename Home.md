@@ -1097,7 +1097,7 @@ for n in range(2, 10):
 
 Este es el resultado:
 
-```
+```bash
 obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $ ./08-break-else.py 
 2 is a prime number
