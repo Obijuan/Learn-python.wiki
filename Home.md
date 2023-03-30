@@ -1073,5 +1073,44 @@ Out[1]: 6
 
 ##### 4.4. break y continue
 
-https://docs.python.org/3/tutorial/controlflow.html#break-and-continue-statements-and-else-clauses-on-loops
+El break sale del bucle. Si no se ejecuta ningún break se ejecuta lo que hay en el `else` tras el for. Este ejemplo calcula la divisibilidad. Si termina el bucle interior sin break, significa que no hay divisor, por lo que es primero (se ejecuta lo que hay en el `else`)
+
+```python
+#!/usr/bin/env python3
+
+#-- Calcular la divisibilidad de los numeros entre 2 y 10
+for n in range(2, 10):
+
+    #-- Dividir n entro todos los numeros inferiores a n
+    for x in range(2, n):
+
+        #-- Numero divisible
+        if n % x == 0:
+            print(n, 'equals', x, '*', n//x)
+            break
+
+    #-- No es divisible
+    else:
+        # loop fell through without finding a factor
+        print(n, 'is a prime number')
+```
+
+Este es el resultado:
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./08-break-else.py 
+2 is a prime number
+3 is a prime number
+4 equals 2 * 2
+5 is a prime number
+6 equals 2 * 3
+7 is a prime number
+8 equals 2 * 4
+9 equals 3 * 3
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$
+```
+
+
 
