@@ -1160,4 +1160,52 @@ Esperar a que se apriete Ctrl-C:
 while True:
     pass
 ```
+##### 4.6. Match
+
+El `match` es similar al case, pero un poco más avanzado
+
+```python
+#!/usr/bin/env python3
+
+print("1.- Opcion 1")
+print("2.- Opcion 2")
+print("3.- Terminar")
+
+while True:
+    op = int(input("Elige opcion: "))
+
+    match(op):
+        case 1: 
+            print("Opción 1")
+        case 2:
+            print("Opción 2")
+        case 3:
+            print("Terminar")
+            break
+        case _:
+            print("Opción inválida")
+```
+
+Este es el resultado al ejecutar:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./11-match.py 
+1.- Opcion 1
+2.- Opcion 2
+3.- Terminar
+Elige opcion: 1
+Opción 1
+Elige opcion: 2
+Opción 2
+Elige opcion: 5
+Opción inválida
+Elige opcion: 2
+Opción 2
+Elige opcion: 3
+Terminar
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ 
+```
+
 
