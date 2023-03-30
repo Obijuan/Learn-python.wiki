@@ -1245,3 +1245,71 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $
 ```
 
+##### 4.7. Funciones
+
+En la definición de las funciones se pueden establecer opcionalmente el tipo de parámetro, para que sea más fácil detectar errores
+
+```python
+#!/usr/bin/env python3
+
+#-- Imprimir los numeros de fibonacci hasta el número n
+def fibo(n: int):
+    a,b = 0,1
+
+    while b < n:
+        print(b, end=" ")
+        a,b = b, a+b
+
+#-- Llamar a la funcion
+fibo(100)
+```
+
+Este es el resultao de la ejecución:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./13-func-fibonacci.py 
+1 1 2 3 5 8 13 21 34 55 89 
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$
+```
+
+Las funciones deuelve valores con `return`:
+
+```python
+#!/usr/bin/env python3
+
+
+#-- Imprimir los numeros de fibonacci hasta el número n
+def fibo(n: int) -> list:
+    """Lista con los numeros de fibonacci hasta el numero n"""
+    a,b = 0,1
+
+    #- Lista donde almacenar la lista de fibonacci
+    result = []
+
+    while b < n:
+        #-- Añadir elemento a la lista
+        result.append(b)
+        
+        #-- Actualizar termino de fibonacci
+        a,b = b, a+b
+
+    #-- Devolver la lista
+    return result
+
+
+#-- Llamar a la funcion
+l=fibo(100)
+print("Lista de fibonacci: ", l)
+```
+
+Esta es la ejecución:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./14-func-fibonacci-2.py 
+Lista de fibonacci:  [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ 
+```
