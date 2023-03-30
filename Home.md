@@ -1313,3 +1313,7 @@ Lista de fibonacci:  [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]
 obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $ 
 ```
+
+##### 4.8. más sobre funciones
+
+https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions
