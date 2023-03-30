@@ -1314,6 +1314,6 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $ 
 ```
 
-##### 4.8. más sobre funciones
+##### 4.8. Más sobre funciones
 
 https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions
