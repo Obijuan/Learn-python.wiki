@@ -1316,4 +1316,41 @@ $
 
 ##### 4.8. Más sobre funciones
 
+Las funciones pueden tener un número variable de argumentos. Esto se puede hacer de tres formas. La primera es usando parámetros por defecto
+
+```python
+#!/usr/bin/env python3
+
+def ask_ok(prompt : str, retries=4, remainder="Please, try again") -> bool:
+    """Esperar respuesta de confirmación"""
+
+    while True:
+        ok = input(prompt)
+
+        if ok in ('s', 'si'):
+            return True
+        if ok in ('n', 'no', 'nope'):
+            return False
+        
+        retries = retries - 1;
+
+        if retries < 0:
+            raise ValueError('Respuesta inválida')
+        
+        print(remainder)
+
+#-- Mensaje al usuario
+while True:
+  if ask_ok("Quiere terminar?"):
+      break
+```
+
+La función `ask_ok()` se puede invocar de muchas maneras. El primer parámetro es obligatorio: el mensaje a imprimir. El resto de parámetros son opcioneles y se pueden establecer al llamar a la función:
+
+```
+ask_ok("fin?", retries=1)
+```
+
+La segunda manera es mediante **argumento clave**
+
 https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions
