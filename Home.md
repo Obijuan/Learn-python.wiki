@@ -1149,3 +1149,15 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $
 ```
 
+##### 4.5. Pass
+
+Esperar a que se apriete Ctrl-C:
+
+```python
+#!/usr/bin/env python3
+
+#-- Esperar hasta que se apriete Ctrl-C 
+while True:
+    pass
+```
+
