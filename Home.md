@@ -1882,6 +1882,56 @@ $
 
 El mensaje original era "HolaHola", pero al escribirse "..." se machacan los tres primeros caracteres
 
+Esto lo necesitamos para hacer animaciones básicas... Sin embargo hay todavía un problema: que el cursor se ve, y se aprecia movimiento. Esto lo podemos comprobar metiendo en un bucle infinito el ejemplo anterior:
+
+```python
+#!/usr/bin/env python3
+
+#───────────────────────────────────────
+# Definiciones ANSI para el cursor
+#───────────────────────────────────────
+
+#──── Almacenar la posicion actual del cursor
+CURSOR_PUSH = "\x1B[s"
+
+#──── Recuperar la posicion del cursor previamente guardada
+CURSOR_POP = "\033[u"
+
+#───────────────────────────────────────
+# MAIN
+#───────────────────────────────────────
+
+#── Guardar la posicion del cursor
+print(CURSOR_PUSH, end='', flush=True)
+
+#-- Imprimir mensaje en primer linea
+print("HolaHola")
+
+while True:
+
+    #-- Recuperar la posicion del cursor
+    print(CURSOR_POP, end='', flush=True)
+
+    #-- Escribir puntos encima, para borrar los caracteres anteriores
+    print("...")
+```
+
+Vamos a buscar secuencias ASNI para que el cursor desaparezca:
+
+* **PREGUNTA**: 
+
+> cual es la secuencia ANSI para ocultar el cursor y hacer que aparezca de nuevo
+
+* **RESPUESTA**:
+
+> La secuencia de escape ANSI para ocultar el cursor es "\033[?25l". Al enviar esta secuencia al terminal, el cursor desaparecerá de la pantalla.
+
+> Para hacer que el cursor aparezca de nuevo, se utiliza la secuencia de escape "\033[?25h". Al enviar esta secuencia al terminal, el cursor se mostrará de nuevo en la pantalla.
+
+> Por ejemplo, si se desea ocultar el cursor, se puede enviar la secuencia "\033[?25l". Luego, si se desea hacer que el cursor aparezca de nuevo, se puede enviar la secuencia "\033[?25h". El cursor volverá a mostrarse en la pantalla.
+
+
+
 # TODO
 
 ### Tutorial python
