@@ -1841,7 +1841,46 @@ Es posible almacenar la posición actual del cursor mediante una secuencia ANSI.
 
 > Por ejemplo, si se desea guardar la posición actual del cursor, se puede enviar la secuencia "\033[s". Luego, si se desea mover el cursor de vuelta a esa posición, se puede enviar la secuencia "\033[u". El cursor se moverá de vuelta a la posición guardada previamente.
 
+```python
+#!/usr/bin/env python3
 
+#───────────────────────────────────────
+# Definiciones ANSI para el cursor
+#───────────────────────────────────────
+
+#──── Almacenar la posicion actual del cursor
+CURSOR_PUSH = "\x1B[s"
+
+#──── Recuperar la posicion del cursor previamente guardada
+CURSOR_POP = "\033[u"
+
+#───────────────────────────────────────
+# MAIN
+#───────────────────────────────────────
+#── Nada más empezar se guarda la posicion del cursor
+print(CURSOR_PUSH, end='', flush=True)
+
+#-- Imprimir mensaje en primer linea
+print("HolaHola")
+
+#-- Recuperar la posicion del cursor
+print(CURSOR_POP, end='', flush=True)
+
+#-- Escribir puntos encima, para borrar los caracteres anteriores
+print("...")
+```
+
+Al ejecutarlo se ve esto:
+
+```
+obijuan@Hoth:~/Develop/Learn-python/Examples/ANSI
+$ ./04-cursor-1.py 
+...aHola
+obijuan@Hoth:~/Develop/Learn-python/Examples/ANSI
+$ 
+```
+
+El mensaje original era "HolaHola", pero al escribirse "..." se machacan los tres primeros caracteres
 
 # TODO
 
