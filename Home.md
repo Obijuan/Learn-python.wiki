@@ -1347,10 +1347,21 @@ while True:
 
 La función `ask_ok()` se puede invocar de muchas maneras. El primer parámetro es obligatorio: el mensaje a imprimir. El resto de parámetros son opcioneles y se pueden establecer al llamar a la función:
 
-```
+```python
 ask_ok("fin?", retries=1)
 ```
 
-La segunda manera es mediante **argumento clave**
+
+
+
+## 2023-03-31 (Marzo)  
+
+### Tutorial python
+
+#### 4. More Control Flow Tools
+
+##### 4.8. Más sobre funciones
+
+La segunda manera de tener parámetros variables es mediante **argumentos clave**
 
 https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions
