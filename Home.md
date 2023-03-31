@@ -1640,6 +1640,170 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-05
 $
 ```
 
+#### 6. Módulos
+
+Vamos a crear un módulo de ejemplo. En el fichero `fibo.py` situamos las funciones de fibonacci de ejemplo del tutorial:
+
+```python
+#!/usr/bin/env python3
+
+# Fibonacci numbers module
+
+def fib(n):    # write Fibonacci series up to n
+    a, b = 0, 1
+    while a < n:
+        print(a, end=' ')
+        a, b = b, a+b
+    print()
+
+def fib2(n):   # return Fibonacci series up to n
+    result = []
+    a, b = 0, 1
+    while a < n:
+        result.append(a)
+        a, b = b, a+b
+    return result
+```
+
+Ahora desde el termial de python importamos el módulo `fibo`, y tenemos acceso a ambas funciones dentro del espacio de nombres `fibo`:
+
+```python
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-06
+$ ipython3
+Python 3.10.6 (main, Mar 10 2023, 10:55:28) [GCC 11.3.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.31.1 -- An enhanced Interactive Python. Type '?' for help.
+
+In [1]: import fibo
+
+In [2]: fibo.fib(5)
+0 1 1 2 3 
+
+In [3]: fibo.fib2(10)
+Out[3]: [0, 1, 1, 2, 3, 5, 8]
+
+In [4]:
+```
+
+Tenemos acceso al nombre del módulo en: `fibo.__name__`
+
+```
+$ ipython3
+Python 3.10.6 (main, Mar 10 2023, 10:55:28) [GCC 11.3.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.31.1 -- An enhanced Interactive Python. Type '?' for help.
+
+In [1]: import fibo
+
+In [2]: fibo.__name__
+Out[2]: 'fibo'
+
+In [3]:
+```
+
+El espacio de nombres del módulo se puede renombrar al importarlo usando el comando `as`:
+
+```python
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-06
+$ ipython3
+Python 3.10.6 (main, Mar 10 2023, 10:55:28) [GCC 11.3.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.31.1 -- An enhanced Interactive Python. Type '?' for help.
+
+In [1]: import fibo as fib
+
+In [2]: fib.fib(5)
+0 1 1 2 3 
+
+In [3]: 
+```
+
+Al importar un módulo se ejecuta su código. Modificamos el módulo de fibonacci:
+
+```python
+#!/usr/bin/env python3
+
+# Fibonacci numbers module
+
+def fib(n):    # write Fibonacci series up to n
+    a, b = 0, 1
+    while a < n:
+        print(a, end=' ')
+        a, b = b, a+b
+    print()
+
+def fib2(n):   # return Fibonacci series up to n
+    result = []
+    a, b = 0, 1
+    while a < n:
+        result.append(a)
+        a, b = b, a+b
+    return result
+
+#-- Codigo que se ejecuta al importar el modulo
+print("--> Modulo Fibonacci")
+```
+
+Ahora vemos el mensaje impreso en la consola al importarlo:
+
+```python
+$ ipython3
+Python 3.10.6 (main, Mar 10 2023, 10:55:28) [GCC 11.3.0]
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.31.1 -- An enhanced Interactive Python. Type '?' for help.
+
+In [1]: import fibo as fib
+--> Modulo Fibonacci
+
+In [2]:
+```
+
+También podemos ejecutar código sólo si se ejecuta el módulo directamente, y no al importarlo:
+
+```python
+#!/usr/bin/env python3
+
+# Fibonacci numbers module
+
+def fib(n):    # write Fibonacci series up to n
+    a, b = 0, 1
+    while a < n:
+        print(a, end=' ')
+        a, b = b, a+b
+    print()
+
+def fib2(n):   # return Fibonacci series up to n
+    result = []
+    a, b = 0, 1
+    while a < n:
+        result.append(a)
+        a, b = b, a+b
+    return result
+
+#-- Codigo que se ejecuta al importar el modulo
+print("--> Modulo Fibonacci")
+
+if __name__ == '__main__':
+    import sys
+    print("Llamando a la función fib()...")
+    fib(int(sys.argv[1]))
+```
+
+Ahora lo ejecutamos:
+
+```python
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-06
+$ python3 fibo.py 10
+--> Modulo Fibonacci
+Llamando a la función fib()...
+0 1 1 2 3 5 8 
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-06
+$
+```
+
+
+
+
 # TODO
 
 https://docs.python.org/3/tutorial/modules.html
