@@ -1831,4 +1831,9 @@ $
 
 # TODO
 
+#### 8. Errores y excepciones
+#### 9. Clases
+#### 10. Biblioteca estándar
+
+
 https://docs.python.org/3/tutorial/modules.html
