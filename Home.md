@@ -1436,7 +1436,7 @@ In [6]:
 
 Lo mismo se puede hacer con los diccionarios, pasando argumentos de la forma "nombre = valor":
 
-```bash
+```python
 #!/usr/bin/env python3
 
 #-- Funcion con parámetros clave pasados a través de un diccionario
@@ -1458,7 +1458,7 @@ debug(a=1, b="hola", c="vamos")
 ```
 
 Esto es lo que se optiene al probar:
-```python
+```bash
 obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $ ./17-func-dict.py 
 LLamada
