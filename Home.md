@@ -1482,3 +1482,137 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $ 
 ```
 #### 5. Estructuras de datos
+
+Las listas las podemos usar fácilmente para **implementar pilas**. El método `append` añade un elemento al final. Es equivalente a un push. El método `pop` devuelve el último elemento de la lista
+
+```python
+In [1]: #-- Crear pila
+
+In [2]: pila = []
+
+In [3]: #-- Push(1)
+
+In [4]: pila.append(1)
+
+In [5]: pila
+Out[5]: [1]
+
+In [6]: #-- Push(2)
+
+In [7]: pila.append(2)
+
+In [8]: #-- Push(3)
+
+In [9]: pila.append(3)
+
+In [10]: pila
+Out[10]: [1, 2, 3]
+
+In [11]: pila.pop()
+Out[11]: 3
+
+In [12]: pila
+Out[12]: [1, 2]
+
+In [13]: pila.pop()
+Out[13]: 2
+
+In [14]: pila.pop()
+Out[14]: 1
+
+In [15]: pila
+Out[15]: []
+
+In [16]: 
+```
+
+Para implementar **Colas** es mejor utilizar el objeto `collections.deque`
+
+Se usa el método `append` para añadir a la cola y `popleft()` para leer de la cola
+
+```python
+In [1]: from collections import deque
+
+In [2]: cola = deque([])
+
+In [3]: cola
+Out[3]: deque([])
+
+In [4]: cola.append("uno")
+
+In [5]: cola.append("dos")
+
+In [6]: cola
+Out[6]: deque(['uno', 'dos'])
+
+In [7]: cola.append("tres")
+
+In [8]: cola
+Out[8]: deque(['uno', 'dos', 'tres'])
+
+In [9]: cola.popleft()
+Out[9]: 'uno'
+
+In [10]: cola.popleft()
+Out[10]: 'dos'
+
+In [11]: cola.popleft()
+Out[11]: 'tres'
+
+In [12]: cola
+Out[12]: deque([])
+
+In [13]: 
+```
+
+Los diccionarios se usan mucho... Se puede iterar sobre ellos de diferentes formas:
+
+```python
+#!/usr/bin/env python3
+
+#-- Crear un diccionario
+notas = {
+    "pepe" : 5,
+    "john" : 10,
+    "Vader": 8
+}
+
+#-- Recorrer diccionario obteniendo los
+#-- pares clave/valor
+for k,v in notas.items():
+    print(k, v)
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-05
+$ ./01-diccioanrio.py 
+pepe 5
+john 10
+Vader 8
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-05
+$ 
+```
+
+Al iterar sobre una secuencia, obtenemos el índice usando el método `enumerate`:
+
+```python
+#!/usr/bin/env python3
+
+for i,v in enumerate(["obijuan", "vader", "yoda"]):
+    print(i, v)
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-05
+$ ./02-enumerate.py 
+0 obijuan
+1 vader
+2 yoda
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-05
+$ 
+```
+
