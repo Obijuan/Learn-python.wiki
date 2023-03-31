@@ -1436,7 +1436,7 @@ In [6]:
 
 Lo mismo se puede hacer con los diccionarios, pasando argumentos de la forma "nombre = valor":
 
-```python
+```bash
 #!/usr/bin/env python3
 
 #-- Funcion con parámetros clave pasados a través de un diccionario
