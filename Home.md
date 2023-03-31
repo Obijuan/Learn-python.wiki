@@ -1457,7 +1457,7 @@ debug(a1=1, a2=2)
 debug(a=1, b="hola", c="vamos")
 ```
 
-Esto es lo que se optiene al probar:
+Esto es lo que se obtiene al probar:
 ```bash
 obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
 $ ./17-func-dict.py 
