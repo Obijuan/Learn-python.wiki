@@ -1801,6 +1801,31 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-06
 $
 ```
 
+Varios módulos los podemos agrupar en un **paquete**. Creamos un directorio con el nombre del paquete. Y ahí situamos todos los ficheros .py que conforman los módulos. Además hay que añadir el fichero `__init__.py` (que puede estar vacío). Estas es la forma que tiene python de conocer que ese directorio es en realidad un paquete...
+
+En este ejemplo situamos el módulo `fibo.py` dentro de la carpeta `mi_paquete` (y colocamos el fichero __init__.py)
+
+```python
+#!/usr/bin/env python3
+
+import mi_paquete.fibo
+
+mi_paquete.fibo.fib(10)
+```
+
+Este es el resultado al probarlo:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-06
+$ ./01-paquete.py 
+--> Modulo Fibonacci
+0 1 1 2 3 5 8 
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-06
+$
+```
+
+#### 7. Entrada y salida
+
 
 
 
