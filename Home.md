@@ -1362,6 +1362,123 @@ ask_ok("fin?", retries=1)
 
 ##### 4.8. Más sobre funciones
 
-La segunda manera de tener parámetros variables es mediante **argumentos clave**
+A las funciones se le pueden pasar múltiples argumentos, agrupados en una tupla... Pero para no tener que escribir la tupla, se usa el operandor `*` para desempaquetar la tupla. Así, si tenemos esta tupla: `(1,2,3)`, Al aplicar el operador `*` se convierte en `1,2,3`
 
-https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions
+En este ejemplo se ha definido la función `debug()` que acepta un número variable de parámetros. Esto se indica en la definición con el parámetro formal `*args`
+
+```python
+#!/usr/bin/env python3
+
+#-- Funcion con parámetros variables (ninguno, uno, dos....)
+def debug(*args):
+    print("LLamada")
+    print("  Tupla: ", args)
+    print("  Argumentos pasados: ", len(args))
+
+    #-- Imprimri todos los argumetnos pasados
+    print("  ", end='')
+    for arg in args:
+        print(arg, end=' ')
+    print()
+
+
+#-- Llamar a la función con diferentes parámetros
+debug()
+debug(1)
+debug(1,"hola")
+debug(1,2,3,4)
+``` 
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./16-func-list.py 
+LLamada
+  Tupla:  ()
+  Argumentos pasados:  0
+  
+LLamada
+  Tupla:  (1,)
+  Argumentos pasados:  1
+  1 
+LLamada
+  Tupla:  (1, 'hola')
+  Argumentos pasados:  2
+  1 hola 
+LLamada
+  Tupla:  (1, 2, 3, 4)
+  Argumentos pasados:  4
+  1 2 3 4 
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ 
+```
+
+Este operador `*` es muy interensate. Nos permite pasar los elementos de una lista como argumetnos a una función. Lo vamos a probar llamando a print:
+
+```python
+In [1]: l = list(range(10))
+
+In [2]: l
+Out[2]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+In [3]: print(l)
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+In [4]: print(*l)
+0 1 2 3 4 5 6 7 8 9
+
+In [5]: print(0,1,2,3,4,5,6,7,8,9)
+0 1 2 3 4 5 6 7 8 9
+
+In [6]: 
+```
+
+Lo mismo se puede hacer con los diccionarios, pasando argumentos de la forma "nombre = valor":
+
+```python
+#!/usr/bin/env python3
+
+#-- Funcion con parámetros clave pasados a través de un diccionario
+def debug(**args):
+    print("LLamada")
+    print("  Diccionario: ", args)
+    print("  Argumentos pasados: ", len(args))
+
+    # #-- Imprimir todos los argumetnos pasados
+    for arg in args:
+         print("   ", arg, "---> ", args[arg])
+    print()
+
+
+#-- Llamar a la función con diferentes parámetros
+debug()
+debug(a1=1, a2=2)
+debug(a=1, b="hola", c="vamos")
+```
+
+Esto es lo que se optiene al probar:
+```python
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ ./17-func-dict.py 
+LLamada
+  Diccionario:  {}
+  Argumentos pasados:  0
+
+LLamada
+  Diccionario:  {'a1': 1, 'a2': 2}
+  Argumentos pasados:  2
+    a1 --->  1
+    a2 --->  2
+
+LLamada
+  Diccionario:  {'a': 1, 'b': 'hola', 'c': 'vamos'}
+  Argumentos pasados:  3
+    a --->  1
+    b --->  hola
+    c --->  vamos
+
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-04
+$ 
+```
+
