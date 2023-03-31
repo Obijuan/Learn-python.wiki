@@ -1616,3 +1616,30 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-05
 $ 
 ```
 
+Podemos iterar por varias listas usando la función `zip`:
+
+```python
+!/usr/bin/env python3
+
+canal1 = ["a1", "a2", "a3"]
+canal2 = ["b1", "b2", "b3"]
+
+for a,b in zip(canal1, canal2):
+    print("Par de muestras:", a, b)
+```
+
+Resultado de la ejecución:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-05
+$ ./03-zip.py 
+Par de muestras: a1 b1
+Par de muestras: a2 b2
+Par de muestras: a3 b3
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-05
+$
+```
+
+# TODO
+
+https://docs.python.org/3/tutorial/modules.html
