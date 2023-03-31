@@ -1827,7 +1827,19 @@ $
 
 ### ANSI
 
+Es posible almacenar la posición actual del cursor mediante una secuencia ANSI. Y luego se puede situar el cursor en la posición almacenada. Vamos a preguntar a ChatGPT:
 
+* **PREGUNTA**:
+
+> cual es la secuencia ansi para almacenar la posición actual del cursor, para recuperarla más adelante
+
+* **RESPUESTA**
+
+> La secuencia de escape ANSI para almacenar la posición actual del cursor es "\033[s". Al enviar esta secuencia al terminal, se guarda la posición actual del cursor en una memoria temporal.
+
+> Para recuperar la posición del cursor guardada previamente, se utiliza la secuencia de escape "\033[u". Al enviar esta secuencia al terminal, el cursor se moverá a la posición guardada previamente por la secuencia "\033[s".
+
+> Por ejemplo, si se desea guardar la posición actual del cursor, se puede enviar la secuencia "\033[s". Luego, si se desea mover el cursor de vuelta a esa posición, se puede enviar la secuencia "\033[u". El cursor se moverá de vuelta a la posición guardada previamente.
 
 
 
