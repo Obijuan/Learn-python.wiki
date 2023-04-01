@@ -2286,7 +2286,10 @@ except KeyboardInterrupt:
 
 
 # TODO
-
+### ANSI
+* Numeros con caracteres unicode de ventanas
+* secuencias ansi para desplazamientos del cursor: arriba, abajo, derecha, izquierda
+* LEDoscopio: Dibujo de la señal de un canal (1 byte)
 ### Tutorial python
 #### 7. Entrada y salida
 #### 8. Errores y excepciones
