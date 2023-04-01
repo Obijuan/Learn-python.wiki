@@ -2496,6 +2496,189 @@ print(f"El número {decimal} en binario es {binario:0>8}.")
 ```
 > En este programa, utilizamos la función input() para pedirle al usuario que ingrese un número entero. Luego, utilizamos los argumentos de la cadena f para convertir el número decimal a binario con la cadena de formato '{decimal:b}'. La letra 'b' indica que queremos el número en su representación binaria. Luego, en la cadena de formato para imprimir el resultado, usamos el especificador :0>8 para rellenar con ceros a la izquierda hasta tener 8 dígitos. El 0 indica que queremos rellenar con ceros, el > indica que queremos justificar a la derecha, y el 8 indica que queremos un ancho mínimo de 8 caracteres.
 
+El programa que queda al final es este:
+
+```python
+#!/usr/bin/env python3
+
+while True:
+
+    try:
+        #-- Pedir byte al usuario
+        num = int(input("Introduce byte (0-255): "))
+
+        #-- Imprimir en binario
+        print(f"{num:08b}")
+
+    except KeyboardInterrupt:
+        print()
+        print("Fin")
+        break
+```
+
+La ejecución se termina con Ctrl-C. Este es el resultado de ejecución y varias conversiones:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/LEDOscopio
+$ ./01-byte-to-bin.py 
+Introduce byte (0-255): 3
+00000011
+Introduce byte (0-255): 128
+10000000
+Introduce byte (0-255): 255
+11111111
+Introduce byte (0-255): ^C
+Fin
+obijuan@Hoth:~/Develop/Learn-python/Examples/LEDOscopio
+$ 
+```
+
+El siguiente paso es hacerlo un poco más bonito... una primera forma es usando los caracteres de barra baja para el 0 y el de bloque para el uno 
+
+* **NOTA**: En esta página se encuentra todos los caracteres unicode: https://symbl.cc/es/unicode/
+
+Este es el programa. Se crea una cadena nueva reemplazando los símbolos '0' y '1' por los nuevos:
+
+```python
+#!/usr/bin/env python3
+
+while True:
+
+    try:
+        #-- Pedir byte al usuario
+        num = int(input("Introduce byte (0-255): "))
+
+
+        #-- Pasar el numero a una cadena binaria de 8 bits
+        cadbin = f"{num:08b}"
+
+        #-- Sustituir el bit 0 por otro caracter
+        cad = cadbin.replace('0','_').replace('1','▉')
+        print(cad)
+
+    except KeyboardInterrupt:
+        print()
+        print("Fin")
+        break
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/LEDOscopio
+$ ./02-byte-to-bin-2.py 
+Introduce byte (0-255): 255
+▉▉▉▉▉▉▉▉
+Introduce byte (0-255): 3
+______▉▉
+Introduce byte (0-255): 3
+______▉▉
+Introduce byte (0-255): 170 
+▉_▉_▉_▉_
+Introduce byte (0-255): 171 
+▉_▉_▉_▉▉
+Introduce byte (0-255): ^C
+Fin
+obijuan@Hoth:~/Develop/Learn-python/Examples/LEDOscopio
+$
+```
+El siguiente paso es hacer que cada bit ocupe 3 caracteres para poder poner encima el número de ciclo
+
+Este es el programa:
+
+```python
+#!/usr/bin/env python3
+
+while True:
+
+    try:
+        #-- Pedir byte al usuario
+        print()
+        num = int(input("Introduce byte (0-255): "))
+
+
+        #-- Pasar el numero a una cadena binaria de 8 bits
+        cadbin = f"{num:08b}"
+
+        #-- Sustituir el bit 0 por otro caracter
+        cad = cadbin.replace('0','___').replace('1','▐█▌')
+
+        #-- Imprimir
+        print()
+        print(" 0  1  2  3  4  5  6  7")
+        print(cad)
+
+    except KeyboardInterrupt:
+        print()
+        print("Fin")
+        break
+```
+
+Y este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/LEDOscopio
+$ ./03-Ledoscopio-1.py 
+
+Introduce byte (0-255): 1
+
+ 0  1  2  3  4  5  6  7
+_____________________▐█▌
+
+Introduce byte (0-255): 3
+
+ 0  1  2  3  4  5  6  7
+__________________▐█▌▐█▌
+
+Introduce byte (0-255): 255
+
+ 0  1  2  3  4  5  6  7
+▐█▌▐█▌▐█▌▐█▌▐█▌▐█▌▐█▌▐█▌
+
+Introduce byte (0-255): 170
+
+ 0  1  2  3  4  5  6  7
+▐█▌___▐█▌___▐█▌___▐█▌___
+
+Introduce byte (0-255): 85
+
+ 0  1  2  3  4  5  6  7
+___▐█▌___▐█▌___▐█▌___▐█▌
+
+Introduce byte (0-255): ^C
+Fin
+obijuan@Hoth:~/Develop/Learn-python/Examples/LEDOscopio
+$ 
+```
+
+El siguiente paso es hacer que se dibujen con caracteres unicode, y que tengan, al menos, 2 caracteres de alto. Se comienza con el bit del ciclo 0, que se dibujará de diferenes maneras según la transición que viene a continuación:
+
+* "00": ────── ("──┴──┴")
+          ┌───
+* "01": ──┘
+        ──┐
+* "10":   └──
+        ─────
+* "11": 
+
+En realidad son más casos.. vamos a centrarnos en el bit "central", según los bits que tenga a la derecha y a la izquierda las posibilidades son:
+
+* Bit central a 0:
+
+```
+   0  0  0     0  0  1     1  0  0     1  0  1
+                    ┌──   ──┐         ──┐  ┌───
+  ─────────   ──────┘       └──────     └──┘
+``` 
+ 
+* Bit central a 1:
+
+```
+   0  1  0    0  1  1    1  1   0    1  1  1   
+    ┌──┐       ┌──────  ──────┐     ─────────
+  ──┘  └───  ──┘              └───
+```
+
 
 
 # TODO
@@ -2504,6 +2687,9 @@ print(f"El número {decimal} en binario es {binario:0>8}.")
 * LEDoscopio: Dibujo de la señal de un canal (1 byte)
 ### Tutorial python
 #### 7. Entrada y salida
+
+https://docs.python.org/3/tutorial/inputoutput.html
+
 #### 8. Errores y excepciones
 #### 9. Clases
 #### 10. Biblioteca estándar
