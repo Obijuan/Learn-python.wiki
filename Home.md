@@ -2284,10 +2284,222 @@ except KeyboardInterrupt:
 
 ```
 
+## 2023-04-01 (Abril)  
+
+### ANSI
+
+Este es el mismo ejemplo contador, pero con los dígitos dibujados con los caraceres Unicode de caja. Los números quedan más bonitos
+
+```python
+#!/usr/bin/env python3
+
+import time
+
+#───────────────────────────────────────
+# Definiciones ANSI para el cursor
+#───────────────────────────────────────
+
+#──── Almacenar la posicion actual del cursor
+CURSOR_PUSH = "\x1B[s"
+
+#──── Recuperar la posicion del cursor previamente guardada
+CURSOR_POP = "\x1B[u"
+
+#──── Ocultar el cursor
+CURSOR_HIDE = "\x1B[?25l"
+
+#──── Mostrar el cursor
+CURSOR_SHOW = "\x1B[?25h"
+
+def print_frame(frame):
+   """Print a frame on the console
+   """
+   #-- Print the frame, line by line
+   for line in frame:
+      print(line)
+
+
+#──── Sprite de digitos
+DIGITOS = [
+    ["┌──┐",  #-- Numero 0
+     "│  │",
+     "│  │",
+     "│  │",
+     "└──┘",],
+ 
+    ["   ╷",  #-- Numero 1
+     "   │",
+     "   │",
+     "   │",
+     "   ╵"],
+
+    ["╶──┐",  #-- Numero 2
+     "   │",
+     "┌──┘",
+     "│   ",
+     "└──╴"],
+
+    ["╶──┐",  #-- Numero 3
+     "   │",
+     "╶──┤",
+     "   │",
+     "╶──┘"],
+
+    ["╷  ╷", #-- Numero 4
+     "│  │",
+     "└──┤",
+     "   │",
+     "   ╵"],
+
+    ["┌──╴",  #-- Numero 5
+     "│    ",
+     "└──┐",
+     "   │",
+     "╶──┘"],
+
+    ["╷   ",  #-- Numero 6
+     "│   ",
+     "├──┐",
+     "│  │",
+     "└──┘"],
+
+    ["╶──┐",  #-- Numero 7
+     "   │",
+     "   │",
+     "   │",
+     "   ╵"],
+
+    ["┌──┐",  #-- Numero 8
+     "│  │",
+     "├──┤",
+     "│  │",
+     "└──┘"],
+
+    ["┌──┐",  #-- Numero 9
+     "│  │",
+     "└──┤",
+     "   │",
+     "   ╵"],
+  
+]
+
+#───────────────────────────────────────
+# MAIN
+#───────────────────────────────────────
+
+#-- Frame period, in seconds
+WAIT = 0.5
+
+#-- Ocultar cursor
+print(CURSOR_HIDE, end='', flush=True)
+
+#── Guardar la posicion del cursor
+print(CURSOR_PUSH, end='', flush=True)
+
+try:
+
+   #-- La animación se repite hasta que se pulse Ctrl-C
+   while True:
+
+      #-- Imprimir todos los frames, uno tras otro
+      for dig in DIGITOS:
+         print(CURSOR_POP, end='', flush=True)
+         print_frame(dig)
+
+         time.sleep(WAIT)
+
+#── Se ha pulsado Ctrl-C: Terminar
+except KeyboardInterrupt:
+   print()
+   print()
+
+   ##- Volver a hacer el cursor visible
+   print(CURSOR_SHOW)
+
+```
+
+### LEDOscopio
+
+Una de las cosas que quiero hacer con python es un LEDOscopio, como el que se tiene implementado en la FPGA. Se le pasa un byte y debe dibujar los bits independientes
+
+El primer programa es un simple conversor a binario. Hay que crear una función que reciba un byte y que devuelva una cadena con los bits
+
+Pido ayuda a ChapGPT y tras un mini diálogo consigo lo que quiero. Reproduzco el diálogo:
+
+* **PREGUNTA**: escribe un programa en python que convierta el número introducidor por el usuario a binario
+* **RESPUESTA**:
+> ¡Claro! Puedo ayudarte a escribir un programa en Python que convierta un número introducido por el usuario a binario. Aquí tienes un ejemplo de código:
+```python
+# Pedir al usuario que ingrese un número entero
+decimal = int(input("Introduce un número entero: "))
+
+# Convertir a binario
+binario = bin(decimal)
+
+# Imprimir el resultado
+print(f"El número {decimal} en binario es {binario}.")
+```
+
+>En este programa, utilizamos la función input() para pedirle al usuario que ingrese un número entero. Luego, usamos la función bin() para convertir el número decimal a binario. Finalmente, imprimimos el resultado con la función print().
+
+>Espero que esto te ayude. Si tienes alguna otra pregunta, ¡no dudes en preguntar!
+
+* **PREGUNTA**: modifica el programa anterior para que los numeros en binarios tengan siempre 8 digitos
+* **RESPUESTA**:
+> Claro, para modificar el programa anterior y hacer que el número binario tenga siempre 8 dígitos podemos utilizar el método str.zfill() que rellena con ceros a la izquierda una cadena de texto. Aquí te dejo el código modificado:
+
+```python
+# Pedir al usuario que ingrese un número entero
+decimal = int(input("Introduce un número entero: "))
+
+# Convertir a binario y rellenar con ceros a la izquierda hasta tener 8 dígitos
+binario = bin(decimal)[2:].zfill(8)
+
+# Imprimir el resultado
+print(f"El número {decimal} en binario es {binario}.")
+
+> En este programa, utilizamos la función input() para pedirle al usuario que ingrese un número entero. Luego, usamos la función bin() para convertir el número decimal a binario. La parte [2:] se utiliza para quitar los primeros dos caracteres de la cadena que corresponden al prefijo 0b que indica que es un número binario. Finalmente, utilizamos el método str.zfill(8) para rellenar con ceros a la izquierda hasta tener 8 dígitos. Por último, imprimimos el resultado con la función print().
+``` 
+
+* **PREGUNTA**: se puede hacer el mismo programa usando argumentos de la cadena f?
+* **RESPUESTA**:
+>¡Claro que sí! Podemos utilizar los argumentos de la cadena f para hacer que el número binario tenga siempre 8 dígitos. Aquí te dejo el código modificado:
+
+```python
+# Pedir al usuario que ingrese un número entero
+decimal = int(input("Introduce un número entero: "))
+
+# Convertir a binario y rellenar con ceros a la izquierda hasta tener 8 dígitos
+binario = f'{decimal:b}'.zfill(8)
+
+# Imprimir el resultado
+print(f"El número {decimal} en binario es {binario}.")
+```
+
+* **PREGUNTA**: existe un argumento similar al método str.zfill(8) pero usado en la cadena f?
+* **RESPUESTA**: 
+> Sí, existe un argumento similar al método str.zfill() que puedes usar en la cadena f. Se trata del especificador de ancho mínimo de campo, que se escribe como :<n> dentro de la cadena de formato.
+
+> Este especificador permite establecer el ancho mínimo del campo en n caracteres, y si el valor resultante de la expresión es menor que n caracteres, se rellena con espacios en blanco a la izquierda para cumplir con el ancho mínimo.
+
+> Aquí te dejo el código modificado para usar el especificador de ancho mínimo de campo en la cadena f:
+
+```python
+# Pedir al usuario que ingrese un número entero
+decimal = int(input("Introduce un número entero: "))
+
+# Convertir a binario
+binario = f'{decimal:b}'
+
+# Imprimir el resultado rellenando con ceros a la izquierda hasta tener 8 dígitos
+print(f"El número {decimal} en binario es {binario:0>8}.")
+```
+> En este programa, utilizamos la función input() para pedirle al usuario que ingrese un número entero. Luego, utilizamos los argumentos de la cadena f para convertir el número decimal a binario con la cadena de formato '{decimal:b}'. La letra 'b' indica que queremos el número en su representación binaria. Luego, en la cadena de formato para imprimir el resultado, usamos el especificador :0>8 para rellenar con ceros a la izquierda hasta tener 8 dígitos. El 0 indica que queremos rellenar con ceros, el > indica que queremos justificar a la derecha, y el 8 indica que queremos un ancho mínimo de 8 caracteres.
+
+
 
 # TODO
 ### ANSI
-* Numeros con caracteres unicode de ventanas
 * secuencias ansi para desplazamientos del cursor: arriba, abajo, derecha, izquierda
 * LEDoscopio: Dibujo de la señal de un canal (1 byte)
 ### Tutorial python
