@@ -3116,6 +3116,90 @@ print(f"Fichero {FICHERO} creado")
 
 El resultado es equivalente al ejemplo anterior
 
+###### 7.2.2 Guardando datos estructuras en JSON
+
+El módulo `json` se utiliza para pasar estructuras de datos a JSON. En este ejemplo definimos una lista y un diccionario y lo pasamos a JSON (que se podría guardar en un fichero de texto para su uso)
+
+```python
+#!/usr/bin/env python3
+
+import json
+
+FICHERO1 =  "list.json"
+FICHERO2 = "objeto.json"
+
+#-- Ejemplo de lista
+lista = ["holi", 2, 3, "vamos"]
+
+#-- Ejemplo de diccionario (objeto)
+objeto = {
+    "nombre": "test",
+    "id": 234
+}
+
+#-- Pasar a JSON
+lista_json =  json.dumps(lista)
+objeto_json = json.dumps(objeto)
+
+#-- Imprimir sus correspondientes representaciones en JSON
+print(lista_json)
+print(objeto_json)
+
+#-- Crear dos ficheros en JSON
+with open(FICHERO1, "w", encoding="utf-8") as f:
+    f.write(lista_json)
+
+print(f"Creado fichero {FICHERO1}")
+
+with open(FICHERO2, "w", encoding="utf-8") as f:
+    f.write(objeto_json)
+
+print(f"Creado fichero {FICHERO2}")
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ ./09-json-1.py 
+["holi", 2, 3, "vamos"]
+{"nombre": "test", "id": 234}
+Creado fichero list.json
+Creado fichero objeto.json
+```
+
+Este es un ejemplo de lectura del fichero json `lista.json`:
+
+```python
+#!/usr/bin/env python3
+
+import json
+
+FICHERO1 =  "list.json"
+
+#-- Leer directamente el fichero json
+with open(FICHERO1, encoding='utf-8') as f:
+    lista = json.load(f)
+
+#-- Sabemos que el objeto es una lista...
+#-- la iteramos e imprimimos su contenido
+for e in lista:
+    print(e)
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ ./10-json-2.py 
+holi
+2
+3
+vamos
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$
+```
+
 #### 8. Errores y excepciones
 #### 9. Clases
 #### 10. Biblioteca estándar
