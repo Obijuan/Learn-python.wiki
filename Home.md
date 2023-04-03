@@ -3023,7 +3023,44 @@ $
 
 Los bytes se imprimen como una cadena de tipo `raw`, que empieza por `b`. El carácter `\x` indica que están en hexadecimal
 
+En este ejemplo se imprimen los byes como cadenas en hexadecimal de dos dígitos:
 
+```python
+#!/usr/bin/env python3
+
+FICHERO = "test1.bin"
+
+#-- Ejemplo de apertura de un fichero binario
+#-- para lectura
+with open(FICHERO, "rb") as f:
+    data = f.read()
+
+#-- Pasar los bytes a cadenas de numeros hexadecimales
+data_hex = [f"{byte:02x}" for byte in data]
+
+print()
+print(f"CONTENIDO FICHERO {FICHERO}:")
+print(f"Tamaño: {len(data)} bytes")
+print("──────────────────────")
+print(" ".join(data_hex))
+print("──────────────────────")
+```
+
+Este es el nuevo resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ ./06-files-read-bin-2.py 
+
+CONTENIDO FICHERO test1.bin:
+Tamaño: 5 bytes
+──────────────────────
+00 01 02 03 ff
+──────────────────────
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$
+```
+ 
 #### 8. Errores y excepciones
 #### 9. Clases
 #### 10. Biblioteca estándar
