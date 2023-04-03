@@ -3196,7 +3196,78 @@ El formato JSON es el que utiliza icestudio, así que le voy a dedicar ejemplos 
 
 ### JSON
 
-Vamos a frikear con el JSON de icestudio. 
+Vamos a frikear con el JSON de icestudio. La idea es crear herramientas en la línea de comandos para procesar los ficheros .ice de icestudio. Esto es algo qu empecé a hacer en este repo:
+
+https://github.com/FPGAwars/Icestudio-cli
+
+Pero de momento haremos ejemplos sencillos en python y más adelante se integrarán en ese repositorio o en uno nuevo
+
+Empezamos examinado el json de un fichero icestudio "vacio"...
+
+```json
+{
+  "version": "1.2",
+  "package": {
+    "name": "",
+    "version": "",
+    "description": "",
+    "author": "",
+    "image": ""
+  },
+  "design": {
+    "board": "alhambra-ii",
+    "graph": {
+      "blocks": [],
+      "wires": []
+    }
+  },
+  "dependencies": {}
+}
+```
+
+El fichero .ice es un objeto que tiene 4 propiedades:
+* **Versión**: Usada para indicar la versión del formato de icestudio
+* **Package**: Información sobre el proyecto: nombre, autor, descripción...
+* **Design**: Implementación del diseño: Placa y grafo de circuito
+* **Dependencies**: Bloques usados para la implementación del circuito
+
+En este primero ejemplo vamos a leer un fichero de Icestudio e imprimir información básica:
+
+```python
+#!/usr/bin/env python3
+
+import json
+
+#-- Fichero .ice a leer
+ICE_FILE = "01-vacio.ice"
+
+#-- Constantes asociadas a las propiedades del .ice
+VERSION = "version"
+DESIGN = "design"
+BOARD = "board"
+
+#-- Leer circuito. Accesible desde el objeto "top"
+with open(ICE_FILE) as f:
+    top = json.load(f)
+
+#-- Imprimir información
+print(f"Version: {top[VERSION]}")
+print(f"Placa: {top[DESIGN][BOARD]}")
+```
+
+Al ejecutarlo obtenemos esto:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/JSON
+$ ./01-ice-lectura-vacio.py 
+Version: 1.2
+Placa: alhambra-ii
+obijuan@Hoth:~/Develop/Learn-python/Examples/JSON
+$ 
+```
+
+
+
 
 TODO
 
