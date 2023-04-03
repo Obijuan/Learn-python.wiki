@@ -2811,14 +2811,6 @@ $
 ### Tutorial python
 #### 7. Entrada y salida
 
-
-
-# TODO
-### ANSI
-* secuencias ansi para desplazamientos del cursor: arriba, abajo, derecha, izquierda
-### Tutorial python
-#### 7. Entrada y salida
-
 La manera más cómoda para formatear la información de salida es usando cadenas f. Aquí se muestran varios ejemplos de los usos típicos
 
 ```python
@@ -3200,9 +3192,21 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
 $
 ```
 
+El formato JSON es el que utiliza icestudio, así que le voy a dedicar ejemplos especiales
+
+### JSON
+
+Vamos a frikear con el JSON de icestudio. 
+
+TODO
+
+### Tutorial python
 #### 8. Errores y excepciones
+https://docs.python.org/3/tutorial/errors.html
 #### 9. Clases
 #### 10. Biblioteca estándar
 
+# TODO
+### ANSI
+* secuencias ansi para desplazamientos del cursor: arriba, abajo, derecha, izquierda
 
-https://docs.python.org/3/tutorial/modules.html
