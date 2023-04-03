@@ -3061,6 +3061,43 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
 $
 ```
  
+Para crear un fichero binario con una serie de bytes lo hacemos así:
+
+```python
+#!/usr/bin/env python3
+
+FICHERO = "test2.bin"
+
+
+#-- Cadena con los bytes a escribir
+bytes = b"\x00\x01\x02\x03\xFF"
+
+#-- Ejemplo de escritura de un fichero binario
+with open(FICHERO, "wb") as f:
+   f.write(bytes)
+
+print(f"Fichero {FICHERO} creado")
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ ./07-files-write-bin.py 
+Fichero test2.bin creado
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ hd test2.bin
+00000000  00 01 02 03 ff                                    |.....|
+00000005
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ ls -l test2.bin
+-rw-rw-r-- 1 obijuan obijuan 5 abr  3 12:09 test2.bin
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ 
+```
+
+
+
 #### 8. Errores y excepciones
 #### 9. Clases
 #### 10. Biblioteca estándar
