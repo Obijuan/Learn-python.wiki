@@ -3628,6 +3628,11 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/JSON
 $
 ```
 
+Creo que esta parte la voy a continuar en el repositorio de Icestudio-cli:
+
+https://github.com/FPGAwars/Icestudio-cli
+
+
 
 TODO
 
