@@ -2979,10 +2979,49 @@ $
 También se pueden leer fichero en **binario**. Para ello primero creamos uno desde la consola con el comando:
 
 ```
-echo -ne "\x00\x01\x02\x03\0xFF" > test1.bin
+echo -ne "\x00\x01\x02\x03\xFF" > test1.bin
 ```
 
+Nos crea el archivo binario `test1.bin` de 5 bytes
 
+Ahora lo leemos con el siguiente programa:
+
+```python
+#!/usr/bin/env python3
+
+FICHERO = "test1.bin"
+
+#-- Ejemplo de apertura de un fichero binario
+#-- para lectura
+with open(FICHERO, "rb") as f:
+    data = f.read()
+
+
+print()
+print(f"CONTENIDO FICHERO {FICHERO}:")
+print(f"Tamaño: {len(data)} bytes")
+print("──────────────────────")
+print(data)
+print("──────────────────────")
+```
+
+Este es el resultado:
+
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ ./05-files-read-bin.py 
+
+CONTENIDO FICHERO test1.bin:
+Tamaño: 5 bytes
+──────────────────────
+b'\x00\x01\x02\x03\xff'
+──────────────────────
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$
+```
+
+Los bytes se imprimen como una cadena de tipo `raw`, que empieza por `b`. El carácter `\x` indica que están en hexadecimal
 
 
 #### 8. Errores y excepciones
