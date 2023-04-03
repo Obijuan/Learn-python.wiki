@@ -3305,7 +3305,124 @@ Los circuitos están formados por un grafo, que consiste en una lista de bloques
 }
 ```
 
+Este programa en python obtiene la lista de bloques y de cables e imprime su número:
 
+```python
+#!/usr/bin/env python3
+
+import json
+
+#-- Fichero .ice a leer
+ICE_FILE = "02-info-1.ice"
+
+#-- Constantes asociadas a las propiedades del .ice
+VERSION = "version"
+DESIGN = "design"
+BOARD = "board"
+GRAPH = "graph"
+BLOCKS = "blocks"
+WIRES = "wires"
+
+#-- Leer circuito. Accesible desde el objeto "top"
+with open(ICE_FILE) as f:
+    top = json.load(f)
+
+#-- Obtener el grafo del circuito
+grafo = top[DESIGN][GRAPH]
+
+#-- Obtener la lista de bloques y cables
+bloques = grafo[BLOCKS]
+cables = grafo[WIRES]
+
+
+num_blocks = len(bloques)
+num_wires = len(cables)
+
+#-- Imprimir información
+print(f"Version: {top[VERSION]}")
+print(f"Placa: {top[DESIGN][BOARD]}")
+print(f"Cables: {num_wires}")
+print(f"Bloques: {num_blocks}")
+```
+
+Al ejecutarlo obtenemos esto:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/JSON
+$ ./02-ice-lectura-info.py 
+Version: 1.2
+Placa: alhambra-ii
+Cables: 0
+Bloques: 1
+obijuan@Hoth:~/Develop/Learn-python/Examples/JSON
+$
+```
+
+En este siguiente ejemplo se recorren los bloques y se imprime informacion sobre ellos:
+
+```python
+#!/usr/bin/env python3
+
+import json
+
+#-- Fichero .ice a leer
+ICE_FILE = "02-info-1.ice"
+
+#-- Constantes asociadas a las propiedades del .ice
+VERSION = "version"
+DESIGN = "design"
+BOARD = "board"
+GRAPH = "graph"
+BLOCKS = "blocks"
+WIRES = "wires"
+ID = "id"
+TYPE = "type"
+
+#-- Leer circuito. Accesible desde el objeto "top"
+with open(ICE_FILE) as f:
+    top = json.load(f)
+
+#-- Obtener el grafo del circuito
+grafo = top[DESIGN][GRAPH]
+
+#-- Obtener la lista de bloques y cables
+bloques = grafo[BLOCKS]
+cables = grafo[WIRES]
+
+
+num_blocks = len(bloques)
+num_wires = len(cables)
+
+#-- Imprimir información
+print(f"Version: {top[VERSION]}")
+print(f"Placa: {top[DESIGN][BOARD]}")
+print(f"Cables: {num_wires}")
+print(f"Bloques: {num_blocks}")
+
+#-- Recorrer los bloques
+for block in bloques:
+    print(f"  * Bloque id: {block[ID]}")
+    print(f"    * Tipo: {block[TYPE]}")
+    print(f"    * Posicion: {block['position']}")
+    print(f"    * Tamaño: {block['size']}")
+```
+
+Al ejecutarlo se obtiene esto:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/JSON
+$ ./03-ice-lectura-info-2.py 
+Version: 1.2
+Placa: alhambra-ii
+Cables: 0
+Bloques: 1
+  * Bloque id: 84395e4e-e7cb-421c-bb47-b60ba6dc529b
+    * Tipo: basic.info
+    * Posicion: {'x': 560, 'y': 240}
+    * Tamaño: {'width': 192, 'height': 128}
+obijuan@Hoth:~/Develop/Learn-python/Examples/JSON
+$ 
+```
 
 TODO
 
