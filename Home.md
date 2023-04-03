@@ -3096,7 +3096,25 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
 $ 
 ```
 
+También podemos definir los bytes en una lista y convertirlos al tipo bytes con la función `bytes`:
 
+```python
+#!/usr/bin/env python3
+
+FICHERO = "test2.bin"
+
+
+#-- Cadena con los bytes a escribir
+bytes = bytes([0x00, 0x01, 0x02, 0x03, 0xFF])
+
+#-- Ejemplo de escritura de un fichero binario
+with open(FICHERO, "wb") as f:
+   f.write(bytes)
+
+print(f"Fichero {FICHERO} creado")
+```
+
+El resultado es equivalente al ejemplo anterior
 
 #### 8. Errores y excepciones
 #### 9. Clases
