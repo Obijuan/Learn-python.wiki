@@ -2976,6 +2976,14 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
 $
 ```
 
+También se pueden leer fichero en **binario**. Para ello primero creamos uno desde la consola con el comando:
+
+```
+echo -ne "\x00\x01\x02\x03\0xFF" > test1.bin
+```
+
+
+
 
 #### 8. Errores y excepciones
 #### 9. Clases
