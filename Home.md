@@ -2806,6 +2806,12 @@ obijuan@Hoth:~/Develop/Learn-python/Examples/LEDOscopio
 $ 
 ```
 
+## 2023-04-03 (Abril)  
+
+### Tutorial python
+#### 7. Entrada y salida
+
+
 
 # TODO
 ### ANSI
@@ -2813,7 +2819,163 @@ $
 ### Tutorial python
 #### 7. Entrada y salida
 
-https://docs.python.org/3/tutorial/inputoutput.html
+La manera más cómoda para formatear la información de salida es usando cadenas f. Aquí se muestran varios ejemplos de los usos típicos
+
+```python
+#!/usr/bin/env python3
+
+num = 35
+cad = "Hola"
+
+#-- Imprimir las variables
+print(f"Variable num: {num}, Variable cad: {cad}")
+
+#-- Establecer una anchura máxima
+print(f"Variable num: {num:10}, Variable cad: {cad:10}---")
+
+#-- Mostrar el valor para depuración
+print(f"Debug: {num=}, {cad=}")
+
+#-- Imprimir numeros en base diferente
+print(f"Num: Decial: {num:d}, Hexa: {num:x}, Binario: {num:b}----")
+
+#-- Establecer tamaño maximo para numeros
+print(f"Num: Decial: {num:5d}, Hexa: {num:4x}, Binario: {num:8b}----")
+
+#-- Rellenar con 0s la izquierda
+print(f"Num: Decial: {num:05d}, Hexa: {num:04x}, Binario: {num:08b}----")
+```
+
+Esta es la salida:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ ./01-f-strings-1.py 
+Variable num: 35, Variable cad: Hola
+Variable num:         35, Variable cad: Hola      ---
+Debug: num=35, cad='Hola'
+Num: Decial: 35, Hexa: 23, Binario: 100011----
+Num: Decial:    35, Hexa:   23, Binario:   100011----
+Num: Decial: 00035, Hexa: 0023, Binario: 00100011----
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ 
+``` 
+
+Las cadenas tienen los siguientes métodos para formatear:
+
+* .rjust() -> Justificación a la derecha
+* .ljust() -> Justificación a la izquierda
+* .center() -> Centrar
+* .zfill() -> Rellenar una cadena numerica con 0s a la izquierda
+
+
+```python
+#!/usr/bin/env python3
+
+num = 35
+cad = "Hola"
+
+#-- Imprimir las variables
+print(f"Variable num: {num}, Variable cad: {cad}")
+
+#-- Establecer una anchura máxima
+print(f"Variable num: {num:10}, Variable cad: {cad:10}---")
+
+#-- Mostrar el valor para depuración
+print(f"Debug: {num=}, {cad=}")
+
+#-- Imprimir numeros en base diferente
+print(f"Num: Decial: {num:d}, Hexa: {num:x}, Binario: {num:b}----")
+
+#-- Establecer tamaño maximo para numeros
+print(f"Num: Decial: {num:5d}, Hexa: {num:4x}, Binario: {num:8b}----")
+
+#-- Rellenar con 0s la izquierda
+print(f"Num: Decial: {num:05d}, Hexa: {num:04x}, Binario: {num:08b}----")
+``` 
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ ./02-str-methods.py 
+*      Hola*
+*Hola      *
+*   Hola   *
+*00576*
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ 
+```
+
+##### 7.2 Accediendo a ficheros
+
+Conviene siempre utilizar `with` para que se cierre automáticamente el fichero (incluso cuando ocurre una excepción)
+
+En este ejemplo se lee el contenido del fichero `file1.txt` y se imprime en la consola. La apertura de los ficheros, por defecto, es en modo lectura:
+
+```
+#!/usr/bin/env python3
+
+#-- Ejemplo de apertura de un fichero de texto
+#-- para su lectura
+with open("file1.txt", encoding="utf-8") as f:
+    text = f.read()
+
+print()
+print("CONTENIDO DEL FICHERO:")
+print("──────────────────────")
+print(text)
+print("──────────────────────")
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ ./03-files-read-text.py 
+
+CONTENIDO DEL FICHERO:
+──────────────────────
+Fichero de texto de prueba
+Holi
+Linea 3...
+Linea 4...
+Fin
+──────────────────────
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$
+```
+
+Y este es un ejemplo de creación del fichero `file2.txt`:
+
+```python
+#!/usr/bin/env python3
+
+FICHERO = "file2.txt"
+
+#-- Ejemplo de apertura de un fichero de texto
+#-- para escritura
+with open("file2.txt", "w", encoding="utf-8") as f:
+    f.write("Fichero de texto creado\n")
+    f.write("Linea 1....\n")
+    f.write("Linea 2...\n")
+    f.write("Linea 3...\n")
+
+print(f"Fichero {FICHERO} creado")
+```
+
+Este es el resultado:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$ cat file2.txt 
+Fichero de texto creado
+Linea 1....
+Linea 2...
+Linea 3...
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-07
+$
+```
+
 
 #### 8. Errores y excepciones
 #### 9. Clases
