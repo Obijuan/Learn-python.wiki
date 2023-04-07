@@ -3641,7 +3641,8 @@ TODO
 https://docs.python.org/3/tutorial/errors.html
 #### 9. Clases
 #### 10. Biblioteca estándar
-
+Unit tests:
+https://docs.python.org/3/library/unittest.html
 # TODO
 ### ANSI
 * secuencias ansi para desplazamientos del cursor: arriba, abajo, derecha, izquierda
