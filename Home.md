@@ -3636,6 +3636,61 @@ https://github.com/FPGAwars/Icestudio-cli
 
 Estoy refactorizando Apio. Para ello necesito entender bien la función subprocess.Popen()... así que voy a hacer ejemplo en este repo...  
 
+Documentación sobre subprocess.Popen(): https://docs.python.org/3/library/subprocess.html
+
+Voy a aprovechar para empezar los ejemplos del capítulo 10
+
+### Tutorial python
+#### 10. Biblioteca estándar (Tour breve)
+
+Enlace al tutorial:
+
+https://docs.python.org/3/tutorial/stdlib.html
+
+##### Operating system interface
+
+El módulo `os` tiene muchas funciones para interactuar con el sistema operativo
+
+```python
+#!/usr/bin/env python3
+
+import os
+
+#-- Imprimir el directorio actual
+print(f"Directorio actual: {os.getcwd()}")
+
+#-- Subir de directorio
+os.chdir("..")
+
+#-- Imprimir el directorio actual
+print(f"Directorio actual: {os.getcwd()}")
+
+#-- Ejecutar un comando en la consola
+ret = os.system('echo "hola"')
+
+#-- Resultado
+#-- Si ret es 0, todo ha ido bien...
+if ret==0:
+  print("OK!!")
+
+#-- Ejecutamos un comando incorrecto
+ret = os.system('fakeee')
+if ret!=0:
+  print("ERROR!!!!!")
+```
+
+Este es el resultado:
+
+```bash
+Directorio actual: /home/obijuan/Develop/Learn-python/Examples/Python-tutorial/Capitulo-10
+Directorio actual: /home/obijuan/Develop/Learn-python/Examples/Python-tutorial
+hola
+OK!!
+sh: 1: fakeee: not found
+ERROR!!!!!
+```
+
+
 
 ---------------
 TODO
