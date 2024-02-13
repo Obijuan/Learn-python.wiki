@@ -3632,8 +3632,12 @@ Creo que esta parte la voy a continuar en el repositorio de Icestudio-cli:
 
 https://github.com/FPGAwars/Icestudio-cli
 
+## 2024-02-13 (Febrero)
+
+Estoy refactorizando Apio. Para ello necesito entender bien la función subprocess.Popen()... así que voy a hacer ejemplo en este repo...  
 
 
+---------------
 TODO
 
 ### Tutorial python
