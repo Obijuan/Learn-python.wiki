@@ -3649,7 +3649,9 @@ https://docs.python.org/3/tutorial/stdlib.html
 
 ##### Operating system interface
 
-El módulo `os` tiene muchas funciones para interactuar con el sistema operativo
+El módulo `os` tiene muchas funciones para interactuar con el sistema operativo. Por ejemplo obtener el directorio de trabajo (`getcwd`) o cambiar de directorio (`chdir`) o ejecutar cualquier otro comando en la consola: `system`
+
+Todos elllos retornan 0 si todo ha ido ok. Si el resultado es diferente de 0, ha ocurrido un error, con ese número (!=0) como código de error
 
 ```python
 #!/usr/bin/env python3
