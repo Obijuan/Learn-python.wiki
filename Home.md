@@ -3858,8 +3858,6 @@ $ ./06-module-sys-stderr.py 2> /dev/null
 Salida normal
 ```
 
-##### 10.5. String Pattern Matching
-
 
 
 ---------------
@@ -3870,6 +3868,7 @@ TODO
 https://docs.python.org/3/tutorial/errors.html
 #### 9. Clases
 #### 10. Biblioteca estándar
+##### 10.5. String Pattern Matching
 Unit tests:
 https://docs.python.org/3/library/unittest.html
 # TODO
