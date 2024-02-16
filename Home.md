@@ -3858,6 +3858,14 @@ $ ./06-module-sys-stderr.py 2> /dev/null
 Salida normal
 ```
 
+### The Python Standard Library  
+
+#### Concurrent Execution
+
+##### subprocess
+
+
+
 
 
 ---------------
