@@ -3816,6 +3816,50 @@ Namespace(filenames=['fich1.txt', 'fich2.txt'], lines=8)
 
 ##### 10.4 Error Output Redirection and Program Termination
 
+Para imprimir en la salida de error usamos `sys.stderr` y para la salida normal: `sys.stdout`. También tenemos `sys.stdin`. Para terminar se utiliza `sys.exit()`
+
+```python
+#!/usr/bin/env python3
+
+import sys
+
+#-- Sacar por la consola estandar
+sys.stdout.write("Salida normal\n")
+
+#-- Sacar por la salida de error
+sys.stderr.write('Error!!\n')
+
+#-- Terminar
+sys.exit()
+```
+
+Si lo ejecutamos tal cual se ven los dos mensajes:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-10
+$ ./06-module-sys-stderr.py 
+Salida normal
+Error!!
+```
+
+Pero ahora podemos distinguir entre los tipos de mensajes. Para que no salga el mensaje normal:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-10
+$ ./06-module-sys-stderr.py > /dev/null
+Error!!
+```
+
+Aquí no sale el mensaje de error
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-10
+$ ./06-module-sys-stderr.py 2> /dev/null
+Salida normal
+```
+
+##### 10.5. String Pattern Matching
+
 
 
 ---------------
