@@ -3647,6 +3647,8 @@ Enlace al tutorial:
 
 https://docs.python.org/3/tutorial/stdlib.html
 
+Lo interesante de la biblioteca estándard es que viene con python. NO hay que instalar nada adicional
+
 ##### Operating system interface
 
 El módulo `os` tiene muchas funciones para interactuar con el sistema operativo. Por ejemplo obtener el directorio de trabajo (`getcwd`) o cambiar de directorio (`chdir`) o ejecutar cualquier otro comando en la consola: `system`
@@ -3811,6 +3813,8 @@ Namespace(filenames=['fich1.txt', 'fich2.txt'], lines=8)
 * Argumento lines: 8
 * Argumento filenames: ['fich1.txt', 'fich2.txt']
 ```
+
+##### 10.4 Error Output Redirection and Program Termination
 
 
 
