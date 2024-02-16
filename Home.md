@@ -3736,6 +3736,82 @@ Esto es lo que se obitene al ejecutarlo:
 
 ##### 10.3 Command Line Arguments
 
+La biblioteca `sys` permite leer los argumentos pasados como parámetros al ejecutar el  programa desde la línea de comandos. Para pasar argumentos desde el vscode hay que añadir la propiedad `args` en el fichero 'launch.json'
+
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python RUN",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "args": ["holi"],
+            "console": "internalConsole",
+            //"console": "integratedTerminal",
+            //"console": "externalTerminal",
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}/${relativeFileDirname}"
+        }
+    ]
+}
+```
+
+Este programa imprime todos los parámetros pasados:
+
+```python
+#!/usr/bin/env python3
+
+import sys
+
+#-- Imprimir la lista de argumentos pasados
+print(sys.argv)
+```
+
+Y esta la salida:
+
+```bash
+['/home/obijuan/Develop/Learn-python/Examples/Python-tutorial/Capitulo-10/04-module-sys.py', 'holi']
+```
+
+El módulo 'argparse' permite trabajar con los parámetros más fácilmente
+
+```python
+#!/usr/bin/env python3
+
+import argparse
+
+parser = argparse.ArgumentParser(
+    prog='top',
+    description='Show top lines from each file')
+parser.add_argument('filenames', nargs='+')
+parser.add_argument('-l', '--lines', type=int, default=10)
+args = parser.parse_args()
+print(args)
+print(f"* Argumento lines: {args.lines}")  
+print(f"* Argumento filenames: {args.filenames}")
+```
+
+Si se ejecuta el programa sin argumentos sale esto:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-10
+$ ./05-module-argparse.py
+usage: top [-h] [-l LINES] filenames [filenames ...]
+top: error: the following arguments are required: filenames
+```
+
+Ahora le pasamos los argumentos:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-python/Examples/Python-tutorial/Capitulo-10
+$ ./05-module-argparse.py fich1.txt fich2.txt --lines 8
+Namespace(filenames=['fich1.txt', 'fich2.txt'], lines=8)
+* Argumento lines: 8
+* Argumento filenames: ['fich1.txt', 'fich2.txt']
+```
+
 
 
 ---------------
