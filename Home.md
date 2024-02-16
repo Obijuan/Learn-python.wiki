@@ -3692,6 +3692,50 @@ sh: 1: fakeee: not found
 ERROR!!!!!
 ```
 
+## 2024-02-16 (Febrero)
+
+### Tutorial python
+#### 10. Biblioteca estándar (Tour breve)
+
+https://docs.python.org/3/tutorial/stdlib.html
+
+##### 10.1 Operating system interface
+
+El módulo `shutil` contiene funciones de más alto nivel para la gestión de archivos: copiar, mover...
+
+```python
+#!/usr/bin/env python3
+
+import shutil
+shutil.copyfile('test/data1.txt', 'test/data2.txt')
+
+shutil.move('test/data2.txt', 'test/data3.txt')
+```
+
+##### 10.2 File Wildcards
+
+El módulo glob permite obtener lista de ficheros utilizando expresiones con comodines
+
+```bash
+#!/usr/bin/env python3
+
+import glob
+
+#-- Leer ficheros python
+python_files = glob.glob('*.py')
+
+#-- Imprimir lista de ficheros python
+print(python_files)
+```
+
+Esto es lo que se obitene al ejecutarlo:
+
+```bash
+['03-module-glob.py', '01-module-os.py', '02-module-shutil.py']
+```
+
+##### 10.3 Command Line Arguments
+
 
 
 ---------------
