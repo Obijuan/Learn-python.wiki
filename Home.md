@@ -3864,6 +3864,52 @@ Salida normal
 
 ##### subprocess
 
+```python
+#!/usr/bin/env python3
+
+import subprocess
+
+#-- Ejecutar "ls -l". La salida no se captura
+result1 = subprocess.run(["ls", "-l"]) 
+
+print(f"{result1.args=}")
+print(f"{result1.returncode=}")
+print(f"{result1.stdout=}")
+print()
+
+#-- Ejecutar "ls -l". Capturando la salida
+result2 = subprocess.run(["ls", "-l"], capture_output=True)
+print(f"{result2.args=}")
+print(f"{result2.returncode=}")
+print(f"{result2.stdout=}")
+print()
+
+#-- Esto tambien captura la salida
+result3 = subprocess.run(["ls", "-l"], stdout=subprocess.PIPE)
+print(f"{result3.args=}")
+print(f"{result3.returncode=}")
+print(f"{result3.stdout=}")
+print(result3)
+```
+
+Este es el resultado:
+
+```bash
+total 4
+-rwxrwxr-x 1 obijuan obijuan 623 feb 16 20:46 01-Subprocess.py
+result1.args=['ls', '-l']
+result1.returncode=0
+result1.stdout=None
+
+result2.args=['ls', '-l']
+result2.returncode=0
+result2.stdout=b'total 4\n-rwxrwxr-x 1 obijuan obijuan 623 feb 16 20:46 01-Subprocess.py\n'
+
+result3.args=['ls', '-l']
+result3.returncode=0
+result3.stdout=b'total 4\n-rwxrwxr-x 1 obijuan obijuan 623 feb 16 20:46 01-Subprocess.py\n'
+CompletedProcess(args=['ls', '-l'], returncode=0, stdout=b'total 4\n-rwxrwxr-x 1 obijuan obijuan 623 feb 16 20:46 01-Subprocess.py\n')
+```
 
 
 
