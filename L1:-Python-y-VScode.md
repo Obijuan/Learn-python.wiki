@@ -10,6 +10,7 @@
 * [Programa Hola mundo](#programa-hola-mundo)  
   * [Ejecutando el programa](#ejecutando-el-programa)  
   * [Depurando el programa](#depurando-el-programa)  
+    * [Establecer los puntos de ruptura](#establecer-los-puntos-de-ruptura)  
 
 🚧 TODO 🚧
 
