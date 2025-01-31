@@ -95,6 +95,13 @@ Lo que hace este comando es arrancar el intérprete de python en modo **servidor
 
 ### Dando un paso
 
+Lo siguiente es ejecutar la instrucción marcada. Esta acción se denomina **dar un paso** (step over). Para hacerlo hay que pinchar en el icono indicado que aparece en la parte superior
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-08.png)  
+
+Al hacerlo se ejecuta la instrucción, que en este caso es la que produce la impresión de "hola mundo" en la consola,y como es la última instrucción se termina automáticamente la depuración, obteniéndose el mismo resultado que cuando se ejecuta del tirón
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-09.png)  
 
 
 🚧 TODO 🚧
