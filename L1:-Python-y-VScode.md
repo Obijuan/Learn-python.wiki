@@ -37,9 +37,8 @@ Como están las extensiones de python instaladas vemos que **vscode** resalta la
 
 Para ejecutar el programa pinchamos en el **botón de Play** que hay en la esquina superior derecha
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-02.png)  
 
-
-(Imagen)  
 
 🚧 TODO 🚧
 
