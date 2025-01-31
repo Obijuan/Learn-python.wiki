@@ -77,6 +77,22 @@ El primer paso es establecer al menos **un punto de ruptura**. Es la línea dond
 
 ### Ejecutando el programa en modo depuración
 
+Ahora pinchamos en el **desplagle** que hay a la derecha del **botón de ejecución** y seleccionamos la opción `Python Debugger: Debug Python File`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-06.png)  
+
+El programa se empieza a **ejecutar**, en modo depuración, hasta que se alcanza el **breakpoint** y se detiene. La línea con el breakpoint se marca con un fondo diferente para resaltar el hecho de que esta será la **siguiente instrucción a ejecutar**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-07.png)  
+
+El comando usado para ejecutar el programa lo vemos en la nueva consola que aparece. Este comando es diferente al que aparece cuando se ejecuta el programa normalmente. Esto es lo que aparece:
+
+``` bash
+obijuan@JANEL:~/Develop/Learn-python$ /usr/bin/env /bin/python /home/obijuan/.vscode/extensions/ms-python.debugpy-2024.14.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 57367 -- /home/obijuan/Develop/Learn-python/wiki/L1/Ejemplos/hola_mundo.py
+```
+Lo que hace este comando es arrancar el intérprete de python en modo **servidor**, que queda a la espera de recibir las instrucciones del vscode. Como parámetro se le pasa el fichero python a depurar: `hola_mundo.py`
+
+### Dando un paso
 
 
 
