@@ -27,13 +27,15 @@ Este es el resultado. Así se puede comprobar que están instaladas
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/extension-01.png)  
 
-# Hola Mundo
+# Programa Hola Mundo
 
 Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar que todo funciona. Abrimos el fichero `hola_mundo.py` (o lo escribimos desde cero). Supondremos que tenemos abierto el repositorio de este tutorial. Todos los directorios los usaremos relativamente a este repo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-01.png)  
 
 Como están las extensiones de python instaladas vemos que **vscode** resalta la sintáxis. En la parte inferior se indica que es un programa en python. También aparece, a su derecha, la **versión de python** instalada en el sistema, y es la que usará la extensión por defecto. Todo esto se ha hecho automáticamente
+
+## Ejecutando el programa
 
 Para ejecutar el programa pinchamos en el **botón de Play** que hay en la esquina superior derecha
 
@@ -57,6 +59,7 @@ Si volvemos a pinchar en el **botón de ejecución** se ejecuta de nuevo, en el 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-04.png)  
 
+¡Y ya está! Así de fácil es ejecutar un programa básico en python, desde el vscode
 
 🚧 TODO 🚧
 
