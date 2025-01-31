@@ -2,3 +2,9 @@
 
 🚧 TODO 🚧
 
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
