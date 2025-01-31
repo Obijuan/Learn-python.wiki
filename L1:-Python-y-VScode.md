@@ -39,6 +39,24 @@ Para ejecutar el programa pinchamos en el **botón de Play** que hay en la esqui
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-02.png)  
 
+Se abre un **terminal** en la parte derecha del visual code, en el directorio raiz del repositorio, que en este caso es `~/develop/Learn-python`. Se ejecuta el fichero `hola_mundo.py` especificando su ruta relativa
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-03.png)  
+
+Efectivamente comprobamos que el mensasje `Hola mundo` aparece, y se vuelve al terminal. El proceso es muy rápido. 
+
+Esto es lo que aparece en el terminal:
+
+``` bash
+obijuan@JANEL:~/Develop/Learn-python$ /bin/python3 /home/obijuan/Develop/Learn-python/wiki/L1/Ejemplos/hola_mundo.py
+Hola mundo
+obijuan@JANEL:~/Develop/Learn-python$
+```
+
+Si volvemos a pinchar en el **botón de ejecución** se ejecuta de nuevo, en el propio terminal. De manera similar a como lo hubiésemos hecho manualmente
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-04.png)  
+
 
 🚧 TODO 🚧
 
