@@ -65,6 +65,19 @@ Si volvemos a pinchar en el **botón de ejecución** se ejecuta de nuevo, en el 
 
 ## Depurando el programa
 
+Lo más interesante de la extensión de python es que podemos **depurar** el programa, ejecutándolo **paso a paso**. El programa hola_mundo apenas tiene nada que depurar, pero lo usaremos para mostrar el proceso
+
+### Establecer los puntos de ruptura
+
+El primer paso es establecer al menos **un punto de ruptura**. Es la línea donde queremos que se detenga la ejecución del programa, para examinar las variables y ejecutar instrucciones paso a paso. En el caso del **hola mundo** sólo hay una línea. Colocamos ahí el **punto de ruptura** (Breakpoint), pinchando a la izquierda del número de línea
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-05.png)  
+
+### Ejecutando el programa en modo depuración
+
+
+
+
 🚧 TODO 🚧
 
 
