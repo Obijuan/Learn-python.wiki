@@ -62,6 +62,8 @@ Si volvemos a pinchar en el **botón de ejecución** se ejecuta de nuevo, en el 
 
 ¡Y ya está! Así de fácil es ejecutar un programa básico en python, desde el vscode
 
+## Depurando el programa
+
 🚧 TODO 🚧
 
 
