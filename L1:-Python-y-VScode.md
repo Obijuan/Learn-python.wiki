@@ -19,7 +19,12 @@ Para trabajar con **Python** desde **VScode** instalamos las siguientes **extens
 * [Python Debugger](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy)  
 * [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)  
 
-(Imagen)  
+Este es el resultado. Así se puede comprobar que están instaladas
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/extension-01.png)  
+
+
+🚧 TODO 🚧
 
 
 
