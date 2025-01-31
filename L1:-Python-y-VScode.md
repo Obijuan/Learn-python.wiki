@@ -31,6 +31,8 @@ Este es el resultado. Así se puede comprobar que están instaladas
 
 Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar que todo funciona. Abrimos el fichero `hola_mundo.py` (o lo escribimos desde cero). Supondremos que tenemos abierto el repositorio de este tutorial. Todos los directorios los usaremos relativamente a este repo
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-01.png)  
+
 (Imagen)  
 
 🚧 TODO 🚧
