@@ -1,4 +1,4 @@
-### [Página principal](https://github.com/myTeachingURJC/Mecatronica/wiki)
+### [Página principal](https://github.com/Obijuan/Learn-python/wiki)
 
 ---
 
