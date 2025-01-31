@@ -35,6 +35,10 @@ Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar q
 
 Como están las extensiones de python instaladas vemos que **vscode** resalta la sintáxis. En la parte inferior se indica que es un programa en python. También aparece, a su derecha, la **versión de python** instalada en el sistema, y es la que usará la extensión por defecto. Todo esto se ha hecho automáticamente
 
+Para ejecutar el programa pinchamos en el **botón de Play** que hay en la esquina superior derecha
+
+
+
 (Imagen)  
 
 🚧 TODO 🚧
