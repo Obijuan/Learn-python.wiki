@@ -27,8 +27,11 @@ Este es el resultado. Así se puede comprobar que están instaladas
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/extension-01.png)  
 
-
 # Hola Mundo
+
+Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar que todo funciona. Abrimos el fichero `hola_mundo.py` (o lo escribimos desde cero). Supondremos que tenemos abierto el repositorio de este tutorial. Todos los directorios los usaremos relativamente a este repo
+
+(Imagen)  
 
 🚧 TODO 🚧
 
