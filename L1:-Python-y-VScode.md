@@ -6,6 +6,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Extensiones](#extensiones)  
 
 🚧 TODO 🚧
 
