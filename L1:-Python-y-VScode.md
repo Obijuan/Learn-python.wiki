@@ -7,8 +7,8 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Extensiones](#extensiones)  
-* [Programa Hola mundo](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode#programa-hola-mundo)  
-  * [Hola Mundo](#hola-mundo)  
+* [Programa Hola mundo](#programa-hola-mundo)  
+  * [Ejecutando el programa](#ejecutando-el-programa)  
 
 🚧 TODO 🚧
 
