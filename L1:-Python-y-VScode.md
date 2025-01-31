@@ -33,6 +33,8 @@ Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar q
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-01.png)  
 
+Como están las extensiones de python instaladas vemos que **vscode** resalta la sintáxis. En la parte inferior se indica que es un programa en python. También aparece, a su derecha, la **versión de python** instalada en el sistema, y es la que usará la extensión por defecto. Todo esto se ha hecho automáticamente
+
 (Imagen)  
 
 🚧 TODO 🚧
