@@ -8,3 +8,4 @@
 
 # Licencia
 
+![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)    
