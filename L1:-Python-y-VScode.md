@@ -9,6 +9,7 @@
 * [Extensiones](#extensiones)  
 * [Programa Hola mundo](#programa-hola-mundo)  
   * [Ejecutando el programa](#ejecutando-el-programa)  
+  * [Depurando el programa](#ejecutando-el-programa)  
 
 🚧 TODO 🚧
 
