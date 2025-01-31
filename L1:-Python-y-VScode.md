@@ -112,6 +112,7 @@ Una vez realizada la primera depuración, el icono de la esquina superior derech
 
 En la misma consola de depuración se ejecuta de nuevo el comando, a continuación del mostrado en la depuración anterior
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-11.png)   
 
 🚧 TODO 🚧
 
