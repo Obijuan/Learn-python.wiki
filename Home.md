@@ -1,6 +1,8 @@
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/Portada/portada.svg)  
 
-🚧 TODO 🚧
+# Información
+
+Mis notas sobre programación en Lenguaje python
 
 # Autor
 
