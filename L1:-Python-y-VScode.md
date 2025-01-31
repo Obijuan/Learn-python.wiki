@@ -12,6 +12,7 @@
   * [Depurando el programa](#depurando-el-programa)  
     * [Establecer los puntos de ruptura](#establecer-los-puntos-de-ruptura)  
     * [Ejecutando el programa en modo depuración](#ejecutando-el-programa-en-modo-depuraci%C3%B3n)  
+    * [Dando un paso](#dando-un-paso)  
 
 🚧 TODO 🚧
 
