@@ -103,6 +103,7 @@ Al hacerlo se ejecuta la instrucción, que en este caso es la que produce la imp
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-09.png)  
 
+### Depurando de nuevo  
 
 🚧 TODO 🚧
 
