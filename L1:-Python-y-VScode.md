@@ -240,6 +240,8 @@ Al hacerlo el programa se termina (por eso no se imprimen el resto de mensajes e
 
 En esta **animación** lo vemos en funcionamiento
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-debug-2.gif)  
+
 🚧 TODO 🚧
 
 
