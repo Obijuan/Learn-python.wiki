@@ -9,6 +9,7 @@
 * [Extensiones](#extensiones)  
 * [Programa Hola mundo](#programa-hola-mundo)  
   * [Ejecutando el programa](#ejecutando-el-programa)  
+    * [Animación de la ejecución](#animaci%C3%B3n-de-la-ejecuci%C3%B3n)  
   * [Depurando el programa](#depurando-el-programa)  
     * [Establecer los puntos de ruptura](#establecer-los-puntos-de-ruptura)  
     * [Ejecutando el programa en modo depuración](#ejecutando-el-programa-en-modo-depuraci%C3%B3n)  
