@@ -35,7 +35,13 @@ Este es el resultado. Así se puede comprobar que están instaladas
 
 # Programa Hola Mundo
 
-Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar que todo funciona. Abrimos el fichero `hola_mundo.py` (o lo escribimos desde cero). Supondremos que tenemos abierto el repositorio de este tutorial. Todos los directorios los usaremos relativamente a este repo
+Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar que todo funciona.  Este programa sólo tiene una instrucción: `print()`, para imprimir una cadena en la consola
+
+``` python
+print("Hola mundo")
+```
+
+Abrimos el fichero `hola_mundo.py` (o lo escribimos desde cero). Supondremos que tenemos abierto el repositorio de este tutorial. Todos los directorios los usaremos relativamente a este repo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-01.png)  
 
@@ -113,6 +119,8 @@ Una vez realizada la primera depuración, el icono de la esquina superior derech
 En la misma consola de depuración se ejecuta de nuevo el comando, a continuación del mostrado en la depuración anterior
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-11.png)   
+
+### Terminando la depuración
 
 🚧 TODO 🚧
 
