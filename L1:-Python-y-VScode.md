@@ -75,6 +75,12 @@ Si volvemos a pinchar en el **botón de ejecución** se ejecuta de nuevo, en el 
 
 ¡Y ya está! Así de fácil es ejecutar un programa básico en python, desde el vscode
 
+### Animación de la ejecución
+
+En esta **animación** se muestra el proceso completo de **ejecución del Hola mundo**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-execute.gif)  
+
 ## Depurando el programa
 
 Lo más interesante de la extensión de python es que podemos **depurar** el programa, ejecutándolo **paso a paso**. El programa hola_mundo apenas tiene nada que depurar, pero lo usaremos para mostrar el proceso
