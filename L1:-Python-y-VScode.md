@@ -242,6 +242,8 @@ En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-debug-2.gif)  
 
+## Poniendo dos puntos de ruptura
+
 🚧 TODO 🚧
 
 
