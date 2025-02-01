@@ -130,7 +130,7 @@ En este ejemplo el programa está detenido en la única línea que hay. Si param
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-12.png)  
 
-Vemos cómo en la segunda depuración NO aparece el mensaje "Hola mundo"
+Vemos cómo en la segunda depuración **NO aparece** el mensaje "Hola mundo"
 
 
 
