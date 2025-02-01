@@ -19,6 +19,7 @@
     * [Animación de la depuración](#animaci%C3%B3n-de-la-depuraci%C3%B3n)  
 * [Segundo programa: Imprimiendo mensajes en la consola](#segundo-programa-imprimiendo-mensajes-en-la-consola)  
   * [Ejecución](#ejecuci%C3%B3n)  
+  * [Parando y reanudando](#parando-y-reanudando)  
 🚧 TODO 🚧
 
 # Introducción
