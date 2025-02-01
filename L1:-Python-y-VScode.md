@@ -21,6 +21,7 @@
   * [Ejecución](#ejecuci%C3%B3n)  
   * [Parando y reanudando](#parando-y-reanudando)  
   * [Reiniciando la depuración](#reiniciando-la-depuraci%C3%B3n)  
+  * [Poniendo dos puntos de ruptura](#poniendo-dos-puntos-de-ruptura)  
 
 
 # Introducción
