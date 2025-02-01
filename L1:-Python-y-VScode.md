@@ -230,6 +230,16 @@ En esta **animación** se muestra el proceso completo
 
 ## Reiniciando la depuración
 
+En cualquier momento podemos volver a reiniciar la depuración, sin necesidad de terminarla primero. Para hacerlo hay que pinchar en el icono de **restart**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-08.png)  
+
+Al hacerlo el programa se termina (por eso no se imprimen el resto de mensajes en la consola), y se vuelve a ejecutar desde el comienzo. Al ejecutarse se detiene en el primer punto de ruptura
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-09.png)  
+
+En esta **animación** lo vemos en funcionamiento
+
 🚧 TODO 🚧
 
 
