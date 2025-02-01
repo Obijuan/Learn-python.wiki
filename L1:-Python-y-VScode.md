@@ -200,7 +200,23 @@ Vamos a poner un punto de ruptura, ejectar dos instrucciones paso a paso y luego
 
 Primero ponemos un punto de ruptura en la **línea 10**
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-2.png)  
 
+Entramos en el **modo depuración**. Se empieza a ejecutar el programa y se para al llegar a la **línea 10** (que no se llega a ejecutar)
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-03.png)  
+
+Damos un paso. Se imprime el siguiente mensaje y se para
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-04.png)  
+
+Damos otro paso más. Se imprime el mensaje y se para
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-05.png)  
+
+Para **reanudar la ejecución** del programa hay que pinchar en el icono de **continuar**:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-06.png)  
 
 
 
