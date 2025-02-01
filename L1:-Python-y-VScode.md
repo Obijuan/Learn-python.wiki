@@ -257,6 +257,9 @@ Si ahora pinchamos en el botón de **continuar**, se continua la ejecución hast
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-12.png)   
 
+En esta **animación** vemos el proceso en funcionamiento:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-debug-3.gif)  
 
 🚧 TODO 🚧
 
