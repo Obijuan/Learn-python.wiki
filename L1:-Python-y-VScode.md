@@ -146,5 +146,9 @@ Vemos cómo en la segunda depuración **NO aparece** el mensaje "Hola mundo"
 
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-execute.gif)  
+
+
+
 
 
