@@ -155,6 +155,38 @@ En esta otra **animación** se realiza una primera depuración completa. Al term
 
 # Segundo programa: Imprimiendo mensajes en la consola
 
+En este segundo programa sólo utilizamos la instrucción **print()**, pero muchas veces. De esta forma podremos situar puntos de ruptura en sitios diferentes, y practicaremos mejor la depuración. También aprovechamos para incluir **comentarios** y **caracteres unicode**
+
+``` python
+# ──────────────────────────────────────────────────────
+# ── Hola mundo 2: Imprimiendo mensajes en la consola
+# ──────────────────────────────────────────────────────
+
+print("══════════════════════════════")
+print("Mensaje 1")
+print("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+print("Mensaje 2")
+print("──────────────────────────────")
+print("Mensaje 3")
+print("┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅")
+print("Mensaje 4")
+print("┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄")
+print("Mensaje 5")
+print("╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌")
+print("Mensaje 6")
+print("╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶")
+print("Mensaje 7")
+print("▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁")
+print("Mensaje 8")
+print("▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂")
+print("Mensaje 9")
+print("▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃")
+print("Mensaje 10")
+print("▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄")
+print("Mensaje 11")
+print("▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅")
+print("✅ OK")
+```
 
 
 🚧 TODO 🚧
