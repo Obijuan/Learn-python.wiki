@@ -148,7 +148,11 @@ En esta **animación** se resume el **proceso de depurado** del Hola mundo. Se a
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-debug-1.gif)  
 
-🚧 TODO 🚧
+En esta otra **animación** se realiza una primera depuración completa. Al terminarla se observa cómo el botón de ejecución se ha cambiado por el botón de comenzar la depuración. Se realiza una segunda depuración. Al realizar la tercera depuración se detiene, antes de terminar el programa, por lo que no sale el último mensaje hola mundo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-debug-2.gif)  
+
+🚧 TODO 🚧
+
+
 
