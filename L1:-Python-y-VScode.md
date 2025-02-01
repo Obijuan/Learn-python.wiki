@@ -150,5 +150,5 @@ En esta **animación** se resume el **proceso de depurado** del Hola mundo. Se a
 
 🚧 TODO 🚧
 
-
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-debug-2.gif)  
 
