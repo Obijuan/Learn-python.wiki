@@ -152,6 +152,10 @@ En esta otra **animación** se realiza una primera depuración completa. Al term
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-debug-2.gif)  
 
+# Segundo programa: Imprimiendo mensajes en la consola
+
+
+
 🚧 TODO 🚧
 
 
