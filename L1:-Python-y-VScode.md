@@ -141,7 +141,7 @@ En este ejemplo el programa está detenido en la única línea que hay. Si param
 
 Vemos cómo en la segunda depuración **NO aparece** el mensaje "Hola mundo"
 
-
+### Animación de la depuración
 
 🚧 TODO 🚧
 
