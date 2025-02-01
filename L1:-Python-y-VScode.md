@@ -219,6 +219,12 @@ Para **reanudar la ejecución** del programa hay que pinchar en el icono de **co
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-06.png)  
 
+Al hacerlo se completa la ejecución y se muestran el resto de mensajes
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-07.png)  
+
+En esta **animación** se muestra el proceso completo
+
 
 
 🚧 TODO 🚧
