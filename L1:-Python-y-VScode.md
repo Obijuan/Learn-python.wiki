@@ -47,6 +47,8 @@ Abrimos el fichero `hola_mundo.py` (o lo escribimos desde cero). Supondremos que
 
 Como están las extensiones de python instaladas vemos que **vscode** resalta la sintáxis. En la parte inferior se indica que es un programa en python. También aparece, a su derecha, la **versión de python** instalada en el sistema, y es la que usará la extensión por defecto. Todo esto se ha hecho automáticamente
 
+En los siguientes apartados vamos a **ejecutar** este **mini-programa** y **depurarlo**. El objetivo es aprender la **mećanica de ejecución**, y también la **mecánica de la depuración**. Los conceptos de depuración que vamos a aprender son **Dar un paso** y **terminar la depuración**
+
 ## Ejecutando el programa
 
 Para ejecutar el programa pinchamos en el **botón de Play** que hay en la esquina superior derecha
