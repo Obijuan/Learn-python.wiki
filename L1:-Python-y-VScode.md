@@ -21,7 +21,7 @@
   * [Ejecución](#ejecuci%C3%B3n)  
   * [Parando y reanudando](#parando-y-reanudando)  
   * [Reiniciando la depuración](#reiniciando-la-depuraci%C3%B3n)  
-🚧 TODO 🚧
+
 
 # Introducción
 
