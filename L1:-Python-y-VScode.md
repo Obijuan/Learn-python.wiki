@@ -227,6 +227,8 @@ En esta **animación** se muestra el proceso completo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-debug-1.gif)  
 
+## Reiniciando la depuración
+
 🚧 TODO 🚧
 
 
