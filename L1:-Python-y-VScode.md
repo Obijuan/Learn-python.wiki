@@ -192,6 +192,10 @@ print("✅ OK")
 
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-1.png)  
+
+
+
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
 
