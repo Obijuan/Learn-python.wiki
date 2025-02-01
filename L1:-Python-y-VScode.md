@@ -194,6 +194,16 @@ Lo primero es ejecutar el programa, como ya sabemos. Este es el resultado
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-1.png)  
 
+## Parando y reanudando
+
+Vamos a poner un punto de ruptura, ejectar dos instrucciones paso a paso y luego reanudar la ejecución del programa
+
+Primero ponemos un punto de ruptura en la **línea 10**
+
+
+
+
+
 🚧 TODO 🚧
 
 
