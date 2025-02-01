@@ -122,6 +122,10 @@ En la misma consola de depuración se ejecuta de nuevo el comando, a continuaci�
 
 ### Terminando la depuración
 
+
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-12.png)  
+
 🚧 TODO 🚧
 
 
