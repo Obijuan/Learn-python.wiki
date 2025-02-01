@@ -245,6 +245,19 @@ En esta **animación** lo vemos en funcionamiento
 
 ## Poniendo dos puntos de ruptura
 
+En nuestros programas podemos poner **TODOS LOS BREAKPOINT QUE QUERAMOS**. En nuestro ejemplo vamos a situar dos puntos de ruptura, uno en la **línea 10** y otro en la **línea 20**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-10.png)  
+
+Al ejecutar el programa se para en el primer punto de ruptura
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-11.png)  
+
+Si ahora pinchamos en el botón de **continuar**, se continua la ejecución hasta que se alcanza el segundo punto de ruptura, donde se vuelve a parar
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-12.png)   
+
+
 🚧 TODO 🚧
 
 
