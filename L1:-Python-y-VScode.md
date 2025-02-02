@@ -415,6 +415,10 @@ Al apretarlo se ejecutan todas las instrucciones que quedan en la función, por 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-14.png)  
 
+En esta **animación** se muestra el proceso. Se pone un breakpoint dentro de la función `print_bloque1()` y se llega al ámbito anterior apretando el botón de **step out**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-debug-4.gif)  
+
 🚧 TODO 🚧
 
 
