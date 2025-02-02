@@ -365,6 +365,18 @@ Al ejecutar **step into** el depurador se mete en la función y se para en su pr
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-07.png)  
 
+Seguimos ejecutando las instrucciones paso a paso, viendo cómo aparecen los mensajes en la consola, uno por cada paso, hasta llegar a la última instrucción de la función
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-08.png)  
+
+Al ejecutar ese paso, el depurador automáticamente sale de la función en entra en el **ámbito anterior**, donde fue llamada la función. El depurador se queda señalando el nombre de la función, pero ojo, la función ya se ha ejecutado
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-09.png)  
+
+Al ejecutar el siguiente paso ya se marca la siguiente instrucción. Este es el realidad un **paso virtual**. No ha ejecutado nada, simplmente nos está informando de cuál es la siguiente instrucción a ejecutar
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-10.png)  
+
 
 
 🚧 TODO 🚧
