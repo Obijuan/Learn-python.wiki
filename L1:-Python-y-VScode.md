@@ -22,6 +22,7 @@
   * [Parando y reanudando](#parando-y-reanudando)  
   * [Reiniciando la depuración](#reiniciando-la-depuraci%C3%B3n)  
   * [Poniendo dos puntos de ruptura](#poniendo-dos-puntos-de-ruptura)  
+* [Tercer programa: Imprimiendo mensajes desde funciones](#tercer-programa-imprimiendo-mensajes-desde-funciones)  
 
 
 
