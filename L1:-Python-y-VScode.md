@@ -325,9 +325,26 @@ Lo ejecutamos para comprobar que funciona. La salida en la consola es exactament
 
 ## Paso sobre la función
 
+La operación de **dar un paso** (step) se produce dentro del ámbito en el que nos encontramos. Inicialmente el ámbito es el del programa principal. Si el punto de ruptura está en el programa principal, **TODOS** los pasos dados harán que estemos siempre en ese ámbito
+
+Así, si el siguiente paso es la **llamada a una función**, y ejecutamos la operación de **step**, se ejecutará la función completamente y se parará en la siguiente instrucción a continuación de la llamada. **NO se depurará dentro de la función**
+
+Para comprobarlo ponemos un **breakpoint** en la **linea 32**, que es donde se llama a la función `print_bloque1()`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-02.png)  
+
+Ahora arrancamos la **depuración**. El programa comienza a ejecutarse, se imprimen los primeros mensajes y se para en el breakpoint que hemos colocado
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-03.png)  
+
+Ahora ejecutamos **el paso**. La función `print_bloque1()` se ejecuta totalmente, por ello en la consola aparecen de golpe los mensajes del 3 al 5
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-04.png)  
+
+Efectivamente hemos comprobado que al ejecutar una función (dar un paso) el depurador nos mantiene en el **mismo ámbito** en el que estábamos. En esta caso el depurador se mantiene **dentro del programa principal**
+
 🚧 TODO 🚧
-* Punto de ruptura en la llamada a la función
-* Al ejecutar step se ejecuta la función completa
+
 
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
