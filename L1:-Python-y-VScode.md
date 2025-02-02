@@ -426,7 +426,8 @@ En esta **animación** se muestra el proceso. Se pone un breakpoint dentro de la
 
 🚧 TODO 🚧
 
-
+* Dos puntos de ruptura en main
+* Dos en las funciones (uno en cada una)  
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
 
