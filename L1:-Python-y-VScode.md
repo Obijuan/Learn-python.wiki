@@ -27,7 +27,8 @@
   * [Paso sobre la función](#paso-sobre-la-funci%C3%B3n)  
   * [Entrar en la función (step into)](#entrar-en-la-funci%C3%B3n-step-into)  
   * [Breakpoint dentro de la función](#breakpoint-dentro-de-la-funci%C3%B3n)  
-  * [Saliendo de la función (step out)](#saliendo-de-la-funci%C3%B3n-step-out)  
+  * [Saliendo de la función (step out)](#saliendo-de-la-funci%C3%B3n-step-out) 
+  * [Poniendo varios puntos de ruptura](#poniendo-varios-puntos-de-ruptura)   
 
 
 
