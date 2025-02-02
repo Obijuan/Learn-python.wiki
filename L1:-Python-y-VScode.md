@@ -317,7 +317,9 @@ print("✅ OK")
 
 ## Ejecución
 
-🚧 TODO 🚧
+Lo ejecutamos para comprobar que funciona. La salida en la consola es exactamente la misma que el ejemplo anterior. Son los mismos mensajes, pero se imprimen desde diferentes ámbitos de nuestro programa
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-01.png)  
 
 
 ## Paso sobre la función
