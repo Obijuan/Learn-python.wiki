@@ -422,12 +422,43 @@ En esta **animación** se muestra el proceso. Se pone un breakpoint dentro de la
 
 ## Poniendo varios puntos de ruptura
 
+En los programas podemos poner todos los puntos de ruptura que queramos, y en cualquiera de los ámbitos. Se puede llegar de uno a otro fácilmente mediante la opción de **continuar**
 
+Para comprobar el funcionamiento ponemos **5 puntos de ruptura**, en las líneas 10, 18, 28, 34 y 41. Tres de ellos están en el programa principal, uno en la función `print_bloque1()` y otro en `print_bloque2()`
+
+En este pantallazo sólo se ven los 3 primeros breakpoints
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-15.png)  
+
+Lanzamos la depuración, y se detiene en el **primer breakpoint**: el de la **línea 28**, que es el que está en el ámbito del **main**. En la parte de la izquierda, en la sección que pone Breakpoints vemos todos los breakpoints activos. Los checkslist que tienen se usan para activar/desactivar cada breakpoint, sin tener que navegar a su número de línea
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-16.png)  
+
+Si ahora pulsamos en el botón de **continue**, se ejecutan las instrucciones hasta llegar al **segundo breakpoint**, el de la **línea 10** que ahora está en la función `print_bloque1()`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-17.png)  
+
+Volvemos a pulsar en **continue**. Ahora se para en el **tercer breakpoint**, en la línea 35 del ámbito **main**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-18.png)  
+
+Pulsamos en **continue** una vez más. El **cuarto breakpoint** es el de la línea 18 en la función `print_bloque2()`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-19.png)  
+
+Volvemos a apretar en **continue**. El **quinto breakpoint** en el de la línea 15 en el ámbito **main**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-20.png)  
+
+Si apretamos **continue** una última vez se termina el programa y se imprimen los últimos mensajes
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-21.png)  
+
+En esta **animación** vemos el proceso completo
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-debug-5.gif)  
 
 🚧 TODO 🚧
-
-* Dos puntos de ruptura en main
-* Dos en las funciones (uno en cada una)  
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
 
