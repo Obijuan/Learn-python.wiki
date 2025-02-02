@@ -383,6 +383,10 @@ Al ejecutar el siguiente paso ya se marca la siguiente instrucción. Este es el 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-10.png)  
 
+En esta **animación** se muestra el proceso completo. Se pone un breakpoint en la línea 32 y se **entra en la función** (step into). Se ejecutan las instrucciones paso a paso hasta llegar al ámbito principal, donde se **continúa** ejecutando el resto de instrucciones del tirón
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-debug-2.gif)  
+
 ## Breakpoint dentro de la función
 
 Los puntos de ruptura se pueden colocar en **cualquier instrucción**. Por ejemplo podemos poner uno dentro de una instrución de una función. En ese caso el programa se ejecuta igualmente y se para en esa instrucción dentro de la función
