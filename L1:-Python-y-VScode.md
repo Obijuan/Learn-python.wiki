@@ -377,6 +377,7 @@ Al ejecutar el siguiente paso ya se marca la siguiente instrucción. Este es el 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-10.png)  
 
+## Breakpoint dentro de la función
 
 
 🚧 TODO 🚧
