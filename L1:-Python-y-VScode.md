@@ -347,6 +347,10 @@ Ahora ejecutamos **el paso**. La función `print_bloque1()` se ejecuta totalment
 
 Efectivamente hemos comprobado que al ejecutar una función (dar un paso) el depurador nos mantiene en el **mismo ámbito** en el que estábamos. En esta caso el depurador se mantiene **dentro del programa principal**
 
+En esta **animación** se muestra el proceso completo. Se pone el breakpoint en la línea 32 y se ejecutan **todas** las instrucciones paso a paso hasta llegar al final. Entre esas instrucciones están las llamadas a las funciones `print_bloque1()` y `print_bloque2()` que se ejecutan de golpe
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-debug-1.gif)  
+
 ## Entrar en la función (step into)
 
 Mientas depuramos nos puede interesar **entrar en la función**, para seguir ejecutando las instrucciones paso a paso **dentro** de la función. Cuando el programa está detenido sobre la llamada a la función, pulsamos la opción **step into** en los botones de depuración. El depurador entra en la función y se detiene en su primera instrucción
