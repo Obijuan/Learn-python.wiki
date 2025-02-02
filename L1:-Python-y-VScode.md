@@ -315,7 +315,16 @@ print("▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅�
 print("✅ OK")
 ```
 
+## Ejecución
+
 🚧 TODO 🚧
+
+
+## Paso sobre la función
+
+🚧 TODO 🚧
+* Punto de ruptura en la llamada a la función
+* Al ejecutar step se ejecuta la función completa
 
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
