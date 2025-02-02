@@ -6,7 +6,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Extensiones](#extensiones)  
+* [Extensiones de VScode](#extensiones-de-vscode)  
 * [Programa Hola mundo](#programa-hola-mundo)  
   * [Ejecutando el programa](#ejecutando-el-programa)  
     * [Animación de la ejecución](#animaci%C3%B3n-de-la-ejecuci%C3%B3n)  
