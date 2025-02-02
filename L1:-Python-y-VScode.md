@@ -419,6 +419,10 @@ En esta **animación** se muestra el proceso. Se pone un breakpoint dentro de la
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-debug-4.gif)  
 
+## Poniendo varios puntos de ruptura
+
+
+
 🚧 TODO 🚧
 
 
