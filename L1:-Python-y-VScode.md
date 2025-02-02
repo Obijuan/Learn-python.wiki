@@ -352,6 +352,20 @@ Para comprobarlo usamos el mismo escenario que el apartado anterior. Colocamos u
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-02.png)  
 
+Comenzamos la depuración hasta que se pare en el breakpoint. Lo siguiente será pinchar en el botón de **step into**, que está marcado en rojo en el pantallazo
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-05.png)  
+
+Al ejecutar **step into** el depurador se mete en la función y se para en su primera instrucción
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-06.png)  
+
+¡Estamos dentro de la función! Ahí podemos ejecutar las instrucciones paso a paso con normalidad. En el siguiente paso se imprime el mensaje, y se para:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-07.png)  
+
+
+
 🚧 TODO 🚧
 
 
