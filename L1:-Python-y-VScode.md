@@ -399,6 +399,10 @@ Depuramos el programa, y se para en el **breakpoint**, dentro de la función. En
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-12.png)  
 
+En esta **animación** se muestra el resultado. Se coloca un breakpoint dentro de la función `print_bloque1()` (Línea 10) y se comprueba que la ejecución se detiene ahí. Luego se **continúa** con la ejecución completa
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-debug-3.gif)  
+
 ## Saliendo de la función (step out)  
 
 Cuando estamos depurando dentro de una función podemos ejecutar las instrucciones paso a paso (step). También podemos entrar en otras funciones (step into). Y por supuesto, podemos ejecutar **todas las instrucciones** dentro de la función hasta que termine. Esto es lo que se llama **salir de la función** (step out)
