@@ -380,6 +380,17 @@ Al ejecutar el siguiente paso ya se marca la siguiente instrucción. Este es el 
 
 ## Breakpoint dentro de la función
 
+Los puntos de ruptura se pueden colocar en **cualquier instrucción**. Por ejemplo podemos poner uno dentro de una instrución de una función. En ese caso el programa se ejecuta igualmente y se para en esa instrucción dentro de la función
+
+Para comprobarlo situamos un **breakpoint** en la **línea 10**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-11.png)  
+
+Depuramos el programa, y se para en el **breakpoint**, dentro de la función. En el **call stack** vemos que estamos en el ámbito de la función `print_bloque1()`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-12.png)  
+
+## Saliendo de la función (step out)  
 
 🚧 TODO 🚧
 
