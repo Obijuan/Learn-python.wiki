@@ -369,7 +369,7 @@ Seguimos ejecutando las instrucciones paso a paso, viendo cómo aparecen los men
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-08.png)  
 
-Al ejecutar ese paso, el depurador automáticamente sale de la función en entra en el **ámbito anterior**, donde fue llamada la función. El depurador se queda señalando el nombre de la función, pero ojo, la función ya se ha ejecutado
+Al ejecutar ese paso, el depurador automáticamente sale de la función y entra en el **ámbito anterior**, donde fue llamada la función. El depurador se queda señalando el nombre de la función, pero ¡ojo!, la función ya se ha ejecutado
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-09.png)  
 
