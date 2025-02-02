@@ -24,6 +24,7 @@
   * [Poniendo dos puntos de ruptura](#poniendo-dos-puntos-de-ruptura)  
 * [Tercer programa: Imprimiendo mensajes desde funciones](#tercer-programa-imprimiendo-mensajes-desde-funciones)  
   * [Ejecución](#ejecuci%C3%B3n-1)  
+  * [Paso sobre la función](#paso-sobre-la-funci%C3%B3n)  
 
 
 
