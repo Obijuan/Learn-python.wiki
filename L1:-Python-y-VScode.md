@@ -267,7 +267,7 @@ En esta **animación** vemos el proceso en funcionamiento:
 
 En este tercer programa "hola mundo" **refactorizamos** el código para que los mensajes se impriman desde tres sitios diferentes: desde dos **funciones** y desde el programa principal
 
-Este es el programa
+Este es el programa:
 
 ``` python
 # ──────────────────────────────────────────────────────
