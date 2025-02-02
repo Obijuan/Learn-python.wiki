@@ -357,11 +357,11 @@ Comenzamos la depuración hasta que se pare en el breakpoint. Lo siguiente será
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-05.png)  
 
-Al ejecutar **step into** el depurador se mete en la función y se para en su primera instrucción
+Al ejecutar **step into** el depurador se mete en la función y se para en su primera instrucción. En la parte de la izquierda vemos el ámbito en el que estamos, en la sección **call stack**. Comprobamos que ahí está el nombre de la función: `print_bloque1()`
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-06.png)  
 
-¡Estamos dentro de la función! Ahí podemos ejecutar las instrucciones paso a paso con normalidad. En el siguiente paso se imprime el mensaje, y se para. En la parte de la izquierda vemos el ámbito en el que estamos, en la sección **call stack**. Comprobamos que ahí está el nombre de la función: `print_bloque1()`
+¡Estamos dentro de la función! Ahí podemos ejecutar las instrucciones paso a paso con normalidad. En el siguiente paso se imprime el mensaje, y se para. 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-07.png)  
 
