@@ -30,7 +30,7 @@
 
 🚧 TODO 🚧
 
-# Extensiones
+# Extensiones de VScode
 
 Para trabajar con **Python** desde **VScode** instalamos las siguientes **extensiones**:
 
