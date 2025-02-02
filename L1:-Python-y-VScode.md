@@ -265,6 +265,56 @@ En esta **animación** vemos el proceso en funcionamiento:
 
 # Tercer programa: Imprimiendo mensajes desde funciones
 
+En este tercer programa "hola mundo" **refactorizamos** el código para que los mensajes se impriman desde tres sitios diferentes: desde dos **funciones** y desde el programa principal
+
+Este es el programa
+
+``` python
+# ──────────────────────────────────────────────────────
+# ── Hola mundo 3: Imprimiendo mensajes en la consola
+# ── desde funciones
+# ──────────────────────────────────────────────────────
+
+def print_bloque1():
+    print("Mensaje 3")
+    print("┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅")
+    print("Mensaje 4")
+    print("┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄")
+    print("Mensaje 5")
+    print("╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌")
+
+def print_bloque2():
+    print("Mensaje 7")
+    print("▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁")
+    print("Mensaje 8")
+    print("▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂")
+    print("Mensaje 9")
+    print("▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃")
+
+# ──────────────────────────────────────────────────────
+# ── MAIN
+# ──────────────────────────────────────────────────────
+
+print("══════════════════════════════")
+print("Mensaje 1")
+print("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+print("Mensaje 2")
+print("──────────────────────────────")
+
+print_bloque1()
+
+print("Mensaje 6")
+print("╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶╶")
+
+print_bloque2()
+
+print("Mensaje 10")
+print("▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄")
+print("Mensaje 11")
+print("▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅")
+print("✅ OK")
+```
+
 🚧 TODO 🚧
 
 
