@@ -459,5 +459,31 @@ En esta **animación** vemos el proceso completo
 
 🚧 TODO 🚧
 
+Este es el programa:
+
+``` python
+# ──────────────────────────────────────────────────────
+# ── Hola mundo 4: Imprimiendo variables
+# ──────────────────────────────────────────────────────
+
+print("══════════════════════════════")
+
+#── Variable cadena
+msg1 = "Mensaje 1"
+print(msg1)
+
+#── Variables enteras
+a = 2
+b = 10
+c = a + b
+print(c)
+print("──────────────────────────────")
+
+
+
+```
+
+🚧 TODO 🚧
+
 * https://en.wikipedia.org/wiki/Box-drawing_characters
 
