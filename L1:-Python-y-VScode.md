@@ -28,6 +28,7 @@
   * [Poniendo varios puntos de ruptura](#poniendo-varios-puntos-de-ruptura)   
 * [Cuarto programa: Variables](#cuarto-programa-variables)  
   * [Ejecución](#ejecuci%C3%B3n-2)  
+  * [Visualizando las variables](#visualizando-las-variables)  
 
 
 # Introducción
