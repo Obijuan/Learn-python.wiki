@@ -457,7 +457,7 @@ En esta **animación** vemos el proceso completo
 
 # Cuarto programa: Variables
 
-🚧 TODO 🚧
+En este programa se definen **variables**, de tipo **entero** y **cadena**, y se imprimen. El objetivo es mostrar cómo el depurador nos muestra el valor de estas variables según se van creando
 
 Este es el programa:
 
@@ -478,9 +478,6 @@ b = 10
 c = a + b
 print(c)
 print("──────────────────────────────")
-
-
-
 ```
 
 🚧 TODO 🚧
