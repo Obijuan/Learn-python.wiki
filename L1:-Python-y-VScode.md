@@ -480,6 +480,8 @@ print(c)
 print("──────────────────────────────")
 ```
 
+## Ejecución
+
 🚧 TODO 🚧
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
