@@ -4,7 +4,7 @@
 
 ## Sesiones
 
-* [L1:-Python-y-VScode](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode)  
+* [L1: Python y VScode](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode)  
 
 ## Otros
 
