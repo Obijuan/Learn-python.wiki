@@ -483,6 +483,10 @@ print("────────────────────────�
 
 ## Ejecución
 
+Este es el resultado de la ejecución del programa
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-01.png)  
+
 🚧 TODO 🚧
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
