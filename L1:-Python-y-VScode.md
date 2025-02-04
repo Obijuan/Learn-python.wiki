@@ -490,6 +490,16 @@ Este es el resultado de la ejecución del programa
 
 ## Visualizando las variables
 
+Vamos a depurar el programa y fijarnos en **las variables**. Ponemos un punto de ruptura en la **línea 8** y lo ejecutamos
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-02.png)  
+
+Comprobamos que se ha impreso la primera línea (la doble) y se ha detenido en la línea 8. En este punto nos fijamos en la parte superior izquierda donde pone **VARIABLES**. Nos fijamos las **variables locales** (locals), que al ser las que están en el ámbito **main** también son globales
+
+Desplegamos la opción que dice **special variables**, para ver qué hay ahí dentro
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
