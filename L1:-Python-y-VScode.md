@@ -1,7 +1,4 @@
-
-(Portada)  
-
-
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Portada/portada.svg)  
 
 # Contenido
 
