@@ -510,6 +510,8 @@ Comprobamos, por ejemplo, que la función `abs()` es una de las funciones dispon
 
 🚧 TODO 🚧
 
+* Este apartado cambiarlo a "Visualizando variables especiales"
+* Crear apartado: Visualizando mis variables
 * Ejecutar paso a paso y mostrar la primera variable que aparece
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
