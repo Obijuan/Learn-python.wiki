@@ -498,9 +498,19 @@ Comprobamos que se ha impreso la primera línea (la doble) y se ha detenido en l
 
 Desplegamos la opción que dice **special variables**, para ver qué hay ahí dentro
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-03.png)  
+
+Vemos todas las variables a las que tenemos acceso en el ámbito actual (que es el main). Por ejemplo, comprobamos que efectivamente existe una variable llamada `__name__` cuyo valor es `__main__`. Es es la variable que contiene el **nombre del ámbito** en el que estamos, que en este caso es el programa principal
+
+Además vemos que hay una variable llamada `__builtins__`. Se trata de un módulo que tiene atributos y funciones. Ahí es donde están todas las funciones incorporadas de python. Y que se pueden usar directamente sin necesidad de importarlas. Lo desplegamos para comprobarlo:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-04.png)  
+
+Comprobamos, por ejemplo, que la función `abs()` es una de las funciones disponibles en python
 
 🚧 TODO 🚧
+
+* Ejecutar paso a paso y mostrar la primera variable que aparece
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
 
