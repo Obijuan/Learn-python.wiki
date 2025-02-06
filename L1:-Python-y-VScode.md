@@ -559,8 +559,6 @@ Ahora ya sí que vemos el valor de `a`
 🚧 TODO 🚧
 
 * Watch
-* Consola de debug
-
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
 
