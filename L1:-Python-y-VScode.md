@@ -657,6 +657,8 @@ Aquí se muestra la ejecución en VSCode
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-01.png)  
 
+## Ejecución del bucle paso a paso
+
 (Pantallazo)  
 
 🚧 TODO 🚧
