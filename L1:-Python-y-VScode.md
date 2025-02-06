@@ -34,6 +34,7 @@
   * [Consola de depuración](#consola-de-depuraci%C3%B3n)  
 
 
+
 # Introducción
 
 🚧 TODO 🚧
@@ -575,7 +576,9 @@ Lanzamos la depuración y nos paramos en el segundo breakpoint. En la parte infe
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-17.png)  
 
+Pulsamos **ENTER** y se muestra la variable
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-18.png)  
 
 🚧 TODO 🚧
 
