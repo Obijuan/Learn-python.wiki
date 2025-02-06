@@ -490,7 +490,9 @@ Este es el resultado de la ejecución del programa
 
 ## Visualizando las variables especiales
 
-Vamos a depurar el programa y fijarnos en **las variables**. Ponemos un punto de ruptura en la **línea 8** y lo ejecutamos
+Vamos a depurar el programa y fijarnos en **las variables especiales**. Son variables que están disponibles en **TODOS** los programas python, y forman parte del propio lenguaje python
+
+Comenzamos ponemos un punto de ruptura en la **línea 8** y lanzando el depurador
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-02.png)  
 
@@ -508,11 +510,26 @@ Además vemos que hay una variable llamada `__builtins__`. Se trata de un módul
 
 Comprobamos, por ejemplo, que la función `abs()` es una de las funciones disponibles en python
 
+## Visualizando las variables locales
+
+Lanzamos la misma depuración anterior (breakpoint en la línea 8) y comenzamos a depurar paso a paso el programa fijándonos en las **variables locales**. Al ejecutarse la instrucción de la línea 8, aparece la primera variable: `msg`. Antes de la línea 8 todavía no había ninguna variable local creada. Ahora ya la vemos, con el valor que tiene asignado
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-05.png)  
+
+Ejecutamos hasta la línea 13, donde ya se ha creado la variable `a`. La vemos en la parte izquierda, con su valor asignado 
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-06.png)  
+
+Damos un paso más, y vemos la variable `b`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-07.png)  
+
+Y por último vemos la variable `c`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-08.png)  
+
 🚧 TODO 🚧
 
-* Este apartado cambiarlo a "Visualizando variables especiales"
-* Crear apartado:
-* Ejecutar paso a paso y mostrar la primera variable que aparece
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
 
