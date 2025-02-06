@@ -687,6 +687,10 @@ En esta **Animación** vemos el proceso completo
 
 ## Breakpoint por expresión
 
+Es posible poner **Breakpoints condicionaldes** que se activen cuando una variable tenga un valor determinado, o en general cuando se evalúe una expresión a True. Vamos a colocar un Breakpoint para que se active cuando la variable `i` tenga el valor `12`
+
+
+
 🚧 TODO 🚧
 
 * Otros tipos de Breakpoint
