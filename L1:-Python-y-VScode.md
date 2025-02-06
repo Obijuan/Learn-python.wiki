@@ -627,7 +627,8 @@ Este es el programa:
 
 print("══════════════════════════════")
 
-#-- i va de 4 a 20, de 2 en 2 (El ultimo valor no se incluye)
+#-- Variable i va de 4 a 20, de 2 en 2 
+#-- (El ultimo valor no se incluye)
 for i in range(4,20, 2):
     print(i)
 
