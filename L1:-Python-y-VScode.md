@@ -37,6 +37,7 @@
   * [Ejecución](#ejecuci%C3%B3n-3)  
   * [Ejecución del bucle paso a paso](#ejecuci%C3%B3n-del-bucle-paso-a-paso)  
   * [Breakpoint por expresión](#breakpoint-por-expresi%C3%B3n)  
+  * [Breakpoint por número de repeticiones](#breakpoint-por-n%C3%BAmero-de-repeticiones)  
 
 
 
