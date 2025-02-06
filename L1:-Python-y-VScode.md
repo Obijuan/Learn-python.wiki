@@ -32,6 +32,7 @@
   * [Visualizando las variables locales](#visualizando-las-variables-locales)  
   * [Observando variables: Watch](#observando-variables-watch)  
   * [Consola de depuración](#consola-de-depuraci%C3%B3n)  
+  * [Breakpoint tipo LOG](#breakpoint-tipo-log)  
 
 
 
