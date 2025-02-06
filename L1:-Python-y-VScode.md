@@ -29,6 +29,7 @@
 * [Cuarto programa: Variables](#cuarto-programa-variables)  
   * [Ejecución](#ejecuci%C3%B3n-2)  
   * [Visualizando las variables especiales](#visualizando-las-variables-especiales)  
+  * [Visualizando las variables locales](#visualizando-las-variables-locales)  
 
 
 # Introducción
