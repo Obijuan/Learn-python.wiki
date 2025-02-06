@@ -672,6 +672,18 @@ Damos un paso más. Se repite la misma instrucción de la línea 10, pero ahora 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-04.png)  
 
+Como el breakpoint está en una línea dentro del bucle, si le damos a continuar vuelve a la misma instrucción, pero con la variable `i` incrementanda
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-05.png)  
+
+Ejecutamos una vez más (dando en continue). Ahora la variable vale **10**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-06.png)  
+
+En esta **Animación** vemos el proceso completo
+
+(Gif)  
+
 🚧 TODO 🚧
 
 * Otros tipos de Breakpoint
