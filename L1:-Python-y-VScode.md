@@ -660,7 +660,17 @@ Aquí se muestra la ejecución en VSCode
 
 ## Ejecución del bucle paso a paso
 
-(Pantallazo)  
+Colocamos un breakpoint en la **línea 10**, que es la instrucción que se repite en el bucle y lanzamos la depuración. Comprobamos que la **variable i** inicialmente vale 4. También vemos en la propia línea 10 que el valor de i es 4
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-02.png) 
+
+Damos un paso. En la consola se imprime `4`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-03.png)  
+
+Damos un paso más. Se repite la misma instrucción de la línea 10, pero ahora la variable `i` se ha incrementado en 2 unidades
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-04.png)  
 
 🚧 TODO 🚧
 
