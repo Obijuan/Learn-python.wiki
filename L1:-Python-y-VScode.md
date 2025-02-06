@@ -682,7 +682,9 @@ Ejecutamos una vez más (dando en continue). Ahora la variable vale **10**
 
 En esta **Animación** vemos el proceso completo
 
-(Gif)  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-debug-1.gif)  
+
+## Breakpoint por expresión
 
 🚧 TODO 🚧
 
