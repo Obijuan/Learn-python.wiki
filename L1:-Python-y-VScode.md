@@ -638,7 +638,7 @@ print("────────────────────────�
 
 ## Ejecución
 
-El programa modifica la variable i para que vaya desde el valor 4 hasta el 20 de 2 en 2. El 20 es el límite superior y no se asigna a la variable. Esta es la salida que se produce al ejecutarlo 
+El programa modifica la **variable i** para que vaya desde el valor 4 hasta el 20 de 2 en 2. El 20 es el límite superior y no se asigna a la variable. Esta es la salida que se produce al ejecutarlo 
 
 ``` bash
 ══════════════════════════════
@@ -654,6 +654,8 @@ El programa modifica la variable i para que vaya desde el valor 4 hasta el 20 de
 ```
 
 Aquí se muestra la ejecución en VSCode
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-01.png)  
 
 (Pantallazo)  
 
