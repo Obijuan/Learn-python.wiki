@@ -615,6 +615,11 @@ Ahora arrancamos la depuración. Ahora se detiene directamente en el segundo bre
 
 🚧 TODO 🚧
 
+* Configuraciones de depuración
+* Otros tipos de Breakpoint
+  * hit
+  * expresion
+
 # Enlaces
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
