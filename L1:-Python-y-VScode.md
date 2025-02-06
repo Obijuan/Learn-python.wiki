@@ -556,6 +556,10 @@ Pinchamos en **continue** para pasar al segundo breakpoint
 
 Ahora ya sí que vemos el valor de `a`
 
+Todas las expresiones y variables que metemos en **Watch** quedan registradas, y no se borran al terminar la depuración. Se pueden reutilizar de una depuración a otra. Si las queremos eliminar hay que hacerlo explícitamente pinchando en el **símbolo X** que hay a su derecha
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-14.png)  
+
 🚧 TODO 🚧
 
 * Watch
