@@ -563,6 +563,20 @@ Todas las expresiones y variables que metemos en **Watch** quedan registradas, y
 
 ## Consola de depuración
 
+La consola de depuración nos permite ejecutar comandos python durante la depuración. Para abrirla hay que pinchar en **View/Debug console**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-15.png)  
+
+Nos aparece una nueva sección en la parte inferior del editor, donde está la pestaña **Debug console**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-16.png)  
+
+Lanzamos la depuración y nos paramos en el segundo breakpoint. En la parte inferior de la consola de depuración introducimos los comandos. En nuestro caso vamos a introducir `msg1`, para ver el contenido de esa variable
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-17.png)  
+
+
+
 🚧 TODO 🚧
 
 # Enlaces
