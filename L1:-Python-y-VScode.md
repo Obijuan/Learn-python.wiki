@@ -616,6 +616,26 @@ Ahora arrancamos la depuración. Ahora se detiene directamente en el segundo bre
 
 # Quinto programa: Bucles
 
+En este ejemplo definimos un bucle para probar los **breakpoints condicionales**
+
+Este es el programa:
+
+``` python
+# ──────────────────────────────────────────────────────
+# ── Hola mundo 5: Bucles
+# ──────────────────────────────────────────────────────
+
+print("══════════════════════════════")
+
+#-- i va de 4 a 20, de 2 en 2 (El ultimo valor no se incluye)
+for i in range(4,20, 2):
+    print(i)
+
+print("──────────────────────────────")
+```
+
+
+
 🚧 TODO 🚧
 
 * Otros tipos de Breakpoint
