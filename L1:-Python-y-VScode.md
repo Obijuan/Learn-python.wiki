@@ -529,8 +529,39 @@ Y por último vemos la variable `c`
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-08.png)  
 
+## Observando variables: Watch
+
+Cuando tenemos muchas variables en nuestro programa, todas ellas aparecen en el apartado de **varaibles**, lo que hace que esté muy poblado. En algunas circunstancias nos interesa fijarnos sólo en unas pocas variables o expresiones. Las podemos añadir en la sección **Watch** del depurar.
+
+Como ejemplo, ponemos dos breakpoints, en las líneas 8 y 15
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-09.png)  
+
+Lanzamos la depuración, y se detiene en el primer breakpoint. Nos vamos a la parte de **Watch** y pinchamos en el símbolo `+` para añadir una expresión
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-10.png)  
+
+Al hacerlo se nos abre un recuadro donde escribir la **variable** o la **expresión** a visualizar. En este ejemplo nos vamos a fijar en la variable `a`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-11.png)  
+
+Pulsamos ENTER. La variable a se añada en la sección **Watch**. Como valor aparece este mensaje: `name error: 'a' is not defined`. Esto es debido a que la variable `a` no todavía no está definida en ese instante de la ejecución
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-12.png)  
+
+Pinchamos en **continue** para pasar al segundo breakpoint
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-13.png)  
+
+Ahora ya sí que vemos el valor de `a`
+
 🚧 TODO 🚧
+
+* Watch
+* Consola de debug
 
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
+
+* [Getting started with python in VSCode](https://code.visualstudio.com/docs/python/python-tutorial)  
 
