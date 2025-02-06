@@ -724,11 +724,10 @@ En esta **animación** se muestra el proceso
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-debug-3.gif)  
 
+# Configuraciones de depuración
+
 
 🚧 TODO 🚧
-
-* Configuraciones de depuración
-
 
 # Enlaces
 
