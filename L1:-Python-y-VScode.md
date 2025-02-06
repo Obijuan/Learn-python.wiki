@@ -580,6 +580,10 @@ Pulsamos **ENTER** y se muestra la variable
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-18.png)  
 
+También se pueden incocar métodos asociados a esas variables. Por ejemplo, como la variable `msg1` es una cadena, podemos invocar el método `msg1.upper()`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-19.png)  
+
 🚧 TODO 🚧
 
 # Enlaces
