@@ -560,11 +560,12 @@ Todas las expresiones y variables que metemos en **Watch** quedan registradas, y
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-14.png)  
 
+## Consola de depuración
+
 🚧 TODO 🚧
 
-* Watch
+# Enlaces
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
-
 * [Getting started with python in VSCode](https://code.visualstudio.com/docs/python/python-tutorial)  
 
