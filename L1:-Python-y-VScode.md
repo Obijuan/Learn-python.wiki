@@ -609,6 +609,10 @@ Pulsamos **ENTER**. El símbolo del breakpoint ha cambiado, ahora se ha transfor
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-24.png)  
 
+Ahora arrancamos la depuración. Ahora se detiene directamente en el segundo breakpoint, porque el primero es un logpoint. En la consola de Debug vemos el mensaje: `¡¡PASA POR AQUI!!`, indicando que se ha pasado por el logpoint
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-25.png)  
+
 🚧 TODO 🚧
 
 # Enlaces
