@@ -613,12 +613,15 @@ Ahora arrancamos la depuración. Ahora se detiene directamente en el segundo bre
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-25.png)  
 
+# Quinto programa: Bucles
+
 🚧 TODO 🚧
 
-* Configuraciones de depuración
 * Otros tipos de Breakpoint
   * hit
   * expresion
+* Configuraciones de depuración
+
 
 # Enlaces
 
