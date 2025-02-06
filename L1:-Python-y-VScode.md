@@ -693,11 +693,39 @@ Editamos el breakpoint y seleccionamos la opción **expression**. Añadimos la e
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-07.png)  
 
+Pulsamos **ENTER** y arrancamos la depuración. Comprobamos que efectivamente la ejecución se detiene cuando `i` vale 12
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-08.png)  
+
+Si ahora pulsamos en **continuar** se ejecuta hasta el final (sin otras detenciones)
+
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-debug-2.gif)  
+
+## Breakpoint por número de repeticiones
+
+Es posible poner otro tipo de Breakpoints que se activen por **Número de repeticiones**. Cada vez que la ejecución pasa por uno de estos breapoints se incrementa un contador interno. Cuando alcanza el número especificado se realiza la parada
+
+En este ejemplo vamos a poner un valor de 3, de manera que se va a detener en la línea 10 la **tercera** vez que llegue
+
+Editamos el breakpoint y seleccionamos la opción **hit count**. Colocamos el valor 12
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-09.png)  
+
+Pulsamos **ENTER** y lanzamos la depuración. Efectivamente al llegar la tercera vez el programa se detiene. En la consola están impresos los dos números anteriores: 4 y 6, y en la vuelta actual la variable vale 8
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-10.png)  
+
+Si ahora le damos a continuar se ejecuta hasta el final
+
+En esta **animación** se muestra el proceso
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-debug-3.gif)  
+
+
 🚧 TODO 🚧
 
-* Otros tipos de Breakpoint
-  * hit
-  * expresion
 * Configuraciones de depuración
 
 
