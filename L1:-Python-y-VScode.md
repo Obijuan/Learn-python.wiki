@@ -584,6 +584,8 @@ También se pueden incocar métodos asociados a esas variables. Por ejemplo, com
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-19.png)  
 
+## Breakpoint tipo LOG
+
 🚧 TODO 🚧
 
 # Enlaces
