@@ -803,6 +803,7 @@ Este es la configuración por defecto que se ha creado. Nos fijamos en el nombre
 }
 ```
 
+## Probando la configuración por defecto
 
 Nos vamos al depurador. En la parte superior vemos un **botón de play** con el nombre que tiene la configuración por defecto: **Python Debugger: Current File**. Pinchamos en el botón de Play para ejecutarlo
 
