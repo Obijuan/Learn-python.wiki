@@ -3935,6 +3935,38 @@ Sigo trabajando en el tutorial de python. Esta es la configuración que tengo ac
 }
 ```
 
+Esta es la configuración que voy a utilizar por defecto:
+
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            //-- Nombre de la configuracion
+            "name": "RUN file",
+
+            //-- Depurador de Python
+            "type": "debugpy",
+
+            //-- Lanzar el depurador
+            "request": "launch",
+
+            //-- Programa a depurar: Fichero en la pestaña activa
+            "program": "${file}",
+            
+            //-- Dónde lanzar el depurador
+            "console": "internalConsole",
+           
+            //-- Depurar sólo el código del usuario (no del sistema)
+            "justMyCode": true,
+
+            //-- Directorio de trabajo donde ejecutar el programa
+            "cwd": "${workspaceFolder}/${relativeFileDirname}"
+        }
+    ]
+}
+```
+
 
 ---------------
 TODO
