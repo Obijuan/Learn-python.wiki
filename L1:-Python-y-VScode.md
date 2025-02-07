@@ -871,6 +871,28 @@ En esta **animación** se muestra el proceso
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-2.gif)  
 
+## Configuración: RUN File 2
+
+Esta es la configuración que vamos a utilizar siempre para **hacer pruebas++. La configuración **RUN File** no la cambiaremos: está para lo que está: ejecutar un programa python desde su propio directorio
+
+Abrimos el fichero **launch.json** y añadimos una nueva configuración. Esto se puede hacer con el asistente, pinchando en el botón **Add Configuration**. En esta **animación** se muestra el proceso:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-3.gif)   
+
+Editamos la nueva configuración para ponerla como esta. Ahora en vez de en el terminal interno de vscode queremos que se ejecute en el **terminal integrado**
+
+``` json
+{
+    "name": "RUN file 2",
+    "type": "debugpy",
+    "request": "launch",
+    "program": "${file}",
+    "console": "integratedTerminal",
+    "justMyCode": true,
+    "cwd": "${workspaceFolder}/${relativeFileDirname}"
+},
+```
+
 🚧 TODO 🚧
 
 # Enlaces
