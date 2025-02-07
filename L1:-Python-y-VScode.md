@@ -42,6 +42,7 @@
   * [Acceso directo al modo de depuración](#acceso-directo-al-modo-de-depuraci%C3%B3n)  
   * [Creando la configuración por defecto](#creando-la-configuraci%C3%B3n-por-defecto)  
   * [Probando la configuración por defecto](#probando-la-configuraci%C3%B3n-por-defecto)  
+  * [Configuración: RUN File](#configuraci%C3%B3n-run-file)  
 
 
 # Introducción
