@@ -855,6 +855,22 @@ Este es el nuevo archivo de configuración. Aprovechamos para meter comentarios 
 }
 ```
 
+Ahora nos vamos la zona de depuración. Abrimos la consola de depuración (View/Debug Console) y pinchamos en el botón de **Play** para ejecutar **RUN File**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-14.png)  
+
+El programa se ejecuta totalmente, y vemos su salida en la consola de depuración del VSCode
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-15.png)  
+
+Si ponemos un Breakpoint y repetimos el proceso, el programa se detiene, y lo podemos ejecutar paso a paso como ya sabemos
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-16.png)  
+
+En esta **animación** se muestra el proceso
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-2.gif)  
+
 🚧 TODO 🚧
 
 # Enlaces
