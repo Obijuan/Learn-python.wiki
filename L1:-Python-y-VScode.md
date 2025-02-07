@@ -880,7 +880,7 @@ Abrimos el fichero **launch.json** y añadimos una nueva configuración. Esto se
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-3.gif)   
 
-Editamos la nueva configuración para ponerla como esta. Ahora en vez de en el terminal interno de vscode queremos que se ejecute en el **terminal integrado**
+Editamos la nueva configuración para ponerla como esta. Ahora en vez de en el terminal interno de vscode queremos que se ejecute en el **terminal integrado** (integratedTerminal)
 
 ``` json
 {
