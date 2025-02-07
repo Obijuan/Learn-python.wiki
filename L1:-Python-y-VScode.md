@@ -822,10 +822,36 @@ Si tenemos un Breakpoint y ejecutamos, el programa se detiene en el punto de par
 
 Editamos la configuración por defecto para crear una nueva, que llamaremos **Run File** y es la que usaremos para ejecutar/depurar programas en python. La diferencia con la que viene por defecto es que la ejecutaremos desde **su propio directorio** (en vez desde el directorio principal del repo). Además, utilizaremos la **consola del VSCode** en vez de la consola integrada
 
-Este es el nuevo archivo de configuración:
+Este es el nuevo archivo de configuración. Aprovechamos para meter comentarios explicando cada uno de los campos utilizados
 
 ``` json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            //-- Nombre de la configuracion
+            "name": "RUN file",
 
+            //-- Depurador de Python
+            "type": "debugpy",
+
+            //-- Lanzar el depurador
+            "request": "launch",
+
+            //-- Programa a depurar: Fichero en la pestaña activa
+            "program": "${file}",
+            
+            //-- Dónde lanzar el depurador
+            "console": "internalConsole",
+           
+            //-- Depurar sólo el código del usuario (no del sistema)
+            "justMyCode": true,
+
+            //-- Directorio de trabajo donde ejecutar el programa
+            "cwd": "${workspaceFolder}/${relativeFileDirname}"
+        }
+    ]
+}
 ```
 
 🚧 TODO 🚧
