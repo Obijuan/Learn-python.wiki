@@ -760,6 +760,58 @@ En esta **animación** se muestra el funcionamiento
 
 ## Creando la configuración por defecto
 
+La primera configuración que vamos a crear es la que viene por defecto, que es la misma que hemos estado utilizando hasta ahora. Las configuraciones se guardan en el archivo `launch.json` que se encuentra en la carpeta `.vscode` en el directorio principal del repositorio
+
+Este archivo lo podemos crear a mano, o podemos utilizar un asistente. Entramos en el modo depuración y pinchamos en la opción **Create a launch.json file**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-06.png)  
+
+Seleccionamos la opción **Python Debugger**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-07.png)  
+
+Y ahora la opción **Python File**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-08.png)  
+
+Se crea automáticamente el fichero `launch.json`, se abre en una pestaña y aparece un asistente para rellenar  
+el fichero por nosotros. Pinchamos en la opción **Python Debugger**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-09.png)  
+
+Ya tenemos el fichero creado y guardado. Podemos cerrar la pestaña y probarlo
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-10.png)  
+
+Este es la configuración por defecto que se ha creado. Nos fijamos en el nombre que le hemos dado **Python Debugger: Current File**
+
+``` json
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
+```
+
+
+Nos vamos al depurador. En la parte superior vemos un **botón de play** con el nombre que tiene la configuración por defecto: **Python Debugger: Current File**. Pinchamos en el botón de Play para ejecutarlo
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-11.png)  
+
+Se ejecuta el programa, y la salida se muestra en la consola **integrada** en el VSCode
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-12.png)  
+
 🚧 TODO 🚧
 
 # Enlaces
