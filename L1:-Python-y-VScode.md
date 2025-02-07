@@ -893,6 +893,46 @@ Editamos la nueva configuración para ponerla como esta. Ahora en vez de en el t
     "cwd": "${workspaceFolder}/${relativeFileDirname}"
 },
 ```
+Guardamos el fichero **launch.json**, que ahora tiene las dos configuraciones. Nos vamos a la zona de depuración y seleccionamos en el desplegable la nueva configuración **RUN File 2**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-17.png)  
+
+Ejecutamos el programa. Efectivamente ahora la salida sale en la **consola integrada** de VSCode, en lugar de en la consola de depuración
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-18.png)  
+
+Modificamos la configuración **RUN File 2** para ejecutar en la **consola externa**, y comprobar las diferencias. Este es la nueva configuración:
+
+``` json
+{
+    "name": "RUN file 2",
+    "type": "debugpy",
+    "request": "launch",
+    "program": "${file}",
+
+     //-- Terminal ejecutar el programa
+     "console": "externalTerminal",
+     //"console": "integratedTerminal",
+     //"console": "internalConsole",
+
+     "justMyCode": true,
+     "cwd": "${workspaceFolder}/${relativeFileDirname}"
+ },
+```
+
+Cuando se ejecuta en un terminal externo, este se cierra en cuanto la simulación finaliza. Por ello ponemos un Breakpoint en la última línea, y logramos que no se cierre. Para ejecutarlo seleccionamos la configuración **RUN File 2** y pinchamos en el botón de **play**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-19.png)  
+
+Se abre un terminal externo y se ejecuta el programa. Se para en la última línea (donde hemos puesto el Breakpoint)
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-20.png)  
+
+Si ahora le damos a continuar, la ejecución **termina** y el **terminal se cierra**
+
+En esta **animación** lo vemos en acción:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-4.gif)  
 
 🚧 TODO 🚧
 
