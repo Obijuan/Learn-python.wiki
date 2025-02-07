@@ -936,6 +936,8 @@ En esta **animación** lo vemos en acción:
 
 🚧 TODO 🚧
 
+* Depuración remota
+
 # Enlaces
 
 * https://en.wikipedia.org/wiki/Box-drawing_characters
