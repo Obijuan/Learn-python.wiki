@@ -757,6 +757,7 @@ En esta **animación** se muestra el funcionamiento
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-1.gif)  
 
+## Creando la configuración por defecto
 
 🚧 TODO 🚧
 
