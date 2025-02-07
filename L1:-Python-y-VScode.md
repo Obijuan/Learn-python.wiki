@@ -814,6 +814,10 @@ Se ejecuta el programa, y la salida se muestra en la consola **integrada** en el
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-12.png)  
 
+Si tenemos un Breakpoint y ejecutamos, el programa se detiene en el punto de parada
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-13.png)  
+
 🚧 TODO 🚧
 
 # Enlaces
