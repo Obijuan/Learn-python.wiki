@@ -40,6 +40,7 @@
   * [Breakpoint por número de repeticiones](#breakpoint-por-n%C3%BAmero-de-repeticiones)  
 * [Configuraciones de depuración](#configuraciones-de-depuraci%C3%B3n)  
   * [Acceso directo al modo de depuración](#acceso-directo-al-modo-de-depuraci%C3%B3n)  
+  * [Creando la configuración por defecto](#creando-la-configuraci%C3%B3n-por-defecto)  
 
 
 # Introducción
