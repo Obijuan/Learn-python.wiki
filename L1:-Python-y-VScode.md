@@ -726,6 +726,8 @@ En esta **animación** se muestra el proceso
 
 # Configuraciones de depuración
 
+Hasta ahora estamos usando la **configuración de depuración** que viene por defecto, que lanza el depurador desde el directorio principal del repositorio, y sin pasar parámetros. Además, la salida de la depuración se muestra en la consola integrada de Visual Code. Todo esto se puede cambiar mediante las **configuraciones**
+
 
 🚧 TODO 🚧
 
