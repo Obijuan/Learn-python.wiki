@@ -43,6 +43,7 @@
   * [Creando la configuración por defecto](#creando-la-configuraci%C3%B3n-por-defecto)  
   * [Probando la configuración por defecto](#probando-la-configuraci%C3%B3n-por-defecto)  
   * [Configuración: RUN File](#configuraci%C3%B3n-run-file)  
+  * [Configuración: RUN File 2](#configuraci%C3%B3n-run-file-2)  
 
 
 # Introducción
