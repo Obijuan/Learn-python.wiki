@@ -3911,7 +3911,29 @@ result3.stdout=b'total 4\n-rwxrwxr-x 1 obijuan obijuan 623 feb 16 20:46 01-Subpr
 CompletedProcess(args=['ls', '-l'], returncode=0, stdout=b'total 4\n-rwxrwxr-x 1 obijuan obijuan 623 feb 16 20:46 01-Subprocess.py\n')
 ```
 
+## 2025-02-07 (Febrero)
 
+Sigo trabajando en el tutorial de python. Esta es la configuración que tengo actualmente en el fichero **launch.json**
+
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python RUN",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "args": ["-l", "5", "fichero"],
+            "console": "internalConsole",
+            //"console": "integratedTerminal",
+            //"console": "externalTerminal",
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}/${relativeFileDirname}"
+        }
+    ]
+}
+```
 
 
 ---------------
