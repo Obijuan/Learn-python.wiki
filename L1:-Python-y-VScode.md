@@ -728,6 +728,34 @@ En esta **animación** se muestra el proceso
 
 Hasta ahora estamos usando la **configuración de depuración** que viene por defecto, que lanza el depurador desde el directorio principal del repositorio, y sin pasar parámetros. Además, la salida de la depuración se muestra en la consola integrada de Visual Code. Todo esto se puede cambiar mediante las **configuraciones**
 
+## Acceso directo al modo de depuración
+
+Es posible depurar los ficheros sin crear ninguna configuración en un fichero. Esto permite hacer una prueba rápida. Primero entramos en el depurador pinchando en el icono correspondiente. El depurador todavía no está configurado, por lo que nos salen opciones para hacerlo
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-01.png)  
+
+Vamos a ejecutar el ejemplo actual (hola_mundo5.py). Para ello pinchamos en el botón **Run and Debug**. Como no hay puntos de ruptura configurados, el efecto será que se ejecutará el programa hasta el final
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-02.png)  
+
+Como es la primera vez que ejecutamos en esta sesión, nos pide que indiquemos qué configuración usar. Seleccionamos **Python File**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-03.png)  
+
+Como no hay punto de ruptura, el programa **se ejecuta completamente**, y vemos la salida en la **consola integrada del visual**. Se ha ejecutado de manera similar a como lo hemos hecho hasta ahora, apretando el botón que había en la parte superior derecha del editor
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-04.png)  
+
+Si ahora volvemos a pinchar en **Run and Debug** ya no nos pregunta la configuración a usar. Directamente lo ejecutará. Este comportamiento permanecerá así durante toda la sesión. La próxima vez que ejecutemos el visual code nos volverá a pedir que elegimos la configuración
+
+Si colocamos un **punto de ruptura**, entonces el programa se detendrá al alcanzarlo, y podremos depurar como ya sabemos
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-05.png)  
+
+En esta **animación** se muestra el funcionamiento
+
+
+
 
 🚧 TODO 🚧
 
