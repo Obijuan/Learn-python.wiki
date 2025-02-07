@@ -3967,6 +3967,11 @@ Esta es la configuración que voy a utilizar por defecto:
 }
 ```
 
+Guardamos el fichero actualizado. Ahora al irnos a la parte de depuración nos aparece en la parte superior el nombre de la nueva configuración **RUN File**. Abrimos la consola del depurador (View/Debub Console) y Pinchamos en el **botón de Play** para ejecutarlo
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-14.png)  
+
+
 
 ---------------
 TODO
