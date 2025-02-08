@@ -3971,6 +3971,12 @@ Guardamos el fichero actualizado. Ahora al irnos a la parte de depuración nos a
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-14.png)  
 
+## 2025-02-08 (Febrero)
+
+Voy a leer con calma este documento, para aprender más sobre la depuración en python y el concepto de depurador remoto, que no lo tengo claro
+
+https://code.visualstudio.com/docs/python/debugging
+
 
 
 ---------------
