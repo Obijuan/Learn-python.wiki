@@ -3977,6 +3977,11 @@ Voy a leer con calma este documento, para aprender más sobre la depuración en 
 
 https://code.visualstudio.com/docs/python/debugging
 
+También voy a leer la extensión oficial de depuración de python:
+
+https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy
+
+
 
 
 ---------------
