@@ -4048,6 +4048,11 @@ obijuan@JANEL:~/Develop/Learn-python/wiki/L1/Ejemplos$ python -m debugpy --liste
 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
 ```
 
+## 2025-02-09 (Febrero)
+
+Ahora que ya tengo claro el funcionamiento de la arquitectura del depurador me apetece hacer experimentos de programación en python entre clientes y servidor, siguiendo los ejemplos del curso de [Programación en entornos de red](https://github.com/myTeachingURJC/2019-2020-PNE/wiki/Session-10:-Client_Server)
+
+
 
 ---------------
 TODO
