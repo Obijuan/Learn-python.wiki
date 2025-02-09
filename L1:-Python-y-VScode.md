@@ -46,6 +46,7 @@
   * [Configuración: RUN File 2](#configuraci%C3%B3n-run-file-2)  
 * [Arquitectura del depurador](#arquitectura-del-depurador)  
   * [Ejecución del servidor de depuración](#ejecuci%C3%B3n-del-servidor-de-depuraci%C3%B3n)  
+    * [Ejecución automática](#ejecuci%C3%B3n-autom%C3%A1tica)  
 
 
 # Introducción
