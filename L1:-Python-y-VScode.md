@@ -1082,11 +1082,12 @@ En los botones de depuración vemos que el botón para **finalizar** ya no es el
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-08.png)  
 
-Si lo pinchamos, el servidor se detiene, y el VSCode **sale** del modo de depuración
+Si lo pinchamos, **el servidor se detiene**, y el VSCode **sale** del modo de depuración
 
 
 🚧 TODO 🚧
 
+* Instalación de entornos virtuales de python desde VSCode
 
 # Enlaces
 
