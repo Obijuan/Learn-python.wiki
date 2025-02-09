@@ -995,7 +995,25 @@ Normalmente usaremos la ejecución automática, pero es interesante conocer la *
 
 Lo primero es crear una configuración para la depuración remota. La llamamos `RUN File (remote)`:
 
+```json
+{
+  "name": "RUN File (remote)",
+  "type": "debugpy",
+  "request": "attach",
+  "connect": {
+    "host": "localhost",
+    "port": 5678
+  },
+  "pathMappings": [
+    {
+      "localRoot": "${workspaceFolder}/${relativeFileDirname}",
+      "remoteRoot": "."
+    }
+  ]
+},
+```
 
+Lo siguiente es instalar el paquete [debugpy](https://pypi.org/project/debugpy/) desde Pypi
 
 🚧 TODO 🚧
 
