@@ -943,8 +943,11 @@ La parte del servidor que implementa el protocolo DAP se denomina **adaptador**.
 
 En esta figura se muestra la **arquitectura**
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-01.svg)  
 
+Para el caso de python, el back-end que se usa es [Debugpy](https://github.com/microsoft/debugpy)
 
+El funcionamiento es el siguiente: Cuando se lanza el servidor queda a la escucha en un **puerto**. El VSCode, cuando entra en modo depuración, **se conecta con el servidor**, a través de ese puerto. Utilizando el protocolo DAP el VSCode se comunica con el depurador. Se intercambian información como por ejemplo la posición de los Breakpoints, que se ejecute un paso de depuración, cuándo se ha alcanzado un breakpoint, etc...
 
 🚧 TODO 🚧
 
