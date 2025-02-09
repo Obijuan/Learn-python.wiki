@@ -999,6 +999,8 @@ Lo primero es crear una configuración para la depuración remota. La llamamos `
 {
   "name": "RUN File (remote)",
   "type": "debugpy",
+
+  //-- Depuración remota: Conectarse al servidor
   "request": "attach",
   "connect": {
     "host": "localhost",
