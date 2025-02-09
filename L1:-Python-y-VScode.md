@@ -988,6 +988,7 @@ Cuando se utiliza una **configuración**, hay que especificar el modo de lanzami
    "cwd": "${workspaceFolder}/${relativeFileDirname}"
 }
 ```
+### Ejecución Manual
 
 
 🚧 TODO 🚧
