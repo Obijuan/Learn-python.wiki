@@ -993,7 +993,7 @@ Cuando se utiliza una **configuración**, hay que especificar el modo de lanzami
 
 Normalmente usaremos la ejecución automática, pero es interesante conocer la **ejecución manual** para realizar **depuraciones remotas** y para **comprender mejor la arquitectura del depurador**. Para usuarios más avanzandos esta información permite entender cómo podrías construirte tu propio depurador para manejarlo desde la interfaz de VSCode!
 
-Lo primero es crear una configuración para la depuración remota. La llamamos `RUN File (remote)`:
+Lo primero es crear una configuración para la depuración remota. La llamamos `RUN File (remote)`. Vamos a utilizar el **puerto 5678**. Ahora especificamos que `resquest` es de tipo `attach`, para que se conecte al servidor en vez de lanzarlo
 
 ```json
 {
@@ -1015,9 +1015,76 @@ Lo primero es crear una configuración para la depuración remota. La llamamos `
 
 Lo siguiente es instalar el paquete [debugpy](https://pypi.org/project/debugpy/) desde Pypi
 
+```bash
+python -m pip install --upgrade debugpy --break-system-packages
+```
+
+Comprobamos que se ha instalado bien. Abrimos un terminal y escribimos el comando `python -m debugpy`
+
+```bash
+obijuan@JANEL:~$ python -m debugpy 
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+debugpy 1.8.12
+See https://aka.ms/debugpy for documentation.
+
+Usage: debugpy --listen | --connect
+               [<host>:]<port>
+               [--wait-for-client]
+               [--configure-<name> <value>]...
+               [--log-to <path>] [--log-to-stderr]
+               <filename> | -m <module> | -c <code> | --pid <pid>
+               [<arg>]...
+
+Error: missing target: <filename> | -m <module> | -c <code> | --pid <pid>
+obijuan@JANEL:~$
+```
+
+Desde un **terminal externo** lanzamos el servidor (debugpy) pasándole como argumento el fichero que queremos ejecutar/depurar. En este ejemplo utilizaremos el `hola_mundo2.py`
+
+Este es el comando a ejecutar desde el directorio donde está el fichero `hola_mundo.py`: `python -m debugpy --listen 5678 --wait-for-client ./hola_mundo2.py`
+
+Esto es lo que aparece en la consola
+
+```bash
+obijuan@JANEL:~/Develop/Learn-python/wiki/L1/Ejemplos$ python -m debugpy --listen 5678 --wait-for-client ./hola_mundo2.py
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+```
+
+Ahora desde el VSCode abrimos el `hola_mundo2.py`, entramos en la **sección de depuración** y seleccionamos la configuración `RUN File (remote)`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-03.png)  
+
+Pinchamos en el botón verde de play para **ejecutar** el programa. Vemos que se ejecuta con normalidad:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-04.png)  
+
+Y en la consola comprobamos que también se ha ejecutado, y vemos la salida:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-05.png)  
+
+Al terminar la ejecución el servidor también termina. Si ahora intentamos volver a ejecutar desde el VSCode se produce un error de conexión: No hay servidor al que conectarse
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-06.png)  
+
+Vamos a repetir el proceso pero poniendo un punto de ruptura desde el VSCode, en la **linea 14**. Arrancamos el servidor igual que antes y lanzamos la depuración. Desde el VSCode depuramos como ya sabemos. En la consola veremos también la salida actual
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-07.png)  
+
+En los botones de depuración vemos que el botón para **finalizar** ya no es el de **stop** (el cuadrado), sino que es diferente. Esto es debido a que estamos conectados a un servidor externo. El icono simboliza que queremos desconectarnos de ese servidor
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-08.png)  
+
+Si lo pinchamos, el servidor se detiene, y el VSCode **sale** del modo de depuración
+
+
 🚧 TODO 🚧
 
-* Depuración remota
 
 # Enlaces
 
