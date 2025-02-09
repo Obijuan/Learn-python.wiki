@@ -45,6 +45,7 @@
   * [Configuración: RUN File](#configuraci%C3%B3n-run-file)  
   * [Configuración: RUN File 2](#configuraci%C3%B3n-run-file-2)  
 * [Arquitectura del depurador](#arquitectura-del-depurador)  
+  * [Ejecución del servidor de depuración](#ejecuci%C3%B3n-del-servidor-de-depuraci%C3%B3n)  
 
 
 # Introducción
@@ -955,6 +956,22 @@ El servidor de depuración **lo tiene que lanzar alguien** antes de que el clien
 
 * **Automático**: El servidor lo arranca el propio VSCode, en un puerto elegido por él, y se conecta a él al iniciar la depuración. Esto se hace de manera transparente al usuario
 * **Manual**: El servidor lo lanza el usuario. En este caso el VSCode sólo tiene que conectarse con el (attach). El modo manual es el que permite realizar una **depuración remota**. El servidor se puede ejecutar en una máquina diferente (como por ejemplo una raspberry), y la depuración se hace desde el propio VSCode en la máquina local 
+
+### Ejecución Automática
+
+La ejecución automática es la que hemos estado haciendo hasta ahora, en sus dos modalidades: Directa y usando configuraciones. Cuando lo ejecutamos usando la configuración por defecto, se usa el terminal integrado de VSCode, y en él podemos ver el comando usado por el VSCode para **lanzar** (launch) el servidor
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-02.png)  
+
+El comando que se ejecuta es el siguiente:
+
+```bash
+/usr/bin/env /bin/python /home/obijuan/.vscode/extensions/ms-python.debugpy-2025.0.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 38055 -- /home/obijuan/Develop/Learn-python/wiki/L1/Ejemplos/hola_mundo5.py 
+```
+
+El servidor que se ejecuta es el que está instalado en la extensión **debugpy** del VSCode, y en este caso se lanza en el **puerto 38055** (pero el puerto cambia cada vez). Como argumento se le pasa el código fuente del programa a depurar. En este caso `hola_mundo5.py`
+
+
 
 🚧 TODO 🚧
 
