@@ -44,6 +44,7 @@
   * [Probando la configuración por defecto](#probando-la-configuraci%C3%B3n-por-defecto)  
   * [Configuración: RUN File](#configuraci%C3%B3n-run-file)  
   * [Configuración: RUN File 2](#configuraci%C3%B3n-run-file-2)  
+* [Arquitectura del depurador](#arquitectura-del-depurador)  
 
 
 # Introducción
