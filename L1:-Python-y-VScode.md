@@ -991,7 +991,7 @@ Cuando se utiliza una **configuración**, hay que especificar el modo de lanzami
 ```
 ### Ejecución Manual
 
-Normalmente usaremos la ejecución automática, pero es interesante conocer la **ejecución manual** para realizar **depuraciones remotas** y para **comprender mejor la arquitectura del depurador**. Para usuario más avanzandos esta información permite entender cómo podrías construirte tu propio depurador para manejarlo desde la interfaz de VSCode!
+Normalmente usaremos la ejecución automática, pero es interesante conocer la **ejecución manual** para realizar **depuraciones remotas** y para **comprender mejor la arquitectura del depurador**. Para usuarios más avanzandos esta información permite entender cómo podrías construirte tu propio depurador para manejarlo desde la interfaz de VSCode!
 
 Lo primero es crear una configuración para la depuración remota. La llamamos `RUN File (remote)`:
 
