@@ -3981,7 +3981,72 @@ También voy a leer la extensión oficial de depuración de python:
 
 https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy
 
+Hablan sobre debugpy... quiero saber más sobre esto. Resulta que es un paquete de pypi:
 
+https://pypi.org/project/debugpy/
+
+Aquí está en el github:
+
+https://github.com/microsoft/debugpy/
+
+Tal vez una buena manera de empezar es utilizando el depurador desde la línea de comandos. Hay que instalar debugpy:
+
+```bash
+python -m pip install --upgrade debugpy
+```
+
+Para que no se ponga pesado con los entornos virtuales, ejecuto este comando:
+
+```bash
+python -m pip install --upgrade debugpy --break-system-packages
+```
+
+Comprobamos que se ha instalado bien:
+
+```bash
+obijuan@JANEL:~$ python -m debugpy 
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+debugpy 1.8.12
+See https://aka.ms/debugpy for documentation.
+
+Usage: debugpy --listen | --connect
+               [<host>:]<port>
+               [--wait-for-client]
+               [--configure-<name> <value>]...
+               [--log-to <path>] [--log-to-stderr]
+               <filename> | -m <module> | -c <code> | --pid <pid>
+               [<arg>]...
+
+Error: missing target: <filename> | -m <module> | -c <code> | --pid <pid>
+obijuan@JANEL:~$
+```
+
+Desde un terminal externo podemos ejecutar este comando:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-python/wiki/L1/Ejemplos$ python -m debugpy --listen 5678 ./hola_mundo.py
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Hola mundo
+obijuan@JANEL:~/Develop/Learn-python/wiki/L1/Ejemplos$
+```
+
+Lanza el depurador, que queda escuchando en el puerto 5678, y ejecuta el script hola_mundo.py
+
+Si se ejecuta con el parámetro `--wait-for-client`, se lanza el servidor de depuración pero no ejecuta el `hola_mundo.py` hasta que se conecte un cliente
+
+```bash
+obijuan@JANEL:~/Develop/Learn-python/wiki/L1/Ejemplos$ python -m debugpy --listen 5678 --wait-for-client ./hola_mundo.py
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+```
 
 
 ---------------
