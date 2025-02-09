@@ -972,6 +972,22 @@ El comando que se ejecuta es el siguiente:
 
 El servidor que se ejecuta es el que está instalado en la extensión **debugpy** del VSCode, y en este caso se lanza en el **puerto 38055** (pero el puerto cambia cada vez). Como argumento se le pasa el código fuente del programa a depurar. En este caso `hola_mundo5.py`
 
+Cuando se utiliza una **configuración**, hay que especificar el modo de lanzamiento. Para que sea una ejecución automática hay que especificiar que la propiedad `request` sea del tipo `launch`. Así es como lo hemos hecho con la **configuración RUN File**
+
+```json
+{
+  "name": "RUN file",
+  "type": "debugpy",
+
+   //-- Lanzar el depurador
+   "request": "launch",
+           
+   "program": "${file}",
+   "console": "internalConsole",
+   "justMyCode": true,
+   "cwd": "${workspaceFolder}/${relativeFileDirname}"
+}
+```
 
 
 🚧 TODO 🚧
