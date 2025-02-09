@@ -939,6 +939,11 @@ En esta **animación** lo vemos en acción:
 
 La arquitectura del **depurador integrado** del VScode se basa en el [protocolo DAP](https://microsoft.github.io/debug-adapter-protocol/overview)  (Debug Adapter Protocol). La idea es dividir la depuración en dos partes: un **front end** y un **back end**. El front-end es la parte visual, que integra la interfaz gráfica. En nuestro caso es la que provee el VSCode. El back-end es un **servidor** que escucha en un puerto las peticiones del front-end, y que implementa el motor de depuración: el depurador en sí. Ambas partes, front-end y back-end se comunican siguiendo las reglas definidas en el protocolo DAP
 
+La parte del servidor que implementa el protocolo DAP se denomina **adaptador**. La idea es crear adaptadores para cada uno de los depuradores ya existentes, que todavía no implementan el protocolo DAP (por ejemplo el GDB)
+
+En esta figura se muestra la **arquitectura**
+
+
 
 
 🚧 TODO 🚧
