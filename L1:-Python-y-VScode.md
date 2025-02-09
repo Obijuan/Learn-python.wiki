@@ -934,6 +934,12 @@ En esta **animación** lo vemos en acción:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-4.gif)  
 
+# Arquitectura del depurador
+
+La arquitectura del **depurador integrado** del VScode se basa en el [protocolo DAP](https://microsoft.github.io/debug-adapter-protocol/overview)  (Debug Adapter Protocol). La idea es dividir la depuración en dos partes: un **front end** y un **back end**. El front-end es la parte visual, que integra la interfaz gráfica. En nuestro caso es la que provee el VSCode. El back-end es un **servidor** que escucha en un puerto las peticiones del front-end, y que implementa el motor de depuración: el depurador en sí. Ambas partes, front-end y back-end se comunican siguiendo las reglas definidas en el protocolo DAP
+
+
+
 🚧 TODO 🚧
 
 * Depuración remota
