@@ -4054,6 +4054,48 @@ Ahora que ya tengo claro el funcionamiento de la arquitectura del depurador me a
 
 El ejemplo 1 es un happy-server. Espera a que se conecte un cliente, imprime un mensaje y termina. Lo interesante es que le he dado al depurador al botón de ejecutar (play) y se ha conectado al servidor!!!!
 
+He hecho un segundo ejemplo que espera recibir un mensaje del cliente que se conecta y lo imprime en la consola. Este es el resultado:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-python/Examples/PNE$ python3 02-happy-server-02.py 
+Servidor escuchando en el puerto: 5678
+Esperando conexiones...
+Cliente conectado!!!
+Content-Length: 542
+
+{"command":"initialize","arguments":{"clientID":"vscode","clientName":"Visual Studio Code","adapterID":"debugpy","pathFormat":"path","linesStartAt1":true,"columnsStartAt1":true,"supportsVariableType":true,"supportsVariablePaging":true,"supportsRunInTerminalRequest":true,"locale":"en","supportsProgressReporting":true,"supportsInvalidatedEvent":true,"supportsMemoryReferences":true,"supportsArgsCanBeInterpretedByShell":true,"supportsMemoryEvent":true,"supportsStartDebuggingRequest":true,"supportsANSIStyling":true},"type":"request","seq":1}
+obijuan@JANEL:~/Develop/Learn-python/Examples/PNE$
+```
+
+El VSCode manda un objeto json. Lo voy a poner formateado:
+
+```json
+{
+  "command":"initialize",
+  "arguments": {
+    "clientID":"vscode",
+    "clientName":"Visual Studio Code",
+    "adapterID":"debugpy",
+    "pathFormat":"path",
+    "linesStartAt1":true,
+    "columnsStartAt1":true,
+    "supportsVariableType":true,
+    "supportsVariablePaging":true,
+    "supportsRunInTerminalRequest":true,
+    "locale":"en",
+    "supportsProgressReporting":true,
+    "supportsInvalidatedEvent":true,
+    "supportsMemoryReferences":true,
+    "supportsArgsCanBeInterpretedByShell":true,
+    "supportsMemoryEvent":true,
+    "supportsStartDebuggingRequest":true,
+    "supportsANSIStyling":true
+  },
+  "type":"request",
+  "seq":1
+}
+```
+
 ---------------
 TODO
 
