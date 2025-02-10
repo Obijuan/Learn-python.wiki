@@ -1238,6 +1238,15 @@ También lo podemos ejecutar normalmente desde la **ventana de depuración**, pe
 
 ## Mostrando los paquetes instalados
 
+Los paquetes instalados en el entorno virtual se pueden ver directamente desde **pip-manager**, en la parte de la izquierda
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-10.png)  
+
+Pero también lo podemos hacer desde la **consola integrada** ejecutando el comando `pip list`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-14.png)  
+
+
 🚧 TODO 🚧
 
 * Configuración de proyecto con .toml
