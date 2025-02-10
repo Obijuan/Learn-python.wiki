@@ -57,6 +57,7 @@
   * [Instalación de paquetes](#instalaci%C3%B3n-de-paquetes)  
     * [Instalación desde línea de comandos](#instalaci%C3%B3n-desde-l%C3%ADnea-de-comandos)  
     * [Instalación desde pip-manager](#instalaci%C3%B3n-desde-pip-manager)  
+  * [Probando el hola_mundo6.py por segunda vez](#probando-hola_mundo6py-por-segunda-vez)  
 
 
 # Introducción
