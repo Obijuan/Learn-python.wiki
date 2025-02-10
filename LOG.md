@@ -4107,6 +4107,8 @@ https://docs.python.org/3/tutorial/errors.html
 ##### 10.5. String Pattern Matching
 Unit tests:
 https://docs.python.org/3/library/unittest.html
+* La biblioteca estándar para unit tests es unittest
+* Existe también pytest (de terceros): https://docs.pytest.org/en/stable/
 # TODO
 ### ANSI
 * secuencias ansi para desplazamientos del cursor: arriba, abajo, derecha, izquierda
