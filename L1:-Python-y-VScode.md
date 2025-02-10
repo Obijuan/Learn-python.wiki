@@ -1120,6 +1120,10 @@ En la parte izquierda, en el navegador de ficheros, vemos que se ha creado una c
 🚧 TODO 🚧
 
 * Instalación de paquetes (pip install) desde VSCode
+* Configuración de proyecto con .toml
+* Unit tests
+* Lint!
+* Paquete estándar para usar con pypi
 
 # Enlaces
 
