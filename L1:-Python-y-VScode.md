@@ -59,6 +59,7 @@
     * [Instalación desde pip-manager](#instalaci%C3%B3n-desde-pip-manager)  
   * [Probando el hola_mundo6.py por segunda vez](#probando-el-hola_mundo6py-por-segunda-vez)  
   * [Mostrando los paquetes instalados](#mostrando-los-paquetes-instalados)  
+  * [Eliminando paquetes](#eliminado-paquetes)  
 
 
 # Introducción
