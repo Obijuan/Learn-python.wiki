@@ -1139,6 +1139,18 @@ Sin embargo, desde VSCode también tenemos la opción de utilizar la extensión 
 
 ## Instalando la extensión pip-manager
 
+La instalación de [pip manager](https://github.com/slightc/pip-manager) es directa. Basta con ir a las extensiones, localizar el **pip-manager** e instalarlo
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-01.png)  
+
+Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si pinchamos sobre él nos aparecen todos los paquetes instalados en el entorno virtual de python. Si lo acabamos de crear y todavía no hemos instalado nada adicional, el único paquete que aparecerá sera **pip**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-02.png)  
+
+## Instalación de paquetes
+
+
+
 🚧 TODO 🚧
 
 * Instalación de paquetes (pip install) desde VSCode
