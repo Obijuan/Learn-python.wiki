@@ -1174,6 +1174,20 @@ print(colorama.Style.RESET_ALL, end="")
 print("──────────────────────────────")
 ```
 
+Como todavía no tenemos el paquete **colorama** instalado esto es lo que ocurre al abrir el ejemplo:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-04.png)  
+
+Se marca en amarillo el **nombre del paquete**, para indicar que hay un error. También se pone en amarillo el **nombre del fichero**. Si pasamos el cursor por encima vermos el mensaje de error:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-05.png)  
+
+Si ejecutamos el programa, aparece un mensaje de error, y se **ABORTA** la ejecución:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-06.png)  
+
+La solución es instalar el paquete colorama
+
 ## Instalación de paquetes
 
 La herramienta **pip** es un gestor de paquetes. Esto significa que nos permite instalar un paquete **junto a todas sus dependencias**. No hace falta instalar las dependencias, se instalan automáticamente
