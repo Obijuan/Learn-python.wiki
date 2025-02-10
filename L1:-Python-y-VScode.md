@@ -1219,7 +1219,7 @@ Al cabo de unos segundos se **instala el paquete** y lo podemos ver en la parte 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-10.png)  
 
-## Probando hola_mundo6.py por segunda vez
+## Probando el hola_mundo6.py por segunda vez
 
 ## Mostrando los paquetes instalados
 
