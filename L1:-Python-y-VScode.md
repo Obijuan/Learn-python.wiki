@@ -1264,7 +1264,7 @@ Los paquetes también los podemos **eliminar** desde la **línea comandos** o bi
 * Configuración de proyecto con .toml
 * Unit tests
 * Lint!
-* Paquete estándar para usar con pypi
+* Paquete estándar para usar con pypi (upload, tokens, configuración...)  
 
 
 
