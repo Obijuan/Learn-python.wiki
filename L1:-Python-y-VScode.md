@@ -60,6 +60,7 @@
   * [Probando el hola_mundo6.py por segunda vez](#probando-el-hola_mundo6py-por-segunda-vez)  
   * [Mostrando los paquetes instalados](#mostrando-los-paquetes-instalados)  
   * [Eliminando paquetes](#eliminado-paquetes)  
+    * [Desde la línea de comandos](#desde-la-l%C3%ADnea-de-comandos)  
 
 
 # Introducción
