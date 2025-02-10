@@ -55,6 +55,7 @@
   * [Instalando la extensión pip-manager](#instalando-la-extensi%C3%B3n-pip-manager)  
   * [Instalación de paquetes](#instalaci%C3%B3n-de-paquetes)  
     * [Instalación desde línea de comandos](#instalaci%C3%B3n-desde-l%C3%ADnea-de-comandos)  
+    * [Instalación desde pip-manager](#instalaci%C3%B3n-desde-pip-manager)  
 
 
 # Introducción
