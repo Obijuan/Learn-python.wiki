@@ -1110,6 +1110,10 @@ Se nos **crea el entorno virtual**, y se **empieza a usar automáticamente**. En
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-04.png)  
 
+En la parte izquierda, en el navegador de ficheros, vemos que se ha creado una carpeta nueva: `.venv`. Ahí es donde se encuentra instalado el entorno virtual. Se añade automáticamente un fichero `.gitignore` para que ese directorio no se incluya como parte del proyecto
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-05.png)  
+
 🚧 TODO 🚧
 
 * Instalación de paquetes (pip install) dedse VSCode
