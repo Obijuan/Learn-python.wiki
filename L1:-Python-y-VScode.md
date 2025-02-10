@@ -1114,9 +1114,11 @@ En la parte izquierda, en el navegador de ficheros, vemos que se ha creado una c
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-05.png)  
 
+## Usando el entorno virtual
+
 🚧 TODO 🚧
 
-* Instalación de paquetes (pip install) dedse VSCode
+* Instalación de paquetes (pip install) desde VSCode
 
 # Enlaces
 
