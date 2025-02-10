@@ -1153,6 +1153,27 @@ Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si 
 
 ## Probando el hola_mundo6.py
 
+Para comprobar el funcionamiento de los paquetes, y hacer pruebas de instalación, vamos a usar el paquete **colorama** que permite imprimir texto en color en la consola. En la siguiente sesión veremos más detenidamente cómo imprimir en colores
+
+Este es el programa:
+
+```python
+# ──────────────────────────────────────────────────────
+# ── Hola mundo 6: Usando el paquete colorama
+# ──────────────────────────────────────────────────────
+# ── Imprimir mensajes "Hola mundo" en colores...
+# ──────────────────────────────────────────────────────
+import colorama
+
+print("══════════════════════════════")
+print("Hola mundo normal...")
+print(f"{colorama.Fore.RED}Hola mundo en rojo...")
+print(f"{colorama.Fore.GREEN}Hola mundo en verde...")
+#-- Reseteamos el color
+print(colorama.Style.RESET_ALL, end="")
+print("──────────────────────────────")
+```
+
 ## Instalación de paquetes
 
 La herramienta **pip** es un gestor de paquetes. Esto significa que nos permite instalar un paquete **junto a todas sus dependencias**. No hace falta instalar las dependencias, se instalan automáticamente
