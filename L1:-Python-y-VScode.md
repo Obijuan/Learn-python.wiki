@@ -1123,6 +1123,9 @@ Si abrimos un **terminal integrado**, observamos en el **prompt** que aparece el
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-06.png)  
 
+Para comprobar que funciona ejecutamos el comando `python --version` para ver la versión, y ejecutamos el hola mundo directamente desde la consola integrada: `python hola_mundo.py`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-07.png)  
 
 🚧 TODO 🚧
 
