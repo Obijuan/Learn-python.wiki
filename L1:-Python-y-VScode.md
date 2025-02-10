@@ -1221,11 +1221,24 @@ Al cabo de unos segundos se **instala el paquete** y lo podemos ver en la parte 
 
 ## Probando el hola_mundo6.py por segunda vez
 
+Ahora que ya está instalado el paquete **colorama** abrimos el ejemplo 6 y vemos que ahora ya NO aparece ningún mensaje de error
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-11.png)  
+
+Procedemos a ejecutarlo. En vez de ejecutarlo dando al botón de play, lo vamos a ejecutar directamente desde el **terminal integrado** para que se muestren los colores de manera correcta (en la consola de depuración los colores cambian)
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-12.png)  
+
+Ahora se ejecuta el programa correctamente, y vemos los mensajes en los diferentes colores
+
+También lo podemos ejecutar normalmente desde la **ventana de depuración**, pero ahora los colores cambian ligeramente
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-13.png)  
+
 ## Mostrando los paquetes instalados
 
 🚧 TODO 🚧
 
-* Instalación de paquetes (pip install) desde VSCode
 * Configuración de proyecto con .toml
 * Unit tests
 * Lint!
