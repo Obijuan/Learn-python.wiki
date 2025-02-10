@@ -51,6 +51,7 @@
 * [Entornos virtuales](#entornos-virtuales)  
   * [Creando el entorno virtual](#creando-el-entorno-virtual)  
   * [Usando el entorno virtual](#usando-el-entorno-virtual)  
+* [Gestión de paquetes python](#gesti%C3%B3n-de-paquetes-python)  
 
 
 # Introducción
