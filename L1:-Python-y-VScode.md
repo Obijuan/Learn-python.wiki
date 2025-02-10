@@ -1246,6 +1246,7 @@ Pero también lo podemos hacer desde la **consola integrada** ejecutando el coma
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-14.png)  
 
+## Eliminado paquetes
 
 🚧 TODO 🚧
 
