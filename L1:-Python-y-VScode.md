@@ -1117,6 +1117,13 @@ En la parte izquierda, en el navegador de ficheros, vemos que se ha creado una c
 
 ## Usando el entorno virtual
 
+Una vez creado el entorno virtual, VSCode lo utilizará por defecto. Todas las ejecuciónes y depuraciones que hagamos se harán dentro de ese entorno virtual
+
+Si abrimos un **terminal integrado**, observamos en el **prompt** que aparece el prefijo `(.venv)`, que indica que estamos dentro de ese entorno virtual
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-06.png)  
+
+
 🚧 TODO 🚧
 
 * Instalación de paquetes (pip install) desde VSCode
