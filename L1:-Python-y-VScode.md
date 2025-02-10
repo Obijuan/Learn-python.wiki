@@ -1130,7 +1130,13 @@ Para comprobar que funciona ejecutamos el comando `python --version` para ver la
 
 # Gestión de paquetes python
 
+Todos los paquetes de python creados por la **comunidad** están disponibles en el [repositorio Pypi](https://pypi.org/) y se gestionan a través de la herramienta [pip](https://pypi.org/project/pip/)   
 
+Esta herramienta queda instalada cuando **creamos el entorno virtual**. Desde VSCode no hay más que **abrir un terminal integrado** y ejecutar el **comando pip** correspondiente
+
+Sin embargo, desde VSCode también tenemos la opción de utilizar la extensión [pip manager](https://github.com/slightc/pip-manager) que nos permite gestionar los paquetes **utilizando la interfaz gráfica**
+
+## Instalando la extensión pip-manager
 
 🚧 TODO 🚧
 
