@@ -1150,6 +1150,12 @@ Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si 
 
 ## Instalación de paquetes
 
+La herramienta **pip** es un gestor de paquetes. Esto significa que nos permite instalar un paquete **junto a todas sus dependencias**. No hace falta instalar las dependencias, se instalan automáticamente
+
+### Instalación en línea de comandos
+
+
+
 ## Mostrando los paquetes instalados
 
 🚧 TODO 🚧
