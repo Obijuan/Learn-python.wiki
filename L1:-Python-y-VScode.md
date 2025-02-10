@@ -1137,6 +1137,7 @@ Para comprobar que funciona ejecutamos el comando `python --version` para ver la
 
 # Enlaces
 
+* https://code.visualstudio.com/docs/python/environments
 * https://en.wikipedia.org/wiki/Box-drawing_characters
 * [Getting started with python in VSCode](https://code.visualstudio.com/docs/python/python-tutorial)  
 
