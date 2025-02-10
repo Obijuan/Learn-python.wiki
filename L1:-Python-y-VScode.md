@@ -1150,6 +1150,8 @@ Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-02.png)  
 
+## Probando el hola_mundo6.py
+
 ## Instalación de paquetes
 
 La herramienta **pip** es un gestor de paquetes. Esto significa que nos permite instalar un paquete **junto a todas sus dependencias**. No hace falta instalar las dependencias, se instalan automáticamente
