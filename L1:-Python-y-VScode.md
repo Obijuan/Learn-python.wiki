@@ -1249,14 +1249,22 @@ Pero también lo podemos hacer desde la **consola integrada** ejecutando el coma
 
 ## Eliminado paquetes
 
+Los paquetes también los podemos **eliminar** desde la **línea comandos** o bien **gráficamente** desde pip-manager
+
+### Desde la línea de comandos
+
+### Gráficamente
+
+
 🚧 TODO 🚧
 
+* pip install -r /path/to/requirements.txt
+* pip freeze > requirements.txt
 * Configuración de proyecto con .toml
 * Unit tests
 * Lint!
 * Paquete estándar para usar con pypi
-* pip install -r /path/to/requirements.txt
-* pip freeze > requirements.txt
+
 
 
 # ANSI
