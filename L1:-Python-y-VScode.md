@@ -1084,10 +1084,11 @@ En los botones de depuración vemos que el botón para **finalizar** ya no es el
 
 Si lo pinchamos, **el servidor se detiene**, y el VSCode **sale** del modo de depuración
 
+# Entornos virtuales
 
 🚧 TODO 🚧
 
-* Instalación de entornos virtuales de python desde VSCode
+* Instalación de paquetes (pip install) dedse VSCode
 
 # Enlaces
 
