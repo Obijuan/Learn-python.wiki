@@ -1150,7 +1150,7 @@ Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si 
 
 ## Instalación de paquetes
 
-
+## Mostrando los paquetes instalados
 
 🚧 TODO 🚧
 
@@ -1159,6 +1159,17 @@ Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si 
 * Unit tests
 * Lint!
 * Paquete estándar para usar con pypi
+* pip install -r /path/to/requirements.txt
+* pip freeze > requirements.txt
+
+
+# ANSI
+* https://ecma-international.org/publications-and-standards/standards/ecma-48/
+* https://ecma-international.org/wp-content/uploads/ECMA-48_5th_edition_june_1991.pdf
+* Colorama
+* Termcolor
+* https://es.wikipedia.org/wiki/C%C3%B3digo_escape_ANSI
+* https://www2.ccs.neu.edu/research/gpc/VonaUtils/vona/terminal/vtansi.htm
 
 # Enlaces
 
