@@ -1153,8 +1153,15 @@ Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si 
 
 La herramienta **pip** es un gestor de paquetes. Esto significa que nos permite instalar un paquete **junto a todas sus dependencias**. No hace falta instalar las dependencias, se instalan automáticamente
 
+Como ejemplo vamos a instalar el paquete [colorama](https://pypi.org/project/colorama/)
+
 ### Instalación desde línea de comandos
 
+La instalación de paquetes se realiza con el comando `pip install <nombre paquete>`. Abrimos un terminal integrado de VSCode y ejecutamos el comando `pip install colorama`. Como no hemos especificado la versión por defecto se instala la última
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-03.png)  
+
+### Instalación desde pip-manager
 
 
 ## Mostrando los paquetes instalados
