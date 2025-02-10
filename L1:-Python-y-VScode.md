@@ -1206,6 +1206,20 @@ Entramos en el **pip-manager** y pinchamos en el **botón +** para añdir paquet
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-07.png)  
 
+En la caja que aparece escribimos el paquete a instalar: **colorama** en nuestro caso
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-08.png)  
+
+Comienza la instalación...
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-09.png)  
+
+Al cabo de unos segundos se **instala el paquete** y lo podemos ver en la parte de la izquierda. Este paquete no tiene dependencias. Si así fuese, veríamos también todas las dependencias instaladas
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-10.png)  
+
+## Probando hola_mundo6.py por segunda vez
+
 ## Mostrando los paquetes instalados
 
 🚧 TODO 🚧
