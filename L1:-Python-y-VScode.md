@@ -1263,7 +1263,11 @@ Los paquetes también los podemos **eliminar** desde la **línea comandos** o bi
 * pip freeze > requirements.txt
 * Configuración de proyecto con .toml
 * Unit tests
-* Lint!
+  * unittest (standard)
+  * pytest
+* Linters!
+  * pylint
+  * flake8
 * Paquete estándar para usar con pypi (upload, tokens, configuración...)  
 
 
