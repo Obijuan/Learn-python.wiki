@@ -53,6 +53,7 @@
   * [Usando el entorno virtual](#usando-el-entorno-virtual)  
 * [Gestión de paquetes python](#gesti%C3%B3n-de-paquetes-python)  
   * [Instalando la extensión pip-manager](#instalando-la-extensi%C3%B3n-pip-manager)  
+  * [Probando el hola_mundo6.py](#probando-el-hola_mundo6py)  
   * [Instalación de paquetes](#instalaci%C3%B3n-de-paquetes)  
     * [Instalación desde línea de comandos](#instalaci%C3%B3n-desde-l%C3%ADnea-de-comandos)  
     * [Instalación desde pip-manager](#instalaci%C3%B3n-desde-pip-manager)  
