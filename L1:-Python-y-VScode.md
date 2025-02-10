@@ -53,6 +53,7 @@
   * [Usando el entorno virtual](#usando-el-entorno-virtual)  
 * [Gestión de paquetes python](#gesti%C3%B3n-de-paquetes-python)  
   * [Instalando la extensión pip-manager](#instalando-la-extensi%C3%B3n-pip-manager)  
+  * [Instalación de paquetes](#instalaci%C3%B3n-de-paquetes)  
 
 
 # Introducción
