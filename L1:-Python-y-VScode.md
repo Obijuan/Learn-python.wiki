@@ -1127,6 +1127,10 @@ Para comprobar que funciona ejecutamos el comando `python --version` para ver la
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-07.png)  
 
+# Gestión de paquetes python
+
+
+
 🚧 TODO 🚧
 
 * Instalación de paquetes (pip install) desde VSCode
