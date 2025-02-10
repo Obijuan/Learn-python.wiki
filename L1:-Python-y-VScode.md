@@ -1098,6 +1098,18 @@ Partimos de un ejemplo que ya tenemos abierto en una pestaña del VSCode. En la 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-01.png)  
 
+Nos aparece una nueva ventana. Indicamos que queremos crear un entorno virtual **Venv**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-02.png)  
+
+Ahora seleccionamos **qué versión de python**, de las que tenemos instaladas en el sistema, queremos utilizar. Lo normal es usar la que viene marcada por defecto:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-03.png)  
+
+Se nos **crea el entorno virtual**, y se **empieza a usar automáticamente**. En la parte inferior derecha vemos que efectivamente lo que se está usando es el entorno virtual
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-04.png)  
+
 🚧 TODO 🚧
 
 * Instalación de paquetes (pip install) dedse VSCode
