@@ -54,7 +54,7 @@
 * [Gestión de paquetes python](#gesti%C3%B3n-de-paquetes-python)  
   * [Instalando la extensión pip-manager](#instalando-la-extensi%C3%B3n-pip-manager)  
   * [Instalación de paquetes](#instalaci%C3%B3n-de-paquetes)  
-    * [Instalación en línea de comandos](#instalaci%C3%B3n-desde-l%C3%ADnea-de-comandos)  
+    * [Instalación desde línea de comandos](#instalaci%C3%B3n-desde-l%C3%ADnea-de-comandos)  
 
 
 # Introducción
