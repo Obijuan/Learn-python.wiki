@@ -1300,10 +1300,10 @@ pathspec==0.12.1
 platformdirs==4.3.6
 ```
 
-🚧 TODO 🚧
+Si partimos de un proyecto recién clonado del github, hay que crear el entorno virtual e **instalar TODOS los paquetes necesarios** para su funcionamiento. Eso lo hacemos fácilmente con este comando: `pip install -r requirements.txt`
 
-* pip install -r /path/to/requirements.txt
-* pip freeze > requirements.txt
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-21.png)  
+
 
 🚧 TODO 🚧
 
