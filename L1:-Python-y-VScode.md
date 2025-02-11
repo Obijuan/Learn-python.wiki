@@ -1304,6 +1304,8 @@ Si partimos de un proyecto recién clonado del github, hay que crear el entorno 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-21.png)  
 
+# Formateado automático de código
+
 
 🚧 TODO 🚧
 
