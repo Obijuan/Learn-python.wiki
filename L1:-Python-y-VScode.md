@@ -69,6 +69,7 @@
     * [Black desde la línea de comandos](#black-desde-la-l%C3%ADnea-de-comandos)  
     * [Black desde la interfaz gráfica](#black-desde-la-interfaz-gr%C3%A1fica)  
 
+
 # Introducción
 
 🚧 TODO 🚧
@@ -1408,6 +1409,7 @@ En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-07.gif) 
 
+# Verificación del estilo y calidad del código
 
 🚧 TODO 🚧
 
