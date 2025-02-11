@@ -67,6 +67,7 @@
   * [Instalación de Black](#instalaci%C3%B3n-de-black)  
   * [Usando Black](#usando-black)  
     * [Black desde la línea de comandos](#black-desde-la-l%C3%ADnea-de-comandos)  
+    * [Black desde la interfaz gráfica](#black-desde-la-interfaz-gr%C3%A1fica)  
 
 # Introducción
 
