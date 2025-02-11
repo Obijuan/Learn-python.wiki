@@ -1272,6 +1272,14 @@ El paquete se elimina automáticamente
 
 ## Gestión de dependencias
 
+Cuando trabajamos en un proyecto vamos añadiendo paquetes manualmente, según los vamos necesitando. Llega un momento en el que ya tenemos varios instalados, junto a todas sus dependencias. Normalmente son bastantes paquetes
+
+En cualquier instante podemos obtener un listado de **TODOS** los paquetes necesarios para nuestro proyecto. Para ello utilizamos el comando `pip freeze`
+
+Como ejemplo hemos instalado el paquete **black** (que es un formateador de código python). Este paquete tiene varias dependencias. Estos son los paquetes que tenemos instalados:
+
+
+
 🚧 TODO 🚧
 
 * pip install -r /path/to/requirements.txt
