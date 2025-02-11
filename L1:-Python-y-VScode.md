@@ -65,6 +65,7 @@
   * [Gestión de dependencias](#gesti%C3%B3n-de-dependencias)  
 * [Formateado automático de código](#formateado-autom%C3%A1tico-de-c%C3%B3digo)  
   * [Instalación de Black](#instalaci%C3%B3n-de-black)  
+  * [Usando Black](#usando-black)  
 
 # Introducción
 
