@@ -1324,13 +1324,13 @@ Existen herramientas que formatean el código automáticamente por nosotros. Est
 
 🚧 TODO 🚧
 
+* Linters!
+  * pylint
+  * flake8
 * Configuración de proyecto con .toml
 * Unit tests
   * unittest (standard)
   * pytest
-* Linters!
-  * pylint
-  * flake8
 * Paquete estándar para usar con pypi (upload, tokens, configuración...)  
 
 
