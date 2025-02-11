@@ -1254,6 +1254,14 @@ Los paquetes también los podemos **eliminar** desde la **línea comandos** o bi
 
 ### Desde la línea de comandos
 
+Para eliminar paquetes desde la línea de comando hay que ejecutar el comando: `pip uninstall <nombre-paquete>`. Por ejemplo, si queremos desinstalar el paquete **colorama** ejecutamos `pip uninstall colorama`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-15.png)  
+
+### Desde la interfaz gráfica
+
+
+
 🚧 TODO 🚧
 
 ### Gráficamente
