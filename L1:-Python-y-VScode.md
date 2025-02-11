@@ -63,7 +63,7 @@
     * [Desde la línea de comandos](#desde-la-l%C3%ADnea-de-comandos)  
     * [Desde la interfaz gráfica](#desde-la-interfaz-gr%C3%A1fica)  
   * [Gestión de dependencias](#gesti%C3%B3n-de-dependencias)  
-
+* [Formateado automático de código](#formateado-autom%C3%A1tico-de-c%C3%B3digo)  
 
 # Introducción
 
