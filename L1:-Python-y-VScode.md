@@ -62,6 +62,7 @@
   * [Eliminando paquetes](#eliminado-paquetes)  
     * [Desde la línea de comandos](#desde-la-l%C3%ADnea-de-comandos)  
     * [Desde la interfaz gráfica](#desde-la-interfaz-gr%C3%A1fica)  
+  * [Gestión de dependencias](#gesti%C3%B3n-de-dependencias)  
 
 
 # Introducción
