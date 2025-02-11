@@ -1306,6 +1306,9 @@ Si partimos de un proyecto recién clonado del github, hay que crear el entorno 
 
 # Formateado automático de código
 
+🚧 TODO 🚧
+
+* Extensión: Black formatter: https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter
 
 🚧 TODO 🚧
 
