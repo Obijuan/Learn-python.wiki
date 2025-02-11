@@ -1313,8 +1313,14 @@ Existen herramientas que formatean el código automáticamente por nosotros. Est
 
 🚧 TODO 🚧
 
+* Instalar la extension Black: https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter
+
+## Usando black
+
+* Uso en línea de comandos
+* Uso de manera gráfica
 * https://www.freecodecamp.org/espanol/news/como-autoformatear-tu-codigo-python-con-black/  
-* Extensión: Black formatter: https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter
+
 
 🚧 TODO 🚧
 
