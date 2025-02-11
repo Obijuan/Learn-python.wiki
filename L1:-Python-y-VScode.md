@@ -1311,11 +1311,21 @@ Existen herramientas que formatean el código automáticamente por nosotros. Est
 
 ## Instalación de Black
 
-🚧 TODO 🚧
+Black está disponible como un paquete en Pypi, por lo tanto se instala como ya hemos visto en la sección anterior. Bien gráficamente o bien en la consola ejecutando el comando `pip install black`
 
-* Instalar la extension Black: https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter
+Una vez instalado lo veremos entre los paquetes, junto a sus dependencias. En el pantallazo se muestra tanto en el modo gráfico como en la consola:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-01.png)  
+
+Además vamos a instalar la extensión [Black formatter](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter) de VSCode
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-02.png)  
 
 ## Usando black
+
+🚧 TODO 🚧
+
+
 
 * Uso en línea de comandos
 * Uso de manera gráfica
