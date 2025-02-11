@@ -1417,6 +1417,7 @@ En esta **animación** lo vemos en funcionamiento
 * Linters!
   * pylint
   * flake8
+    * Extensión: https://marketplace.visualstudio.com/items?itemName=ms-python.flake8
 * Configuración de proyecto con .toml
 * Unit tests
   * unittest (standard)
