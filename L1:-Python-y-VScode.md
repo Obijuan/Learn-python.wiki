@@ -61,6 +61,7 @@
   * [Mostrando los paquetes instalados](#mostrando-los-paquetes-instalados)  
   * [Eliminando paquetes](#eliminado-paquetes)  
     * [Desde la línea de comandos](#desde-la-l%C3%ADnea-de-comandos)  
+    * [Desde la interfaz gráfica](#desde-la-interfaz-gr%C3%A1fica)  
 
 
 # Introducción
