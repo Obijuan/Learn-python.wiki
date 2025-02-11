@@ -1254,13 +1254,21 @@ Los paquetes también los podemos **eliminar** desde la **línea comandos** o bi
 
 ### Desde la línea de comandos
 
+🚧 TODO 🚧
+
 ### Gráficamente
 
+🚧 TODO 🚧
+
+## Gestión de dependencias
 
 🚧 TODO 🚧
 
 * pip install -r /path/to/requirements.txt
 * pip freeze > requirements.txt
+
+🚧 TODO 🚧
+
 * Configuración de proyecto con .toml
 * Unit tests
   * unittest (standard)
