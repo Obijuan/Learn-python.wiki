@@ -1354,10 +1354,56 @@ test (     )
 
 print(   "──────────────────────────────"     )
 ```
+Lo abrimos desde VSCode. Este es el aspecto que tiene:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-03.png)  
 
 ### Black desde la línea de comandos
 
+Para **formatearlo** desde la línea de comandos abrimos el **terminal integrado** de vSCode desde el directorio donde está el programa a formatear y **ejecutamos** el comando `black Black-test.py`. El código se reformaterará automáticamente y se refrescará en el editor:
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-04.png)  
+
+Así es como queda el código ya formateado:
+
+```python
+# ──────────────────────────────────────────────────────
+# ── Programa de prueba para Black (sin formateear) ───
+# ──────────────────────────────────────────────────────
+import colorama
+
+
+def test():
+
+    print("Mensaje 1")
+    print("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+    print("Mensaje 2")
+    print("──────────────────────────────")
+
+
+print("══════════════════════════════")
+print(f"{colorama.Fore.RED}Hola mundo en rojo...")
+for i in range(4, 20, 2):
+    print(i)
+
+test()
+
+
+print("──────────────────────────────")
+
+```
+
+### Black desde la interfaz gráfica
+
+Desde la pestaña donde tenemos abierto el programa a formatear pinchamos con el **botón derecho** del ratón y seleccionamos la opción **Format Document**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-05.png)  
+
+El código se formatea automáticamente
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-06.png)  
+
+En estas **animación** lo vemos en funcionamiento
 
 🚧 TODO 🚧
 
