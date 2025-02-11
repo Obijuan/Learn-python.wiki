@@ -68,6 +68,7 @@
   * [Usando Black](#usando-black)  
     * [Black desde la línea de comandos](#black-desde-la-l%C3%ADnea-de-comandos)  
     * [Black desde la interfaz gráfica](#black-desde-la-interfaz-gr%C3%A1fica)  
+* [Verificación del estilo y calidad del código](#verificaci%C3%B3n-del-estilo-y-calidad-del-c%C3%B3digo)  
 
 
 # Introducción
