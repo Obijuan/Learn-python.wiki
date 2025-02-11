@@ -1278,7 +1278,27 @@ En cualquier instante podemos obtener un listado de **TODOS** los paquetes neces
 
 Como ejemplo hemos instalado el paquete **black** (que es un formateador de código python). Este paquete tiene varias dependencias. Estos son los paquetes que tenemos instalados:
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-18.png) 
 
+Utilizando el comando `pip freeze` obtenemos un listado en modo texto, junto con las versiones:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-19.png)  
+
+Típicamente esta salida la redirigimos al fichero `requirements.txt`, que luego usamos para instalar todos esos paquetes de golpe. El comando que ejecutamos es `pip freeeze > requirements.txt`. Este fichero de texto lo podemos abrir y explorar
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-20.png)  
+
+Este es su contenido:
+
+```text
+black==25.1.0
+click==8.1.8
+colorama==0.4.6
+mypy-extensions==1.0.0
+packaging==24.2
+pathspec==0.12.1
+platformdirs==4.3.6
+```
 
 🚧 TODO 🚧
 
