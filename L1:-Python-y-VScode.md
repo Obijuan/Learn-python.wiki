@@ -1404,7 +1404,7 @@ El código se formatea automáticamente
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-06.png)  
 
-En estas **animación** lo vemos en funcionamiento
+En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-07.gif) 
 
