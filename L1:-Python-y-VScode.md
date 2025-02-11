@@ -1405,13 +1405,7 @@ El código se formatea automáticamente
 
 En estas **animación** lo vemos en funcionamiento
 
-🚧 TODO 🚧
-
-
-
-* Uso en línea de comandos
-* Uso de manera gráfica
-* https://www.freecodecamp.org/espanol/news/como-autoformatear-tu-codigo-python-con-black/  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-07.gif) 
 
 
 🚧 TODO 🚧
