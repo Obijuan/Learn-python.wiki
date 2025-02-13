@@ -1500,6 +1500,8 @@ Con el cursor situado en la nueva posición eliminamos los espacios, guardamos e
 
 ### Flake8 desde la interfaz gráfica
 
+Al instalar la **extensión Flake8** se llama automáticamente al Flake8 cada vez que se guarda el fichero. Desde el editor **NO hay que hacer nada**, simplemente observar TODOS los errores marcados, y corregirlos. Eso sí, cada vez que se solucione uno hay que guardar el fichero para que se vuelva a procesar y se refresquen los errores
+
 🚧 TODO 🚧
 
 
