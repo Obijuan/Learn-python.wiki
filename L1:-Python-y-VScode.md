@@ -1487,7 +1487,9 @@ Black-test.py:33:1: W391 blank line at end of file
 
 La descripción de todas las **reglas violadas** se puede consultar en este enlace: [Flake8 Rules](https://www.flake8rules.com/)  
 
-Vamos a analizar, por ejemplo, el primer mensaje de error, que tiene el **código E211**. Encontramos más información en este enlace: [E211: White space before '('](https://www.flake8rules.com/rules/E211.html)
+Vamos a analizar el **primer mensaje de error**, que tiene el **código E211**. Encontramos más información en este enlace: [E211: White space before '('](https://www.flake8rules.com/rules/E211.html). Este error se produce porque hay un espacio innecesario entre el nombre de la función y el paréntesis de apertura `(`
+
+Para corregirlo hay que situarse primero en el luegar donde se ha producido el error. Eso se hace fácilmente colocando el ratón sobre el mensaje `Black-test.py:7:9:` y pulsando el **botón izquierdo** del ratón a la vez que **la tecla control**. El cursor se nos sitúa automáticamente en esa posición, para que solucionemos el error. En esta **animación** lo vemos en acción:  
 
 
 
