@@ -1522,12 +1522,15 @@ Si tenemos instalada la extensión de Flake8, cada vez que **guardamos** el fich
 
 # Tests unitarios
 
+Las [pruebas unitarias](https://es.wikipedia.org/wiki/Prueba_unitaria) (o test unitarios) se utilizan para comprobar que las **funciones** y **clases** funcionan correctamente cuando se prueban individualmente. Estos tests son programas que llaman a estas funciones y comprueban el resultado devuelto
 
+Las **pruebas unitarias** se pueden hacer directamente como cualquier otro **programa python**. Y por tanto las podemos ejecutar y depurar como ya sabemos
+
+Sin embargo, normalmente se utilizan **módulos python** especializados que nos facilitan las programación de los tests, su ejecución y la posterior recoleción de estadísticas. Los paquetes más populares para pruebas unitarias en python son [unittest](https://docs.python.org/3/library/unittest.html) y [pytest](https://docs.pytest.org/en/stable/)  
+
+El paquete **unittest** es el que vamos a probar en esta sección. Es el que viene por **defecto** en python, por lo que **NO HAY QUE instalar** nada adicional
 
 🚧 TODO 🚧
-  * unittest (standard): https://docs.python.org/3/library/unittest.html
-  * pytest
-https://es.wikipedia.org/wiki/Prueba_unitaria
 
 ```
 {
