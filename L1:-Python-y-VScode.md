@@ -1425,12 +1425,13 @@ Una vez instalado lo veremos entre los paquetes, junto a sus dependencias. En el
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-01.png)  
 
+Además vamos a instalar la extensión [Black formatter](https://marketplace.visualstudio.com/items?itemName=ms-python.flake8) de VSCode
 
 
 🚧 TODO 🚧
 
 * Linters!
-    * Extensión: https://marketplace.visualstudio.com/items?itemName=ms-python.flake8
+    * Extensión: 
 * Configuración de proyecto con .toml
 * Unit tests
   * unittest (standard)
