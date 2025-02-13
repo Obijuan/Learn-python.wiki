@@ -1434,9 +1434,7 @@ Además vamos a instalar la extensión [Flake8](https://marketplace.visualstudio
 
 🚧 TODO 🚧
 
-* Linters!
-    * Extensión: 
-* Configuración de proyecto con .toml
+
 * Unit tests
   * unittest (standard)
   * pytest
