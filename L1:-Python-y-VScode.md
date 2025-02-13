@@ -1590,13 +1590,27 @@ En este primer test **no se comprueba nada**. Simplemente se imprimen mensajes e
 
 ```python
 def test_print(self):
-        print("══════════════════════════════")
-        print("Mensaje 1")
-        print("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
-        print("✅ Test 1: OK")
+    print("══════════════════════════════")
+    print("Mensaje 1")
+    print("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+    print("✅ Test 1: OK")
 ```
 
 ### Test 2: Comprobando el valor de una variable
+
+En este segundo test se comprueba que la variable `a` tenga el valor `1`. Primer se le asigna el valor `1`, y luego se comprueba que efectivamente tiene ese valor, llamando al método `assertEqual()` del módulo **unnittest**. Este método está en realidad en la clase TestL1, que los ha heredado de su **clase padre** `unittest.TestCase`
+
+```python
+def test_var(self):
+    # -- Asignar un valor a la variable
+    a = 1
+
+    # -- Comprobar que la variable es igual a 1
+    self.assertEqual(a, 1)
+    print("✅ Test 2: OK")
+```
+
+Este test **siempre se cumple** (porque asignamos `1` a la variable `a` siempre)
 
 🚧 TODO 🚧
 
