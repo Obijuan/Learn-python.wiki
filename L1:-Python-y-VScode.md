@@ -1418,12 +1418,14 @@ Dos de los linters más populares son [Flake8](https://pypi.org/project/flake8/)
 
 ## Instalando Flake8
 
+Flake8 está disponible como un paquete en Pypi. Lo instalamos bien gráficamente a través del **pip-manager** o bien en la consola ejecutando el comando `pip install flake8`
+
+Una vez instalado lo veremos entre los paquetes, junto a sus dependencias. En el pantallazo se muestra tanto en el modo gráfico como en la consola. Está instalado flake8 junto con Black
+
 
 🚧 TODO 🚧
 
 * Linters!
-  * pylint
-  * flake8
     * Extensión: https://marketplace.visualstudio.com/items?itemName=ms-python.flake8
 * Configuración de proyecto con .toml
 * Unit tests
