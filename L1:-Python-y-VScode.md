@@ -1697,8 +1697,6 @@ Si pinchamos en continuar se ejecuta hasta al final. PERO como el último test f
 
 🚧 TODO 🚧
 
-* Sección Testing del VSCode
-
 ```
 {
     "python.testing.unittestArgs": [
