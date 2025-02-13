@@ -1565,7 +1565,7 @@ class TestL1(unittest.TestCase):
         self.assertEqual(a, 1)
         print("✅ Test 2: OK")
 
-    def test_var_fail(self):
+    def test_fail(self):
         # -- Este test siempre falla
         self.assertFalse(True)
         print("✅ Test 3: OK")
@@ -1611,6 +1611,19 @@ def test_var(self):
 ```
 
 Este test **siempre se cumple** (porque asignamos `1` a la variable `a` siempre)
+
+### Test 3: Test fallido
+
+En este test se utiliza el método `assertFalse()` que comprueba si el parámetro pasado es el valor booleano False. Pero le pasamos (a posta) el valor `True` para forzar el error y que falle el test
+
+```python
+def test_fail(self):
+        # -- Este test siempre falla
+        self.assertFalse(True)
+        print("✅ Test 3: OK")
+```
+
+Este siempre **siempre falla**. Si cambiamos el valor a `False` entonces el test sí que pasará. Usaremos esto para hacer pruebas
 
 🚧 TODO 🚧
 
