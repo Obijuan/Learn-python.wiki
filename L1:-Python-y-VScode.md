@@ -1634,7 +1634,13 @@ Los test son programas de python, y por lo tanto los podemos ejecutar como ya sa
 
 #### Ejecución desde el botón de Play
 
+Abrimos el **programa de test** en una pestaña y pinchamos en el **botón de Play**. Se abre el terminal, se ejecuta el programa y se muestra su salida
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-02.png)  
+
 🚧 TODO 🚧
+
+(Todo. Texto: de la salida del programa)
 
 * Ejecutar test como programas python, desde la consola
 * Depurar test con botón depuración
