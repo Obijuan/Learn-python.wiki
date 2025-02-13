@@ -74,6 +74,7 @@
     * [Flake8 desde la línea de comandos](#flake8-desde-la-l%C3%ADnea-de-comandos)  
     * [Flake8 desde la interfaz gráfica](#flake8-desde-la-interfaz-gr%C3%A1fica)  
   * [Deshabilitando flake8](#deshabilitando-flake8)   
+* [Tests Unitarios](#tests-unitarios)  
 
 
 # Introducción
@@ -1519,7 +1520,7 @@ Si tenemos instalada la extensión de Flake8, cada vez que **guardamos** el fich
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-09.png)  
 
-# Test unitarios
+# Tests unitarios
 
 
 
