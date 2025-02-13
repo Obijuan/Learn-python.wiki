@@ -80,6 +80,7 @@
     * [Test 2: Comprobando el valor de una variable](#test-2-comprobando-el-valor-de-una-variable)  
     * [Test 3: Test fallido](#test-3-test-fallido)  
   * [Ejecutando los tests](#ejecutando-los-tests)  
+    * [Ejecución desde el botón de play](#ejecuci%C3%B3n-desde-el-bot%C3%B3n-de-play)  
 
 
 # Introducción
