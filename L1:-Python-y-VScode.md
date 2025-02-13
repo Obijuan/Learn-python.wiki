@@ -1542,7 +1542,7 @@ El programa se llama `test_L1.py` y lo situamos en el mismo directorio donde ten
 Este es el programa en modo texto:
 
 ```python
-mport unittest
+import unittest
 
 
 class TestL1(unittest.TestCase):
