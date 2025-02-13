@@ -1629,7 +1629,15 @@ Este siempre **siempre falla**. Si cambiamos el valor a `False` entonces el test
 
 ### Ejecutando los tests
 
+Los test son programas de python, y por lo tanto los podemos ejecutar como ya sabemos. Vamos a probarlo de **3 formas** diferentes
+
+#### Ejecución desde el botón de Play
+
 🚧 TODO 🚧
+
+* Ejecutar test como programas python, desde la consola
+* Depurar test con botón depuración
+* Sección Testing del VSCode
 
 ```
 {
