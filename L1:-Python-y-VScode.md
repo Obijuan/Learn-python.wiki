@@ -1412,6 +1412,10 @@ En esta **animación** lo vemos en funcionamiento
 
 # Verificación del estilo y calidad del código
 
+Existen unas herramientas denominadas **linters** que **analizan** el estilo del código y nos avisan cuando estamos usando prácticas de programación no muy buenas. En python hay una **guía de estilo** descrita en el documento [pep8](https://peps.python.org/pep-0008/). Los linters para python se adhieren a esta guía, y nos marcan los puntos donde NO se está cumpliendo
+
+
+
 🚧 TODO 🚧
 
 * Linters!
