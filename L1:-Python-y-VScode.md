@@ -1502,6 +1502,8 @@ Con el cursor situado en la nueva posición eliminamos los espacios, guardamos e
 
 Al instalar la **extensión Flake8** se llama automáticamente al Flake8 cada vez que se guarda el fichero. Desde el editor **NO hay que hacer nada**, simplemente observar TODOS los errores marcados, y corregirlos. Eso sí, cada vez que se solucione uno hay que guardar el fichero para que se vuelva a procesar y se refresquen los errores
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-06.png)  
+
 🚧 TODO 🚧
 
 
