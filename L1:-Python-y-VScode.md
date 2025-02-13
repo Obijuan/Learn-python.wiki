@@ -1692,6 +1692,8 @@ Si pinchamos en continuar se ejecuta hasta al final. PERO como el último test f
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-07.png)  
 
+
+
 🚧 TODO 🚧
 
 * Sección Testing del VSCode
