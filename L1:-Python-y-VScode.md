@@ -1529,6 +1529,20 @@ Si tenemos instalada la extensión de Flake8, cada vez que **guardamos** el fich
   * pytest
 https://es.wikipedia.org/wiki/Prueba_unitaria
 
+```
+{
+    "python.testing.unittestArgs": [
+        "-v",
+        "-s",
+        "./wiki/L1/Ejemplos",
+        "-p",
+        "test_*.py"
+    ],
+    "python.testing.pytestEnabled": false,
+    "python.testing.unittestEnabled": true
+}
+```
+
 # Enlaces
 
 * https://code.visualstudio.com/docs/python/environments
