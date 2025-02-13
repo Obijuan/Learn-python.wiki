@@ -1487,6 +1487,10 @@ Black-test.py:33:1: W391 blank line at end of file
 
 La descripción de todas las **reglas violadas** se puede consultar en este enlace: [Flake8 Rules](https://www.flake8rules.com/)  
 
+Vamos a analizar, por ejemplo, el primer mensaje de error, que tiene el **código E211**. Encontramos más información en este enlace: [E211: White space before '('](https://www.flake8rules.com/rules/E211.html)
+
+
+
 🚧 TODO 🚧
 
 
