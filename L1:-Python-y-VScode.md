@@ -71,6 +71,7 @@
 * [Verificación del estilo y calidad del código](#verificaci%C3%B3n-del-estilo-y-calidad-del-c%C3%B3digo)  
   * [Instalando flake8](#instalando-flake8)  
   * [Usando Flake8](#usando-flake8)  
+    * [Flake8 desde la línea de comandos](#flake8-desde-la-l%C3%ADnea-de-comandos)  
 
 
 # Introducción
