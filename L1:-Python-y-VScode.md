@@ -1508,6 +1508,10 @@ Vamos a fijarnos en el **primer error**. Vemos que el nombre de la función *tes
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-07.png)  
 
+Lo corregimos: quitamos los espacios entre `test` y el paréntesis de apertura `(`. Al guardar el fichero vemos que el error **desaparece**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-08.png)  
+
 🚧 TODO 🚧
 
 
