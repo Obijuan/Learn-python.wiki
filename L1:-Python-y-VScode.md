@@ -72,6 +72,7 @@
   * [Instalando flake8](#instalando-flake8)  
   * [Usando Flake8](#usando-flake8)  
     * [Flake8 desde la línea de comandos](#flake8-desde-la-l%C3%ADnea-de-comandos)  
+    * [Flake8 desde la interfaz gráfica](#flake8-desde-la-interfaz-gr%C3%A1fica)  
 
 
 # Introducción
