@@ -1525,7 +1525,7 @@ Si tenemos instalada la extensión de Flake8, cada vez que **guardamos** el fich
 
 
 🚧 TODO 🚧
-  * unittest (standard)
+  * unittest (standard): https://docs.python.org/3/library/unittest.html
   * pytest
 https://es.wikipedia.org/wiki/Prueba_unitaria
 
