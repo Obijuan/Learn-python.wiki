@@ -1638,11 +1638,44 @@ Abrimos el **programa de test** en una pestaña y pinchamos en el **botón de Pl
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-02.png)  
 
+Esta es la salida en la consola:
+
+```bash
+(.venv) obijuan@JANEL:~/Develop/Learn-python$ /home/obijuan/Develop/Learn-python/.venv/bin/python /home/obijuan/Develop/Learn-python/wiki/L1/Ejemplos/test_L1.py
+F══════════════════════════════
+Mensaje 1
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ Test 1: OK
+.✅ Test 2: OK
+.
+======================================================================
+FAIL: test_fail (__main__.TestL1.test_fail)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/obijuan/Develop/Learn-python/wiki/L1/Ejemplos/test_L1.py", line 24, in test_fail
+    self.assertFalse(True)
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+FAILED (failures=1)
+(.venv) obijuan@JANEL:~/Develop/Learn-python$
+```
+
+Comprobamos que los dos primeros tests se ejecutan completamente, pero el tercero falla. En la parte final se muestran la cantidad de tests (3) y que ha fallado uno
+
+#### Ejecución desde el terminal
+
+El test se puede ejecutar directamente desde un terminal, interno o externo. En este pantallazo vemos su ejecución en el **Terminal integrado** de VSCode
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-03.png)  
+
+#### Depurar tests con el botón de depurar
+
 🚧 TODO 🚧
 
-(Todo. Texto: de la salida del programa)
 
-* Ejecutar test como programas python, desde la consola
 * Depurar test con botón depuración
 * Sección Testing del VSCode
 
