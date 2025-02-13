@@ -1512,6 +1512,9 @@ Lo corregimos: quitamos los espacios entre `test` y el paréntesis de apertura `
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-08.png)  
 
+### Deshabilitando Flake8
+
+
 🚧 TODO 🚧
 
 
