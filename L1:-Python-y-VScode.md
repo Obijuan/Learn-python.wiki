@@ -1437,6 +1437,54 @@ Para comprobar el funcionamiento vamos a usar el mismo programa que empleamos co
 
 ### Flake8 desde la línea de comandos
 
+En la pestaña activa de VSCode mostramos el ficheros que queremos comprobar. Abrimos el **terminal integrado** de VSCode en el directorio donde está el programa a evaluar y ejecutamos el comando `flake8 Black-test.py`. En la consola veremos todos los **Errores de estilo** cometidos, junto con su identificador correspondiente y la posición (línea, columna) donde se ha producido
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-03.png)  
+
+Aquí lo pongo en modo texto, para poder copiar y pegar partes:
+
+```lint
+(.venv) obijuan@JANEL:~/Develop/Learn-python/wiki/L1/Ejemplos$ flake8 Black-test.py 
+Black-test.py:7:9: E211 whitespace before '('
+Black-test.py:7:14: E201 whitespace after '('
+Black-test.py:7:17: E202 whitespace before ')'
+Black-test.py:7:22: E203 whitespace before ':'
+Black-test.py:11:5: E303 too many blank lines (3)
+Black-test.py:11:10: E271 multiple spaces after keyword
+Black-test.py:11:10: E211 whitespace before '('
+Black-test.py:11:17: E201 whitespace after '('
+Black-test.py:11:36: E202 whitespace before ')'
+Black-test.py:12:11: E201 whitespace after '('
+Black-test.py:12:48: E202 whitespace before ')'
+Black-test.py:13:10: E271 multiple spaces after keyword
+Black-test.py:13:10: E211 whitespace before '('
+Black-test.py:13:17: E201 whitespace after '('
+Black-test.py:13:32: W291 trailing whitespace
+Black-test.py:14:10: E271 multiple spaces after keyword
+Black-test.py:14:10: E211 whitespace before '('
+Black-test.py:14:14: E201 whitespace after '('
+Black-test.py:14:56: E202 whitespace before ')'
+Black-test.py:15:1: E305 expected 2 blank lines after class or function definition, found 0
+Black-test.py:15:7: E201 whitespace after '('
+Black-test.py:15:50: E202 whitespace before ')'
+Black-test.py:16:7: E201 whitespace after '('
+Black-test.py:16:55: E202 whitespace before ')'
+Black-test.py:17:6: E272 multiple spaces before keyword
+Black-test.py:17:11: E271 multiple spaces after keyword
+Black-test.py:17:21: E231 missing whitespace after ','
+Black-test.py:17:24: E231 missing whitespace after ','
+Black-test.py:17:30: E203 whitespace before ':'
+Black-test.py:18:11: E201 whitespace after '('
+Black-test.py:18:19: E202 whitespace before ')'
+Black-test.py:20:5: E211 whitespace before '('
+Black-test.py:20:7: E201 whitespace after '('
+Black-test.py:20:11: E202 whitespace before ')'
+Black-test.py:25:1: E303 too many blank lines (4)
+Black-test.py:25:7: E201 whitespace after '('
+Black-test.py:25:46: E202 whitespace before ')'
+Black-test.py:33:1: W391 blank line at end of file
+```
+
 🚧 TODO 🚧
 
 
