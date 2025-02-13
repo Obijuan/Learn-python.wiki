@@ -1485,6 +1485,8 @@ Black-test.py:25:46: E202 whitespace before ')'
 Black-test.py:33:1: W391 blank line at end of file
 ```
 
+La descripción de todas las reglas violadas se puede consultar en este enlace: [Flake8 Rules](https://www.flake8rules.com/)  
+
 🚧 TODO 🚧
 
 
