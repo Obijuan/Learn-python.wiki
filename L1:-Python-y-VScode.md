@@ -1504,6 +1504,10 @@ Al instalar la **extensión Flake8** se llama automáticamente al Flake8 cada ve
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-06.png)  
 
+Vamos a fijarnos en el primer error. Vemos que el nombre de la función *test* está marcado en rojo. Colocamos el cursor encima de *test* para que se nos muestre el error:
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
 
