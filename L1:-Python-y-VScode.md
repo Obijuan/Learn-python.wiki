@@ -1573,6 +1573,15 @@ if __name__ == "__main__":
     unittest.main()
 ```
 
+Los ficheros de test los nombramos con el **prefijo** `test_`. En este caso sólo tenemos 1 único fichero, pero normalmente habrá varios. Dentro cada fichero de test, importamos el módulo `unittest`
+
+Las tres pruebas las creamos como **métodos** de la clase `TestL1`. Es importante que las clases de prueba siempre comiencen por el prefijo `Test` para que unittest las detecte y las ejecute
+
+Fuera de la clase, en el programa principal, ejecutamos `unnittest.main()` que es el **módulo principal** de pruebas. Este se encarga de llamar, a su vez, a los métodos de prueba definidos en la clase TestL1
+
+> [!NOTE]  
+> No hay que indicar en ningún lugar la clase donde están situados los métodos de prueba. Basta con que el nombre de la clase comience por `Test`. El paquete unittest hace el resto
+
 🚧 TODO 🚧
 
 ```
