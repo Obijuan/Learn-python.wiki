@@ -1673,10 +1673,24 @@ El test se puede ejecutar directamente desde un terminal, interno o externo. En 
 
 #### Depurar tests con el botón de depurar
 
+Vamos a depurar. Ponemos un Breakpont en el test1 (línea 12) y pinchamos en el botón de play de depuración
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-04.png)  
+
+Se abre el terminal para mostrar la salida por la consola y el programa se detiene en la línea 12
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-05.png)  
+
+Si damos un paso se termina el test 1 y pasa automáticamente al test 2
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-06.png)  
+
+Si pinchamos en continuar se ejecuta hasta al final. PERO como el último test falla, se produce una **excepción** y el programa se detiene. El depurador muestra un mensaje en Rojo
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-07.png)  
+
 🚧 TODO 🚧
 
-
-* Depurar test con botón depuración
 * Sección Testing del VSCode
 
 ```
