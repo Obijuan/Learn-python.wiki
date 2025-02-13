@@ -1427,6 +1427,9 @@ Una vez instalado lo veremos entre los paquetes, junto a sus dependencias. En el
 
 Además vamos a instalar la extensión [Flake8](https://marketplace.visualstudio.com/items?itemName=ms-python.flake8) de VSCode
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-02.png)  
+
+## Usando Flake8
 
 🚧 TODO 🚧
 
