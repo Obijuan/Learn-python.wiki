@@ -1618,9 +1618,9 @@ En este test se utiliza el método `assertFalse()` que comprueba si el parámetr
 
 ```python
 def test_fail(self):
-        # -- Este test siempre falla
-        self.assertFalse(True)
-        print("✅ Test 3: OK")
+    # -- Este test siempre falla
+    self.assertFalse(True)
+    print("✅ Test 3: OK")
 ```
 
 Este siempre **siempre falla**. Si cambiamos el valor a `False` entonces el test sí que pasará. Usaremos esto para hacer pruebas
