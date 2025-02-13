@@ -1533,6 +1533,46 @@ El paquete **unittest** es el que vamos a probar en esta sección. Es el que vie
 
 ## Programa de test para probar: test_L1.py
 
+Comenzamos haciendo un programa de prueba que incluye **3 tests**. El primer test simplemente imprime mensajes en la consola. El segundo comprueba el valor de una variable y finalmente el tercero siempre falla
+
+El programa se llama `test_L1.py` y lo situamos en el mismo directorio donde tenemos los otros programas de python
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-01.png)  
+
+Este es el programa en modo texto:
+
+```python
+mport unittest
+
+
+class TestL1(unittest.TestCase):
+
+    def test_print(self):
+        # -- Esta prueba sólo imprime en la consola
+        # -- Realmente no se comprueba nada
+        print("══════════════════════════════")
+        print("Mensaje 1")
+        print("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+        print("✅ Test 1: OK")
+
+    def test_var(self):
+        # -- Asignar un valor a la variable
+        a = 1
+
+        # -- Comprobar que la variable es igual a 1
+        self.assertEqual(a, 1)
+        print("✅ Test 2: OK")
+
+    def test_var_fail(self):
+        # -- Este test siempre falla
+        self.assertFalse(True)
+        print("✅ Test 3: OK")
+
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
 🚧 TODO 🚧
 
 ```
