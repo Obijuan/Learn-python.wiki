@@ -1432,6 +1432,10 @@ Además vamos a instalar la extensión [Flake8](https://marketplace.visualstudio
 
 ## Usando Flake8
 
+Para comprobar el funcionamiento vamos a usar el mismo programa que empleamos con Black: **Black-test.py**. Lo vamos a probar tanto gráficamente como en línea de comandos
+
+### Flake8 desde la línea de comandos
+
 🚧 TODO 🚧
 
 
