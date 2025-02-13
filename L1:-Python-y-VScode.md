@@ -1515,11 +1515,15 @@ Lo corregimos: quitamos los espacios entre `test` y el paréntesis de apertura `
 
 ### Deshabilitando Flake8
 
+Si tenemos instalada la extensión de Flake8, cada vez que **guardamos** el fichero se invoca Flake8 y se muestran los errores de estilo actuales. Puede haber situaciones en las que nos interese que **no se muestren esos errores**. O nos puede interesar pasar al modo manual. En esos casos lo que podemos hacer es **deshabilitar** la extesión Flake8. Basta con ir a la parte de **extensiones**, buscar la de Flake8 y pulsar el botón de **Deshabilitar** la extensión
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-09.png)  
+
+# Test unitarios
+
+
 
 🚧 TODO 🚧
-
-
-* Unit tests
   * unittest (standard)
   * pytest
 
