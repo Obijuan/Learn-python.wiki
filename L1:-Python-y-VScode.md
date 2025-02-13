@@ -1491,7 +1491,13 @@ Vamos a analizar el **primer mensaje de error**, que tiene el **código E211**. 
 
 Para corregirlo hay que situarse primero en el luegar donde se ha producido el error. Eso se hace fácilmente colocando el ratón sobre el mensaje `Black-test.py:7:9:` y pulsando el **botón izquierdo** del ratón a la vez que **la tecla control**. El cursor se nos sitúa automáticamente en esa posición, para que solucionemos el error. En esta **animación** lo vemos en acción:  
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-04.gif)  
 
+Con el cursor situado en la nueva posición eliminamos los espacios, guardamos el fichero, y volvemos a invocar Flake8. Ahora ya NO aparece ese error
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-05.png)  
+
+### Flake8 desde la interfaz gráfica
 
 🚧 TODO 🚧
 
