@@ -1443,7 +1443,7 @@ En la pestaña activa de VSCode mostramos el ficheros que queremos comprobar. Ab
 
 Aquí lo pongo en modo texto, para poder copiar y pegar partes:
 
-```lint
+```bash
 (.venv) obijuan@JANEL:~/Develop/Learn-python/wiki/L1/Ejemplos$ flake8 Black-test.py 
 Black-test.py:7:9: E211 whitespace before '('
 Black-test.py:7:14: E201 whitespace after '('
