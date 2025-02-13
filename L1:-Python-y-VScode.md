@@ -82,6 +82,7 @@
   * [Ejecutando los tests](#ejecutando-los-tests)  
     * [Ejecución desde el botón de play](#ejecuci%C3%B3n-desde-el-bot%C3%B3n-de-play)  
     * [Ejecución desde el terminal](#ejecuci%C3%B3n-desde-el-terminal)  
+    * [depurar Tests con el botón de depurar](#depurar-tests-con-el-bot%C3%B3n-de-depurar)  
 
 
 
