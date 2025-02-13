@@ -1585,6 +1585,17 @@ Fuera de la clase, en el programa principal, ejecutamos `unnittest.main()` que e
 
 ### Test 1: Mensajes de prueba
 
+En este primer test **no se comprueba nada**. Simplemente se imprimen mensajes en la consola y luego termina. Es un **hola mundo**. Es un test que SIEMPRE se pasará
+
+```python
+def test_print(self):
+        print("══════════════════════════════")
+        print("Mensaje 1")
+        print("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+        print("✅ Test 1: OK")
+```
+
+### Test 2: Comprobando el valor de una variable
 
 🚧 TODO 🚧
 
