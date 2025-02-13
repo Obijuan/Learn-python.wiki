@@ -1423,6 +1423,9 @@ Flake8 está disponible como un paquete en Pypi. Lo instalamos bien gráficament
 
 Una vez instalado lo veremos entre los paquetes, junto a sus dependencias. En el pantallazo se muestra tanto en el modo gráfico como en la consola. Está instalado flake8 junto con Black
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-01.png)  
+
+
 
 🚧 TODO 🚧
 
