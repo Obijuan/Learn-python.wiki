@@ -503,8 +503,6 @@ En esta **animación** se muestra el proceso. Se pone un breakpoint dentro de la
 
 ## Poniendo varios puntos de ruptura
 
-🚧 (DEBUG) 🚧
-
 En los programas podemos poner todos los puntos de ruptura que queramos, y en cualquiera de los ámbitos. Se puede llegar de uno a otro fácilmente mediante la opción de **continuar**
 
 Para comprobar el funcionamiento ponemos **5 puntos de ruptura**, en las líneas 10, 18, 28, 34 y 41. Tres de ellos están en el programa principal, uno en la función `print_bloque1()` y otro en `print_bloque2()`
@@ -542,6 +540,8 @@ En esta **animación** vemos el proceso completo
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-debug-5.gif)  
 
 # Cuarto programa: Variables
+
+🚧 (DEBUG) 🚧
 
 En este programa se definen **variables**, de tipo **entero** y **cadena**, y se imprimen. El objetivo es mostrar cómo el depurador nos muestra el valor de estas variables según se van creando
 
