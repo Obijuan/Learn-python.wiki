@@ -1710,6 +1710,16 @@ Pinchamos en **configura Python Tests** y luego seleccionamos **unittest**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-09.png)  
 
+Ahora hay que seleccionar el directorio donde están los test. En nuestro caso marcamos **wiki**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-10.png)  
+
+> [!WARNING]
+> Los tests los tenemos en **wiki/L1/Ejemplos** pero en esta versión de la extensión de python no nos permite navegar. Así que luego lo tendremos que cambiar **manualmente** en el fichero `settings.json`
+
+Ahora seleccionamos el patrón para la identificación de los ficheros de test, que en nuestro caso será `test_*.py`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-11.png)  
 
 
 🚧 TODO 🚧
