@@ -188,7 +188,7 @@ El primer paso es establecer al menos **un punto de ruptura**. Es la línea dond
 
 🚧 (DEBUG) 🚧
 
-Ahora pinchamos en el **desplagle** que hay a la derecha del **botón de ejecución** y seleccionamos la opción `Python Debugger: Debug Python File`
+Ahora pinchamos en el **desplegable** que hay a la derecha del **botón de ejecución** y seleccionamos la opción `Python Debugger: Debug Python File`
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-06.png)  
 
