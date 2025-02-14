@@ -584,8 +584,6 @@ Desplegamos la opción que dice **special variables**, para ver qué hay ahí de
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-03.png)  
 
-🚧 (DEBUG) 🚧
-
 Vemos todas las variables a las que tenemos acceso en el ámbito actual (que es el main). Por ejemplo, comprobamos que efectivamente existe una variable llamada `__name__` cuyo valor es `__main__`. Es la variable que contiene el **nombre del ámbito** en el que estamos, que en este caso es el programa principal
 
 Además vemos que hay una variable llamada `__builtins__`. Se trata de un módulo que tiene atributos y funciones. Ahí es donde están todas las funciones incorporadas de python. Y que se pueden usar directamente sin necesidad de importarlas. Lo desplegamos para comprobarlo:
@@ -595,6 +593,8 @@ Además vemos que hay una variable llamada `__builtins__`. Se trata de un módul
 Comprobamos, por ejemplo, que la función `abs()` es una de las funciones disponibles en python
 
 ## Visualizando las variables locales
+
+🚧 (DEBUG) 🚧
 
 Lanzamos la misma depuración anterior (breakpoint en la línea 8) y comenzamos a depurar paso a paso el programa fijándonos en las **variables locales**. Al ejecutarse la instrucción de la línea 8, aparece la primera variable: `msg`. Antes de la línea 8 todavía no había ninguna variable local creada. Ahora ya la vemos, con el valor que tiene asignado
 
