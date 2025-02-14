@@ -104,7 +104,7 @@ Seguiremos con la instalación de **entornos virtuales** de python, en los que a
 
 Por último aprenderemos a configurar el entorno para hacer **pruebas unitarias** utilizando el módulo estándar de python **unnittest**
 
-La idea de esta sesión **poner todo en funcionamiento** y **aprender a usar las herramientas** desde VScode. No profundizaremos todavía en nada relativo a python ni a técnicas de programación ni pruebas unitarias (más allá de los ejemplos hola mundo)
+El **objetivo** de esta sesión **poner todo en funcionamiento** y **aprender a usar las herramientas** desde VScode. No profundizaremos todavía en nada relativo a python ni a técnicas de programación ni pruebas unitarias (más allá de los ejemplos hola mundo)
 
 # Extensiones de VScode
 
