@@ -1767,6 +1767,14 @@ En el caso del test que ha fallado, además, hay información adicional. Si pinc
 
 ### Limpiando los resultados
 
+Para eliminar los errores y todos los resultados y poder ver el código como en la situación inicial pinchamos en el botón de la parte superior derecha y seleccionamos la opción **Clear All Results**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-18.png)  
+
+Se vuelve a la situación inicial
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-19.png)  
+
 🚧 TODO 🚧
 
 # Enlaces
