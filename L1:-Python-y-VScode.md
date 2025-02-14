@@ -236,8 +236,6 @@ Vemos cómo en la segunda depuración **NO aparece** el mensaje "Hola mundo"
 
 ### Animación de la depuración
 
-🚧 (DEBUG) 🚧
-
 En esta **animación** se resume el **proceso de depurado** del Hola mundo. Se abre el hola mundo, se coloca un punto de ruptura (Breakpoint) en la única línea que tiene, se ejecuta en modo depuración, el programa se detiene, se selecciona la instrucción donde se ha parado, **damos un paso** y la depuración termina
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-debug-1.gif)  
@@ -247,6 +245,8 @@ En esta otra **animación** se realiza una primera depuración completa. Al term
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-debug-2.gif)  
 
 # Segundo programa: Imprimiendo mensajes en la consola
+
+🚧 (DEBUG) 🚧
 
 En este segundo programa sólo utilizamos la instrucción **print()**, pero muchas veces. De esta forma podremos situar puntos de ruptura en sitios diferentes, y practicaremos mejor la depuración. También aprovechamos para incluir **comentarios** y **caracteres unicode**
 
