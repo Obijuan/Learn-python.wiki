@@ -336,7 +336,7 @@ En esta **animación** lo vemos en funcionamiento
 
 🚧 (DEBUG) 🚧
 
-En nuestros programas podemos poner **TODOS LOS BREAKPOINT QUE QUERAMOS**. En nuestro ejemplo vamos a situar dos puntos de ruptura, uno en la **línea 10** y otro en la **línea 20**
+En nuestros programas podemos poner **TODOS LOS BREAKPOINTS QUE QUERAMOS**. En nuestro ejemplo vamos a situar dos puntos de ruptura, uno en la **línea 10** y otro en la **línea 20**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-10.png)  
 
