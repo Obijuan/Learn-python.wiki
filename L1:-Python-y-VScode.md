@@ -292,7 +292,7 @@ Lo interesante del **proceso de depuración** es que podemos **ejecutar** el pro
 
 Como ejemplo, vamos a poner un punto de ruptura. Luego ejecutaremos dos instrucciones paso a paso y finalmente reanudaremos la ejecución del programa
 
-El punto de ruptura (Breakpoint) lo ponemos en la **línea 10**
+El **punto de ruptura** (Breakpoint) lo ponemos en la **línea 10**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-2.png)  
 
