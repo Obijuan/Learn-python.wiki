@@ -88,6 +88,7 @@
     * [Ejecutando todos los tests](#ejecutando-todos-los-tests)  
     * [Limpiando los resultados](#limpiando-los-resultados)  
     * [Depurando los tests](#depurando-los-tests)  
+    * [Ejecución individual de cada test](#ejecuci%C3%B3n-individual-de-cada-test)  
 
 
 
