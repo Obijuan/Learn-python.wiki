@@ -1706,6 +1706,12 @@ Lo primero que hacemos es **abrir en una pestaña** el programa de test y **pinc
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-08.png)  
 
+Pinchamos en **configura Python Tests** y luego seleccionamos **unittest**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-09.png)  
+
+
+
 🚧 TODO 🚧
 
 ```
