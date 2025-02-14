@@ -1752,6 +1752,12 @@ Este es el fichero `settings.json`
 
 ### Ejecutando Todos los tests
 
+Para ejecutar los tests pinchamos en el **icono de Play** de la parte superior izquierda. Se ejecutan TODOS los test y se muestra el resumen en la parte izquierda. En nuestro caso se han ejecutado 3 tests, de cuales 2 han funcionado (en verde) y 1 ha fallado (en rojo)
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-15.png)  
+
+
+
 🚧 TODO 🚧
 
 # Enlaces
