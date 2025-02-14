@@ -214,8 +214,6 @@ Al hacerlo se ejecuta la instrucción, que en este caso es la que produce la imp
 
 ### Depurando de nuevo  
 
-🚧 (DEBUG) 🚧
-
 Una vez realizada la primera depuración, el icono de la esquina superior derecha cambia al modo depuración. Si queremos volver a depurar basta con pinchar directamente en este icono
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-10.png)  
@@ -225,6 +223,8 @@ En la misma consola de depuración se ejecuta de nuevo el comando, a continuaci�
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-11.png)   
 
 ### Terminando la depuración
+
+🚧 (DEBUG) 🚧
 
 La depuración la podemos terminar en cualquier momento apretando el **botón de stop**
 
