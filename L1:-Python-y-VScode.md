@@ -614,8 +614,6 @@ Y por último vemos la variable `c`
 
 Cuando tenemos muchas variables en nuestro programa, todas ellas aparecen en el apartado de **variables**, lo que hace que esté muy poblado. En algunas circunstancias nos interesa fijarnos sólo en unas pocas variables o expresiones. Las podemos añadir en la sección **Watch** del depurador
 
-🚧 (DEBUG) 🚧
-
 Como ejemplo, ponemos dos breakpoints, en las líneas 8 y 15
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-09.png)  
@@ -628,7 +626,9 @@ Al hacerlo se nos abre un recuadro donde escribir la **variable** o la **expresi
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-11.png)  
 
-Pulsamos ENTER. La variable a se añada en la sección **Watch**. Como valor aparece este mensaje: `name error: 'a' is not defined`. Esto es debido a que la variable `a` no todavía no está definida en ese instante de la ejecución
+🚧 (DEBUG) 🚧
+
+Pulsamos ENTER. La variable `a` se añade en la sección **Watch**. Como valor aparece este mensaje: `name error: 'a' is not defined`. Esto es debido a que la variable `a` no todavía no está definida en ese instante de la ejecución
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-12.png)  
 
