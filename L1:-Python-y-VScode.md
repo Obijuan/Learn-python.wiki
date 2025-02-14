@@ -352,8 +352,6 @@ En esta **animación** vemos el proceso en funcionamiento:
 
 # Tercer programa: Imprimiendo mensajes desde funciones
 
-🚧 (DEBUG) 🚧
-
 En este tercer programa "hola mundo" **refactorizamos** el código para que los mensajes se impriman desde tres sitios diferentes: desde dos **funciones** y desde el programa principal
 
 Este es el programa:
@@ -412,6 +410,8 @@ Lo ejecutamos para comprobar que funciona. La salida en la consola es exactament
 
 
 ## Paso sobre la función
+
+🚧 (DEBUG) 🚧
 
 La operación de **dar un paso** (step) se produce dentro del ámbito en el que nos encontramos. Inicialmente el ámbito es el del programa principal. Si el punto de ruptura está en el programa principal, **TODOS** los pasos dados harán que estemos siempre en ese ámbito
 
