@@ -594,8 +594,6 @@ Comprobamos, por ejemplo, que la función `abs()` es una de las funciones dispon
 
 ## Visualizando las variables locales
 
-🚧 (DEBUG) 🚧
-
 Lanzamos la misma depuración anterior (breakpoint en la línea 8) y comenzamos a depurar paso a paso el programa fijándonos en las **variables locales**. Al ejecutarse la instrucción de la línea 8, aparece la primera variable: `msg`. Antes de la línea 8 todavía no había ninguna variable local creada. Ahora ya la vemos, con el valor que tiene asignado
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-05.png)  
@@ -613,6 +611,8 @@ Y por último vemos la variable `c`
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-08.png)  
 
 ## Observando variables: Watch
+
+🚧 (DEBUG) 🚧
 
 Cuando tenemos muchas variables en nuestro programa, todas ellas aparecen en el apartado de **varaibles**, lo que hace que esté muy poblado. En algunas circunstancias nos interesa fijarnos sólo en unas pocas variables o expresiones. Las podemos añadir en la sección **Watch** del depurar.
 
