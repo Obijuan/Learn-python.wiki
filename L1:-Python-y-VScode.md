@@ -1764,6 +1764,8 @@ En el caso del test que ha fallado, además, hay información adicional. Si pinc
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-17.png)  
 
+### Limpiando los resultados
+
 🚧 TODO 🚧
 
 # Enlaces
