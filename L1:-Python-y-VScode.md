@@ -1745,6 +1745,11 @@ Este es el fichero `settings.json`
 }
 ```
 
+¡Ya tenemos configurados los Tests! Si nos vamos ahora a la sección de Test vemos su estado: todavía no se han ejecutado
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-14.png)  
+
+
 🚧 TODO 🚧
 
 # Enlaces
