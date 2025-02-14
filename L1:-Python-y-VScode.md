@@ -471,8 +471,6 @@ En esta **animación** se muestra el proceso completo. Se pone un breakpoint en 
 
 ## Breakpoint dentro de la función
 
-🚧 (DEBUG) 🚧
-
 Los puntos de ruptura se pueden colocar en **cualquier instrucción**. Por ejemplo podemos poner uno dentro de una instrución de una función. En ese caso el programa se ejecuta igualmente y se para en esa instrucción dentro de la función
 
 Para comprobarlo situamos un **breakpoint** en la **línea 10**, que está dentro de la función `print_bloque1()`
@@ -488,6 +486,8 @@ En esta **animación** se muestra el resultado. Se coloca un breakpoint dentro d
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-debug-3.gif)  
 
 ## Saliendo de la función (step out)  
+
+🚧 (DEBUG) 🚧
 
 Cuando estamos depurando dentro de una función podemos ejecutar las instrucciones paso a paso (step). También podemos entrar en otras funciones (step into). Y por supuesto, podemos ejecutar **todas las instrucciones** dentro de la función hasta que termine. Esto es lo que se llama **salir de la función** (step out)
 
