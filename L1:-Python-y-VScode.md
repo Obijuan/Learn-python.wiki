@@ -1760,8 +1760,9 @@ Dentro del fichero de test, también vemos en la parte derecha el resultado de c
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-16.png)  
 
-En el caso del test que ha fallado, además, hay información adicional
+En el caso del test que ha fallado, además, hay información adicional. Si pinchamos sobre la etiqueta roja, se despliega y vemos todos los detalles
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-17.png)  
 
 🚧 TODO 🚧
 
