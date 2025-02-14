@@ -626,8 +626,6 @@ Al hacerlo se nos abre un recuadro donde escribir la **variable** o la **expresi
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-11.png)  
 
-🚧 (DEBUG) 🚧
-
 Pulsamos ENTER. La variable `a` se añade en la sección **Watch**. Como valor aparece este mensaje: `name error: 'a' is not defined`. Esto es debido a que la variable `a` no todavía no está definida en ese instante de la ejecución
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-12.png)  
@@ -638,7 +636,9 @@ Pinchamos en **continue** para pasar al segundo breakpoint
 
 Ahora ya sí que vemos el valor de `a`
 
-Todas las expresiones y variables que metemos en **Watch** quedan registradas, y no se borran al terminar la depuración. Se pueden reutilizar de una depuración a otra. Si las queremos eliminar hay que hacerlo explícitamente pinchando en el **símbolo X** que hay a su derecha
+🚧 (DEBUG) 🚧
+
+Todas las expresiones y variables que metemos en **Watch** quedan **registradas**, y **no se borran** al terminar la depuración. Se pueden reutilizar de una depuración a otra. Si las queremos eliminar hay que hacerlo explícitamente pinchando en el **símbolo X** que hay a su derecha
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-14.png)  
 
