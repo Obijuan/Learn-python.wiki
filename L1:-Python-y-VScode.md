@@ -200,11 +200,11 @@ El comando usado para ejecutar el programa lo vemos en la nueva consola que apar
 obijuan@JANEL:~/Develop/Learn-python$ /usr/bin/env /bin/python /home/obijuan/.vscode/extensions/ms-python.debugpy-2024.14.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 57367 -- /home/obijuan/Develop/Learn-python/wiki/L1/Ejemplos/hola_mundo.py
 ```
 
-🚧 (DEBUG) 🚧
-
 Lo que hace este comando es arrancar el intérprete de python en modo **servidor**, y se queda a la espera de recibir las instrucciones del vscode. Como parámetro se le pasa el fichero python a depurar: `hola_mundo.py`
 
 ### Dando un paso
+
+🚧 (DEBUG) 🚧
 
 Lo siguiente es ejecutar la instrucción marcada. Esta acción se denomina **dar un paso** (step over). Para hacerlo hay que pinchar en el icono indicado que aparece en la parte superior
 
