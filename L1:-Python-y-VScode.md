@@ -85,6 +85,7 @@
     * [Depurar Tests con el botón de depurar](#depurar-tests-con-el-bot%C3%B3n-de-depurar)  
   * [Modo test de VSCode](#modo-test-de-vscode)  
     * [Configurando los Tests](#configurando-los-tests)  
+    * [Ejecutando todos los tests](#ejecutando-todos-los-tests)  
 
 
 
