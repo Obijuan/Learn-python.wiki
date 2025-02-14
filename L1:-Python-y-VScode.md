@@ -435,8 +435,6 @@ En esta **animación** se muestra el proceso completo. Se pone el breakpoint en 
 
 ## Entrar en la función (step into)
 
-🚧 (DEBUG) 🚧
-
 Mientas depuramos nos puede interesar **entrar en la función**, para seguir ejecutando las instrucciones paso a paso **dentro** de la función. Cuando el programa está detenido sobre la llamada a la función, pulsamos la opción **step into** en los botones de depuración. El depurador entra en la función y se detiene en su primera instrucción
 
 Para comprobarlo usamos el mismo escenario que el apartado anterior. Colocamos un breakpoint en la línea 32, sobre la instrucción `print_bloque1()`
@@ -463,7 +461,9 @@ Al ejecutar ese paso, el depurador automáticamente sale de la función y entra 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-09.png)  
 
-Al ejecutar el siguiente paso ya se marca la siguiente instrucción. Este es el realidad un **paso virtual**. No ha ejecutado nada, simplmente nos está informando de cuál es la siguiente instrucción a ejecutar
+🚧 (DEBUG) 🚧
+
+Al ejecutar el siguiente paso ya se marca la siguiente instrucción. Este es el realidad un **paso virtual**. No ha ejecutado nada, simplemente nos está informando de cuál es la siguiente instrucción a ejecutar
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-10.png)  
 
