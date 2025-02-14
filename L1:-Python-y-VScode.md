@@ -294,8 +294,6 @@ El **punto de ruptura** (Breakpoint) lo ponemos en la **línea 10**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-2.png)  
 
-🚧 (DEBUG) 🚧
-
 Entramos en el **modo depuración**. Se empieza a ejecutar el programa y se para al llegar a la **línea 10** (que no se ejecuta todavía)
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-03.png)  
@@ -321,6 +319,8 @@ En esta **animación** se muestra el proceso completo
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-debug-1.gif)  
 
 ## Reiniciando la depuración
+
+🚧 (DEBUG) 🚧
 
 En cualquier momento podemos volver a reiniciar la depuración, sin necesidad de terminarla primero. Para hacerlo hay que pinchar en el icono de **restart**
 
