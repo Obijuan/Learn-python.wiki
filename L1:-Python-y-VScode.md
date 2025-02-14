@@ -1,5 +1,9 @@
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Portada/portada.svg)  
 
+# Descripción
+
+Puesta en marcha del **Visual Code** para su uso con el **lenguaje de programación Python**: Ejecución y depuración de programas "hola mundo", Gestión e instalación de paquetes python, Formateado de código y tests unitarios. Todo desde el entorno VSCode
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
