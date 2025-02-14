@@ -1695,6 +1695,14 @@ Si pinchamos en continuar se ejecuta hasta al final. PERO como el último test f
 
 ### Modo test de VSCode
 
+La **extensión de python** del VSCode incluye una **sección especial de Test**, situado en la parte izquierda.  Esto nos va a permitir ejecutar los test gráficamente, muy fácilmente, y sobre todo ver los resultados rápidamente. También nos permite ejecutar individualmente cada uno de los tests
+
+Para ponerla en marcha primero hay que **configurarla**
+
+#### Configurando los tests
+
+Lo primero que hacemos es **abrir en una pestaña** el programa de test y **pinchar en el icono de Tests** de la parte izquierda
+
 🚧 TODO 🚧
 
 ```
