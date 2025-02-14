@@ -680,7 +680,7 @@ Pinchamos en la opción **Log Message**
 
 🚧 (DEBUG) 🚧
 
-En la parte de la derecha **escribimos el mensaje** que queremos que aparezca e la consola de Debug cuando el programa pase por ese Breakpoint (sin detenerse)
+En la parte de la derecha **escribimos el mensaje** que queremos que aparezca en la consola de Debug cuando el programa pase por ese Breakpoint (sin detenerse)
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-23.png)  
 
