@@ -180,13 +180,13 @@ Lo más interesante de la extensión de python es que podemos **depurar** el pro
 
 ### Establecer los puntos de ruptura
 
-🚧 (DEBUG) 🚧
-
 El primer paso es establecer al menos **un punto de ruptura**. Es la línea donde queremos que se detenga la ejecución del programa, para examinar las variables y ejecutar instrucciones paso a paso. En el caso del **hola mundo** sólo hay una línea. Colocamos ahí el **punto de ruptura** (Breakpoint), pinchando a la izquierda del número de línea
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-05.png)  
 
 ### Ejecutando el programa en modo depuración
+
+🚧 (DEBUG) 🚧
 
 Ahora pinchamos en el **desplagle** que hay a la derecha del **botón de ejecución** y seleccionamos la opción `Python Debugger: Debug Python File`
 
