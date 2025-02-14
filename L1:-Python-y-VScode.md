@@ -413,7 +413,7 @@ Lo ejecutamos para comprobar que funciona. La salida en la consola es exactament
 
 🚧 (DEBUG) 🚧
 
-La operación de **dar un paso** (step) se produce dentro del ámbito en el que nos encontramos. Inicialmente el ámbito es el del programa principal. Si el punto de ruptura está en el programa principal, **TODOS** los pasos dados harán que estemos siempre en ese ámbito
+La operación de **dar un paso** (step) se produce dentro del ámbito en el que nos encontramos. Inicialmente el ámbito es el del **programa principal**. Si el punto de ruptura está en el programa principal, **TODOS** los pasos dados harán que estemos siempre en ese ámbito
 
 Así, si el siguiente paso es la **llamada a una función**, y ejecutamos la operación de **step**, se ejecutará la función completamente y se parará en la siguiente instrucción a continuación de la llamada. **NO se depurará dentro de la función**
 
