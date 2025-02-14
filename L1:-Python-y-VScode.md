@@ -1756,6 +1756,11 @@ Para ejecutar los tests pinchamos en el **icono de Play** de la parte superior i
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-15.png)  
 
+Dentro del fichero de test, también vemos en la parte derecha el resultado de cada test: verde si lo ha pasado y rojo si no. Esto es MUY CÓMODO!! Sobre todo cuando se tienen muchos tests. 
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-16.png)  
+
+En el caso del test que ha fallado, además, hay información adicional
 
 
 🚧 TODO 🚧
