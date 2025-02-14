@@ -461,8 +461,6 @@ Al ejecutar ese paso, el depurador automáticamente sale de la función y entra 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-09.png)  
 
-🚧 (DEBUG) 🚧
-
 Al ejecutar el siguiente paso ya se marca la siguiente instrucción. Este es el realidad un **paso virtual**. No ha ejecutado nada, simplemente nos está informando de cuál es la siguiente instrucción a ejecutar
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-10.png)  
@@ -472,6 +470,8 @@ En esta **animación** se muestra el proceso completo. Se pone un breakpoint en 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-debug-2.gif)  
 
 ## Breakpoint dentro de la función
+
+🚧 (DEBUG) 🚧
 
 Los puntos de ruptura se pueden colocar en **cualquier instrucción**. Por ejemplo podemos poner uno dentro de una instrución de una función. En ese caso el programa se ejecuta igualmente y se para en esa instrucción dentro de la función
 
