@@ -1775,6 +1775,16 @@ Se vuelve a la situación inicial
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-19.png)  
 
+### Depurando los tests
+
+Para ejecutar los test en modo depuración basta con colocar un punto de ruptura en el test a depurar, y pinchar en el botón de depuración de la parte superior izquierda
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-20.png)
+
+La **ejecución se detiene** en el punto indicado, y a partir de aquí ya podemos ejecutar paso a paso y ver las variables
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-21.png)  
+
 🚧 TODO 🚧
 
 # Enlaces
