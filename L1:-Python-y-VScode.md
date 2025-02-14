@@ -36,7 +36,7 @@ Puesta en marcha del **Visual Code** para su uso con el **lenguaje de programaci
   * [Visualizando las variables locales](#visualizando-las-variables-locales)  
   * [Observando variables: Watch](#observando-variables-watch)  
   * [Consola de depuración](#consola-de-depuraci%C3%B3n)  
-  * [Breakpoints tipo LOG](#breakpoint-tipo-log)  
+  * [Breakpoints tipo LOG](#breakpoints-tipo-log)  
 * [Quinto programa: Bucles](#quinto-programa-bucles)  
   * [Ejecución](#ejecuci%C3%B3n-3)  
   * [Ejecución del bucle paso a paso](#ejecuci%C3%B3n-del-bucle-paso-a-paso)  
