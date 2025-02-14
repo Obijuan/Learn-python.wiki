@@ -666,7 +666,7 @@ También se pueden incocar métodos asociados a esas variables. Por ejemplo, com
 
 🚧 (DEBUG) 🚧
 
-Los breakponts que hemos usado hasta ahora son los **básicos**. Cuando el programa alcanza el breakpoint, se detiene la ejecución. Sin embargo hay más tipos de Breakpoints. Uno de ellos es el de **tipo LOG** que no para la ejecución sino que simplemente emite un mensaje en la consola de depuración
+Los breakponts que hemos usado hasta ahora son los **básicos**. Cuando el programa alcanza el breakpoint, se detiene la ejecución. Sin embargo hay más tipos de Breakpoints. Uno de ellos es del de **tipo LOG** que no para la ejecución sino que simplemente emite un mensaje en la consola de depuración
 
 Partimos del ejemplo anterior donde tenemos dos breakpoinits, en las líneas 8 y 15. El primer Breakpoint lo vamos a convertir a un **LOG Breakpoint**. Para ello nos ponemos encima de él y pulsamos el botón derecho del ratón para desplegar su menú de propiedades. Pinchamos en la opción **Edit Breakpoint**
 
