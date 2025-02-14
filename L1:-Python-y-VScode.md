@@ -288,9 +288,11 @@ Lo primero es ejecutar el programa como ya sabemos. Este es el resultado
 
 🚧 (DEBUG) 🚧
 
-Vamos a poner un punto de ruptura, ejecutar dos instrucciones paso a paso y luego reanudar la ejecución del programa
+Lo interesante del **proceso de depuración** es que podemos **ejecutar** el programa, **pararlo** en un sitio concreto, ejecutar instrucciones **paso a paso** y **reanundar** la ejecución en cualquier momomento
 
-Primero ponemos un punto de ruptura en la **línea 10**
+Como ejemplo, vamos a poner un punto de ruptura. Luego ejecutaremos dos instrucciones paso a paso y finalmente reanudaremos la ejecución del programa
+
+El punto de ruptura (Breakpoint) lo ponemos en la **línea 10**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-2.png)  
 
