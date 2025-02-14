@@ -118,9 +118,11 @@ Este es el resultado. Así se puede comprobar que están instaladas
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/extension-01.png)  
 
-Con estas extensiones podemos ejecutar y depurar programas python, crear entonors virtual y definir pruebas unitarias. Más adelante usaremos las siguientes extensiones adicionales:
+Con estas extensiones podemos ejecutar y depurar programas python, crear entonors virtual y definir pruebas unitarias. Más adelante usaremos las siguientes **extensiones adicionales**:
 
-* 
+* [Pip Manager](https://github.com/slightc/pip-manager): Gestión de paquetes python desde [Pypi]()   
+* [Black formatter](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter). Formatear el código automáticamente utilizando el paquete python Black
+* [Flake8](https://marketplace.visualstudio.com/items?itemName=ms-python.flake8). Comprobar el estilo del código usando el paquete python Flake8
 
 # Programa Hola Mundo
 
