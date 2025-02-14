@@ -98,7 +98,13 @@ Puesta en marcha del **Visual Code** para su uso con el **lenguaje de programaci
 
 # Introducción
 
-🚧 TODO 🚧
+En esta sesión de laboratorio supondremos que ya tienes instalado en tu ordenador el [vSCode](https://code.visualstudio.com/) y el [intérprete de python](https://www.python.org/). Aprenderemos a configurar el visual code para utilizar **python**. Empezaremos con la ejecución y depuración de programas python, para **aprender la mecánica** y comprobar que todo está **bien instalado** y funcionando. Los programas python que usaremos serán los **hola mundo**: programas extremadamente sencillos
+
+Seguiremos con la instalación de **entornos virtuales** de python, en los que aprenderemos a instalar paquetes. Instalaremos el paquete **Black** que permite hacer un **formateado automático** del código, así como el **Flake8** para comprobar el estilo del código y garantizar que cumple con las reglas definidas por la comunidad python
+
+Por último aprenderemos a configurar el entorno para hacer **pruebas unitarias** utilizando el módulo estándar de python **unnittest**
+
+La idea de esta sesión **poner todo en funcionamiento** y **aprender a usar las herramientas** desde VScode. No profundizaremos todavía en nada relativo a python ni a técnicas de programación ni pruebas unitarias (más allá de los ejemplos hola mundo)
 
 # Extensiones de VScode
 
