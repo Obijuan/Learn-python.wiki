@@ -334,8 +334,6 @@ En esta **animación** lo vemos en funcionamiento
 
 ## Poniendo dos puntos de ruptura
 
-🚧 (DEBUG) 🚧
-
 En nuestros programas podemos poner **TODOS LOS BREAKPOINTS QUE QUERAMOS**. En nuestro ejemplo vamos a situar dos puntos de ruptura, uno en la **línea 10** y otro en la **línea 20**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-10.png)  
@@ -353,6 +351,8 @@ En esta **animación** vemos el proceso en funcionamiento:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-debug-3.gif)  
 
 # Tercer programa: Imprimiendo mensajes desde funciones
+
+🚧 (DEBUG) 🚧
 
 En este tercer programa "hola mundo" **refactorizamos** el código para que los mensajes se impriman desde tres sitios diferentes: desde dos **funciones** y desde el programa principal
 
