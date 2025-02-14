@@ -87,6 +87,7 @@
     * [Configurando los Tests](#configurando-los-tests)  
     * [Ejecutando todos los tests](#ejecutando-todos-los-tests)  
     * [Limpiando los resultados](#limpiando-los-resultados)  
+    * [Depurando los tests](#depurando-los-tests)  
 
 
 
