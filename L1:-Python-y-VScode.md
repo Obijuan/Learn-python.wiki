@@ -286,8 +286,6 @@ Lo primero es ejecutar el programa como ya sabemos. Este es el resultado
 
 ## Parando y reanudando
 
-🚧 (DEBUG) 🚧
-
 Lo interesante del **proceso de depuración** es que podemos **ejecutar** el programa, **pararlo** en un sitio concreto, ejecutar instrucciones **paso a paso** y **reanundar** la ejecución en cualquier momomento
 
 Como ejemplo, vamos a poner un punto de ruptura. Luego ejecutaremos dos instrucciones paso a paso y finalmente reanudaremos la ejecución del programa
@@ -296,7 +294,9 @@ El **punto de ruptura** (Breakpoint) lo ponemos en la **línea 10**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-2.png)  
 
-Entramos en el **modo depuración**. Se empieza a ejecutar el programa y se para al llegar a la **línea 10** (que no se llega a ejecutar)
+🚧 (DEBUG) 🚧
+
+Entramos en el **modo depuración**. Se empieza a ejecutar el programa y se para al llegar a la **línea 10** (que no se ejecuta todavía)
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-03.png)  
 
