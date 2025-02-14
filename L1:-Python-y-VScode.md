@@ -124,6 +124,8 @@ Con estas extensiones podemos **ejecutar** y **depurar** programas python, crear
 * [Black formatter](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter). Formatear el código automáticamente utilizando el paquete python Black
 * [Flake8](https://marketplace.visualstudio.com/items?itemName=ms-python.flake8). Comprobar el estilo del código usando el paquete python Flake8
 
+De momento no hace falta que instales estas extensiones adicionales. Se incará cómo hacerlo en el apartado correspondiente
+
 # Programa Hola Mundo
 
 Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar que todo funciona.  Este programa sólo tiene una instrucción: `print()`, para imprimir una cadena en la consola
