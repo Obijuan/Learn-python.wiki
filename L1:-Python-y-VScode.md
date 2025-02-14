@@ -1786,6 +1786,8 @@ La **ejecución se detiene** en el punto indicado, y a partir de aquí ya podemo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-21.png)  
 
+### Ejecución individual de cada test
+
 🚧 TODO 🚧
 
 # Enlaces
