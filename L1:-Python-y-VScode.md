@@ -322,7 +322,7 @@ En esta **animación** se muestra el proceso completo
 
 🚧 (DEBUG) 🚧
 
-En cualquier momento podemos volver a reiniciar la depuración, sin necesidad de terminarla primero. Para hacerlo hay que pinchar en el icono de **restart**
+En cualquier momento podemos volver a **reiniciar** la depuración, sin necesidad de terminarla primero. Para hacerlo hay que pinchar en el icono de **restart**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-08.png)  
 
