@@ -36,7 +36,7 @@ Puesta en marcha del **Visual Code** para su uso con el **lenguaje de programaci
   * [Visualizando las variables locales](#visualizando-las-variables-locales)  
   * [Observando variables: Watch](#observando-variables-watch)  
   * [Consola de depuración](#consola-de-depuraci%C3%B3n)  
-  * [Breakpoint tipo LOG](#breakpoint-tipo-log)  
+  * [Breakpoints tipo LOG](#breakpoint-tipo-log)  
 * [Quinto programa: Bucles](#quinto-programa-bucles)  
   * [Ejecución](#ejecuci%C3%B3n-3)  
   * [Ejecución del bucle paso a paso](#ejecuci%C3%B3n-del-bucle-paso-a-paso)  
@@ -642,8 +642,6 @@ Todas las expresiones y variables que metemos en **Watch** quedan **registradas*
 
 ## Consola de depuración
 
-🚧 (DEBUG) 🚧
-
 La consola de depuración nos permite ejecutar comandos python durante la depuración. Para abrirla hay que pinchar en **View/Debug console**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-15.png)  
@@ -664,7 +662,9 @@ También se pueden incocar métodos asociados a esas variables. Por ejemplo, com
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-19.png)  
 
-## Breakpoint tipo LOG
+## Breakpoints tipo LOG
+
+🚧 (DEBUG) 🚧
 
 Los breakponts que hemos usado hasta ahora son los **básicos**. Cuando el programa alcanza el breakpoint, se detiene la ejecución. Sin embargo hay más tipos de Breakpoints. Uno de ellos es el de **tipo LOG** que no para la ejecución sino que simplemente emite un mensaje en la consola de depuración
 
