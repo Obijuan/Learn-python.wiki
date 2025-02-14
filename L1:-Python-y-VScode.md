@@ -1745,23 +1745,7 @@ Este es el fichero `settings.json`
 }
 ```
 
-
-
 🚧 TODO 🚧
-
-```
-{
-    "python.testing.unittestArgs": [
-        "-v",
-        "-s",
-        "./wiki/L1/Ejemplos",
-        "-p",
-        "test_*.py"
-    ],
-    "python.testing.pytestEnabled": false,
-    "python.testing.unittestEnabled": true
-}
-```
 
 # Enlaces
 
