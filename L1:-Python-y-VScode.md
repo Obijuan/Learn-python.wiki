@@ -282,7 +282,7 @@ print("✅ OK")
 
 🚧 (DEBUG) 🚧
 
-Lo primero es ejecutar el programa, como ya sabemos. Este es el resultado
+Lo primero es ejecutar el programa como ya sabemos. Este es el resultado
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world2-1.png)  
 
