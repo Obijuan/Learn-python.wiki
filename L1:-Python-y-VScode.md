@@ -118,6 +118,10 @@ Este es el resultado. Así se puede comprobar que están instaladas
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/extension-01.png)  
 
+Con estas extensiones podemos ejecutar y depurar programas python, crear entonors virtual y definir pruebas unitarias. Más adelante usaremos las siguientes extensiones adicionales:
+
+* 
+
 # Programa Hola Mundo
 
 Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar que todo funciona.  Este programa sólo tiene una instrucción: `print()`, para imprimir una cadena en la consola
