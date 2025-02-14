@@ -224,8 +224,6 @@ En la misma consola de depuración se ejecuta de nuevo el comando, a continuaci�
 
 ### Terminando la depuración
 
-🚧 (DEBUG) 🚧
-
 La depuración la podemos terminar en cualquier momento apretando el **botón de stop**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-13.png)  
@@ -237,6 +235,8 @@ En este ejemplo el programa está detenido en la única línea que hay. Si param
 Vemos cómo en la segunda depuración **NO aparece** el mensaje "Hola mundo"
 
 ### Animación de la depuración
+
+🚧 (DEBUG) 🚧
 
 En esta **animación** se resume el **proceso de depurado** del Hola mundo. Se abre el hola mundo, se coloca un punto de ruptura (Breakpoint) en la única línea que tiene, se ejecuta en modo depuración, el programa se detiene, se selecciona la instrucción donde se ha parado, **damos un paso** y la depuración termina
 
