@@ -1633,11 +1633,11 @@ def test_fail(self):
 
 Este siempre **siempre falla**. Si cambiamos el valor a `False` entonces el test sí que pasará. Usaremos esto para hacer pruebas
 
-### Ejecutando los tests
+## Ejecutando los tests
 
 Los test son programas de python, y por lo tanto los podemos ejecutar como ya sabemos. Vamos a probarlo de **3 formas** diferentes
 
-#### Ejecución desde el botón de Play
+### Ejecución desde el botón de Play
 
 Abrimos el **programa de test** en una pestaña y pinchamos en el **botón de Play**. Se abre el terminal, se ejecuta el programa y se muestra su salida
 
@@ -1670,13 +1670,13 @@ FAILED (failures=1)
 
 Comprobamos que los dos primeros tests se ejecutan completamente, pero el tercero falla. En la parte final se muestran la cantidad de tests (3) y que ha fallado uno
 
-#### Ejecución desde el terminal
+### Ejecución desde el terminal
 
 El test se puede ejecutar directamente desde un terminal, interno o externo. En este pantallazo vemos su ejecución en el **Terminal integrado** de VSCode
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-03.png)  
 
-#### Depurar tests con el botón de depurar
+### Depurar tests con el botón de depurar
 
 Vamos a depurar. Ponemos un Breakpont en el test1 (línea 12) y pinchamos en el botón de play de depuración
 
@@ -1694,13 +1694,13 @@ Si pinchamos en continuar se ejecuta hasta al final. PERO como el último test f
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-07.png)  
 
-### Modo test de VSCode
+## Modo test de VSCode
 
 La **extensión de python** del VSCode incluye una **sección especial de Test**, situado en la parte izquierda.  Esto nos va a permitir ejecutar los test gráficamente, muy fácilmente, y sobre todo ver los resultados rápidamente. También nos permite ejecutar individualmente cada uno de los tests
 
 Para ponerla en marcha primero hay que **configurarla**
 
-#### Configurando los tests
+### Configurando los tests
 
 Lo primero que hacemos es **abrir en una pestaña** el programa de test y **pinchar en el icono de Tests** de la parte izquierda
 
@@ -1749,7 +1749,7 @@ Este es el fichero `settings.json`
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-14.png)  
 
-#### Ejecutando Todos los tests
+### Ejecutando Todos los tests
 
 🚧 TODO 🚧
 
