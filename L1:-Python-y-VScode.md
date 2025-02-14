@@ -1704,6 +1704,8 @@ Para ponerla en marcha primero hay que **configurarla**
 
 Lo primero que hacemos es **abrir en una pestaña** el programa de test y **pinchar en el icono de Tests** de la parte izquierda
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-08.png)  
+
 🚧 TODO 🚧
 
 ```
