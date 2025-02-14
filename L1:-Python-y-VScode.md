@@ -194,14 +194,15 @@ El programa se empieza a **ejecutar**, en modo depuración, hasta que se alcanza
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-07.png)  
 
-🚧 (DEBUG) 🚧
-
 El comando usado para ejecutar el programa lo vemos en la nueva consola que aparece. Este comando es diferente al que se muestra cuando se ejecuta el programa normalmente. Esto es lo que aparece:
 
 ``` bash
 obijuan@JANEL:~/Develop/Learn-python$ /usr/bin/env /bin/python /home/obijuan/.vscode/extensions/ms-python.debugpy-2024.14.0-linux-x64/bundled/libs/debugpy/adapter/../../debugpy/launcher 57367 -- /home/obijuan/Develop/Learn-python/wiki/L1/Ejemplos/hola_mundo.py
 ```
-Lo que hace este comando es arrancar el intérprete de python en modo **servidor**, que queda a la espera de recibir las instrucciones del vscode. Como parámetro se le pasa el fichero python a depurar: `hola_mundo.py`
+
+🚧 (DEBUG) 🚧
+
+Lo que hace este comando es arrancar el intérprete de python en modo **servidor**, y se queda a la espera de recibir las instrucciones del vscode. Como parámetro se le pasa el fichero python a depurar: `hola_mundo.py`
 
 ### Dando un paso
 
