@@ -176,6 +176,8 @@ En esta **animación** se muestra el proceso completo de **ejecución del Hola m
 
 ## Depurando el programa
 
+🚧 (DEBUG) 🚧
+
 Lo más interesante de la extensión de python es que podemos **depurar** el programa, ejecutándolo **paso a paso**. El programa hola mundo apenas tiene nada que depurar, pero lo usaremos para mostrar el proceso
 
 ### Establecer los puntos de ruptura
