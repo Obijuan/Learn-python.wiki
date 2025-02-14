@@ -1721,6 +1721,31 @@ Ahora seleccionamos el patrón para la identificación de los ficheros de test, 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-11.png)  
 
+Lo que hemos ejecutado es un **asistente** que nos ha creado la configuración de **unittest** en el fichero `settings.json`. Vemos este fichero, que está en el directorio `.vscode`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-12.png)  
+
+Editamos la **ruta de los tests**, para poner la nuestra. En este tutorial la ruta es: `./wiki/L1/Ejemplos`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-13.png)  
+
+Este es el fichero `settings.json`
+
+```json
+{
+    "python.testing.unittestArgs": [
+        "-v",
+        "-s",
+        "./wiki/L1/Ejemplos",
+        "-p",
+        "test_*.py"
+    ],
+    "python.testing.pytestEnabled": false,
+    "python.testing.unittestEnabled": true
+}
+```
+
+
 
 🚧 TODO 🚧
 
