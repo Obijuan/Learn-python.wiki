@@ -411,8 +411,6 @@ Lo ejecutamos para comprobar que funciona. La salida en la consola es exactament
 
 ## Paso sobre la función
 
-🚧 (DEBUG) 🚧
-
 La operación de **dar un paso** (step) se produce dentro del ámbito en el que nos encontramos. Inicialmente el ámbito es el del **programa principal**. Si el punto de ruptura está en el programa principal, **TODOS** los pasos dados harán que estemos siempre en ese ámbito
 
 Así, si el siguiente paso es la **llamada a una función**, y ejecutamos la operación de **step**, se ejecutará la función completamente y se parará en la siguiente instrucción a continuación de la llamada. **NO se depurará dentro de la función**
@@ -429,7 +427,9 @@ Ahora ejecutamos **el paso**. La función `print_bloque1()` se ejecuta totalment
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world3-04.png)  
 
-Efectivamente hemos comprobado que al ejecutar una función (dar un paso) el depurador nos mantiene en el **mismo ámbito** en el que estábamos. En esta caso el depurador se mantiene **dentro del programa principal**
+Efectivamente hemos comprobado que al ejecutar una función (dar un paso) el depurador nos mantiene en el **mismo ámbito** en el que estábamos. En este caso el depurador se mantiene **dentro del programa principal**
+
+🚧 (DEBUG) 🚧
 
 En esta **animación** se muestra el proceso completo. Se pone el breakpoint en la línea 32 y se ejecutan **todas** las instrucciones paso a paso hasta llegar al final. Entre esas instrucciones están las llamadas a las funciones `print_bloque1()` y `print_bloque2()` que se ejecutan de golpe
 
