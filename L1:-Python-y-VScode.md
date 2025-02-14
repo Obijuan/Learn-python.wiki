@@ -572,8 +572,6 @@ Este es el resultado de la ejecución del programa
 
 ## Visualizando las variables especiales
 
-🚧 (DEBUG) 🚧
-
 Vamos a depurar el programa y fijarnos en **las variables especiales**. Son variables que están disponibles en **TODOS** los programas python, y forman parte del propio lenguaje python
 
 Comenzamos ponemos un punto de ruptura en la **línea 8** y lanzando el depurador
@@ -586,7 +584,9 @@ Desplegamos la opción que dice **special variables**, para ver qué hay ahí de
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-03.png)  
 
-Vemos todas las variables a las que tenemos acceso en el ámbito actual (que es el main). Por ejemplo, comprobamos que efectivamente existe una variable llamada `__name__` cuyo valor es `__main__`. Es es la variable que contiene el **nombre del ámbito** en el que estamos, que en este caso es el programa principal
+🚧 (DEBUG) 🚧
+
+Vemos todas las variables a las que tenemos acceso en el ámbito actual (que es el main). Por ejemplo, comprobamos que efectivamente existe una variable llamada `__name__` cuyo valor es `__main__`. Es la variable que contiene el **nombre del ámbito** en el que estamos, que en este caso es el programa principal
 
 Además vemos que hay una variable llamada `__builtins__`. Se trata de un módulo que tiene atributos y funciones. Ahí es donde están todas las funciones incorporadas de python. Y que se pueden usar directamente sin necesidad de importarlas. Lo desplegamos para comprobarlo:
 
