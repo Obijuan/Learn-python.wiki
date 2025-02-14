@@ -204,8 +204,6 @@ Lo que hace este comando es arrancar el intérprete de python en modo **servidor
 
 ### Dando un paso
 
-🚧 (DEBUG) 🚧
-
 Lo siguiente es ejecutar la instrucción marcada. Esta acción se denomina **dar un paso** (step over). Para hacerlo hay que pinchar en el icono indicado que aparece en la parte superior
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-08.png)  
@@ -215,6 +213,8 @@ Al hacerlo se ejecuta la instrucción, que en este caso es la que produce la imp
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world-09.png)  
 
 ### Depurando de nuevo  
+
+🚧 (DEBUG) 🚧
 
 Una vez realizada la primera depuración, el icono de la esquina superior derecha cambia al modo depuración. Si queremos volver a depurar basta con pinchar directamente en este icono
 
