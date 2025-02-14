@@ -543,8 +543,6 @@ En esta **animación** vemos el proceso completo
 
 En este programa se definen **variables**, de tipo **entero** y **cadena**, y se imprimen. El objetivo es aprender cómo el depurador nos muestra el **valor** de estas variables según se van creando
 
-🚧 (DEBUG) 🚧
-
 Este es el programa:
 
 ``` python
@@ -573,6 +571,8 @@ Este es el resultado de la ejecución del programa
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world4-01.png)  
 
 ## Visualizando las variables especiales
+
+🚧 (DEBUG) 🚧
 
 Vamos a depurar el programa y fijarnos en **las variables especiales**. Son variables que están disponibles en **TODOS** los programas python, y forman parte del propio lenguaje python
 
