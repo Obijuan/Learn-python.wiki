@@ -176,11 +176,11 @@ En esta **animación** se muestra el proceso completo de **ejecución del Hola m
 
 ## Depurando el programa
 
-🚧 (DEBUG) 🚧
-
 Lo más interesante de la extensión de python es que podemos **depurar** el programa, ejecutándolo **paso a paso**. El programa hola mundo apenas tiene nada que depurar, pero lo usaremos para mostrar el proceso
 
 ### Establecer los puntos de ruptura
+
+🚧 (DEBUG) 🚧
 
 El primer paso es establecer al menos **un punto de ruptura**. Es la línea donde queremos que se detenga la ejecución del programa, para examinar las variables y ejecutar instrucciones paso a paso. En el caso del **hola mundo** sólo hay una línea. Colocamos ahí el **punto de ruptura** (Breakpoint), pinchando a la izquierda del número de línea
 
