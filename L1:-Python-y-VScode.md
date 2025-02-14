@@ -614,7 +614,7 @@ Y por último vemos la variable `c`
 
 🚧 (DEBUG) 🚧
 
-Cuando tenemos muchas variables en nuestro programa, todas ellas aparecen en el apartado de **varaibles**, lo que hace que esté muy poblado. En algunas circunstancias nos interesa fijarnos sólo en unas pocas variables o expresiones. Las podemos añadir en la sección **Watch** del depurar.
+Cuando tenemos muchas variables en nuestro programa, todas ellas aparecen en el apartado de **variables**, lo que hace que esté muy poblado. En algunas circunstancias nos interesa fijarnos sólo en unas pocas variables o expresiones. Las podemos añadir en la sección **Watch** del depurar.
 
 Como ejemplo, ponemos dos breakpoints, en las líneas 8 y 15
 
