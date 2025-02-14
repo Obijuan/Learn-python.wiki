@@ -246,8 +246,6 @@ En esta otra **animación** se realiza una primera depuración completa. Al term
 
 # Segundo programa: Imprimiendo mensajes en la consola
 
-🚧 (DEBUG) 🚧
-
 En este segundo programa sólo utilizamos la instrucción **print()**, pero muchas veces. De esta forma podremos situar puntos de ruptura en sitios diferentes, y practicaremos mejor la depuración. También aprovechamos para incluir **comentarios** y **caracteres unicode**
 
 ``` python
@@ -281,6 +279,8 @@ print("▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅�
 print("✅ OK")
 ```
 ## Ejecución
+
+🚧 (DEBUG) 🚧
 
 Lo primero es ejecutar el programa, como ya sabemos. Este es el resultado
 
