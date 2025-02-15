@@ -1197,7 +1197,7 @@ Para comprobar que funciona ejecutamos el comando `python --version` para ver la
 
 🚧 (DEBUG) 🚧 
 
-Todos los paquetes de python creados por la **comunidad** están disponibles en el [repositorio Pypi](https://pypi.org/) y se gestionan a través de la herramienta [pip](https://pypi.org/project/pip/)   
+Todos los paquetes de python creados por la **comunidad** están disponibles en el [repositorio Pypi](https://pypi.org/) y se gestionan a través de la herramienta [pip](https://pypi.org/project/pip/), que funciona en la **línea de comandos**   
 
 Esta herramienta queda instalada cuando **creamos el entorno virtual**. Desde VSCode no hay más que **abrir un terminal integrado** y ejecutar el **comando pip** correspondiente
 
