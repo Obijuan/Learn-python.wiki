@@ -1558,13 +1558,13 @@ Lo corregimos: quitamos los espacios entre `test` y el paréntesis de apertura `
 
 ### Deshabilitando Flake8
 
-🚧 (DEBUG) 🚧 
-
 Si tenemos instalada la extensión de Flake8, cada vez que **guardamos** el fichero se invoca Flake8 y se muestran los errores de estilo actuales. Puede haber situaciones en las que nos interese que **no se muestren esos errores**. O nos puede interesar pasar al modo manual. En esos casos lo que podemos hacer es **deshabilitar** la extesión Flake8. Basta con ir a la parte de **extensiones**, buscar la de Flake8 y pulsar el botón de **Deshabilitar** la extensión
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-09.png)  
 
 # Tests unitarios
+
+🚧 (DEBUG) 🚧 
 
 Las [pruebas unitarias](https://es.wikipedia.org/wiki/Prueba_unitaria) (o test unitarios) se utilizan para comprobar que las **funciones** y **clases** funcionan correctamente cuando se prueban individualmente. Estos tests son programas que llaman a estas funciones y comprueban el resultado devuelto
 
