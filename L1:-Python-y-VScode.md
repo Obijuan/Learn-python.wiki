@@ -1360,8 +1360,6 @@ Si partimos de un proyecto recién clonado del github, hay que crear el entorno 
 
 # Formateado automático de código
 
-🚧 (DEBUG) 🚧 
-
 Existen herramientas que formatean el código automáticamente por nosotros. Esto garantiza que sea más legible, y  con un estilo unificado. Se llaman **formateadores de código**. Existen muchos. Uno muy popular en python es [Black](https://pypi.org/project/black/)
 
 ## Instalación de Black
@@ -1377,6 +1375,8 @@ Además vamos a instalar la extensión [Black formatter](https://marketplace.vis
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-02.png)  
 
 ## Usando black
+
+🚧 (DEBUG) 🚧 
 
 Para comprobar el funcionamiento vamos a usar este programa que está **sin formatear**
 
