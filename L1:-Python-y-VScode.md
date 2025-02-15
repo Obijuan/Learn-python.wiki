@@ -945,7 +945,7 @@ En esta **animación** se muestra el proceso
 
 🚧 (DEBUG) 🚧 
 
-Esta es la configuración que vamos a utilizar siempre para **hacer pruebas**. La configuración **RUN File** no la cambiaremos: está para lo que está: ejecutar un programa python desde su propio directorio
+Esta es la configuración que vamos a utilizar siempre para **hacer pruebas**. La configuración **RUN File** no la cambiaremos: está para lo que está: ejecutar un programa python desde **su propio directorio**
 
 Abrimos el fichero **launch.json** y añadimos una nueva configuración. Esto se puede hacer con el asistente, pinchando en el botón **Add Configuration**. En esta **animación** se muestra el proceso:
 
