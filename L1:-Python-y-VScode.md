@@ -7,6 +7,7 @@ Puesta en marcha del **Visual Code** para su uso con el **lenguaje de programaci
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+  * [Versión de VSCode](#versi%C3%B3n-de-vscode)  
 * [Extensiones de VScode](#extensiones-de-vscode)  
 * [Programa Hola mundo](#programa-hola-mundo)  
   * [Ejecutando el programa](#ejecutando-el-programa)  
