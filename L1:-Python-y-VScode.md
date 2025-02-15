@@ -1843,11 +1843,9 @@ Ya tenemos todos los conocimientos necesarios para hacer nuestros proyectos con 
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
-
-
 # Enlaces
 
+* [Getting started with python in VSCode](https://code.visualstudio.com/docs/python/python-tutorial)  
 * https://code.visualstudio.com/docs/python/environments
 * https://en.wikipedia.org/wiki/Box-drawing_characters
-* [Getting started with python in VSCode](https://code.visualstudio.com/docs/python/python-tutorial)  
 
