@@ -1574,8 +1574,6 @@ El paquete **unittest** es el que vamos a probar en esta sección. Es el que vie
 
 ## Programa de test para probar: test_L1.py
 
-🚧 (DEBUG) 🚧 
-
 Comenzamos haciendo un programa de prueba que incluye **3 tests**. El primer test simplemente imprime mensajes en la consola. El segundo comprueba el valor de una variable y finalmente el tercero siempre falla
 
 El programa se llama `test_L1.py` y lo situamos en el mismo directorio donde tenemos los otros programas de python
@@ -1626,6 +1624,8 @@ Fuera de la clase, en el programa principal, ejecutamos `unnittest.main()` que e
 > No hay que indicar en ningún lugar la clase donde están situados los métodos de prueba. Basta con que el nombre de la clase comience por `Test`. El paquete unittest hace el resto
 
 ### Test 1: Mensajes de prueba
+
+🚧 (DEBUG) 🚧 
 
 En este primer test **no se comprueba nada**. Simplemente se imprimen mensajes en la consola y luego termina. Es un **hola mundo**. Es un test que SIEMPRE se pasará
 
