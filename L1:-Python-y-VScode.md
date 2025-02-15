@@ -1029,8 +1029,6 @@ El servidor de depuración **lo tiene que lanzar alguien** antes de que el clien
 
 ### Ejecución Automática
 
-🚧 (DEBUG) 🚧 
-
 La **ejecución automática** es la que hemos estado haciendo hasta ahora, en sus dos modalidades: **Directa** y **usando configuraciones**. Cuando lo ejecutamos usando la configuración por defecto, se usa el terminal integrado de VSCode, y en él podemos ver el comando usado por el VSCode para **lanzar** (launch) el servidor
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-02.png)  
@@ -1043,7 +1041,9 @@ El comando que se ejecuta es el siguiente:
 
 El servidor que se ejecuta es el que está instalado en la extensión **debugpy** del VSCode, y en este caso se lanza en el **puerto 38055** (pero el puerto cambia cada vez). Como argumento se le pasa el código fuente del programa a depurar. En este caso `hola_mundo5.py`
 
-Cuando se utiliza una **configuración**, hay que especificar el modo de lanzamiento. Para que sea una ejecución automática hay que especificiar que la propiedad `request` sea del tipo `launch`. Así es como lo hemos hecho con la **configuración RUN File**
+🚧 (DEBUG) 🚧 
+
+Cuando se utiliza una **configuración**, hay que especificar el **modo de lanzamiento**. Para que sea una ejecución automática hay que especificiar que la propiedad `request` sea del tipo `launch`. Así es como lo hemos hecho con la **configuración RUN File**
 
 ```json
 {
