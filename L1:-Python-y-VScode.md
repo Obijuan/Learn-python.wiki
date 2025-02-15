@@ -116,6 +116,8 @@ La versión utilizada para la creación de este tutorial es la: **1.97.2**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/vscode-version.png)  
 
+Aquí está toda la información en formato texto para poder hacer copy y paste
+
 ```
 Version: 1.97.2
 Commit: e54c774e0add60467559eb0d1e229c6452cf8447
