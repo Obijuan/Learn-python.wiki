@@ -760,8 +760,6 @@ En esta **Animación** vemos el proceso completo
 
 ## Breakpoints condicionales (por expresión)
 
-🚧 (DEBUG) 🚧
-
 Es posible poner **Breakpoints condicionaldes** que se activen cuando una variable tenga un valor determinado, o en general cuando se evalúe **una expresión** a True. Por ello, estos breakpoints están asociados a **una expresión** que hay que introducir cuando se crean
 
 Vamos a colocar un Breakpoint para que se active cuando la variable `i` tenga el valor `12`. La expresión a utilizar es `i==12`
@@ -780,7 +778,9 @@ En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-debug-2.gif)  
 
-## Breakpoint por número de repeticiones
+## Breakpoints condicionales (por contador)
+
+🚧 (DEBUG) 🚧
 
 Es posible poner otro tipo de Breakpoints que se activen por **Número de repeticiones**. Cada vez que la ejecución pasa por uno de estos breapoints se incrementa un contador interno. Cuando alcanza el número especificado se realiza la parada
 
