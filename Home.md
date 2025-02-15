@@ -17,6 +17,8 @@ Mis notas sobre programación en Lenguaje python
 * Configuración de proyecto con .toml
 * Paquete estándar para usar con pypi (upload, tokens, configuración...)  
 
+🚧 (DEBUG) 🚧
+
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
 * https://ecma-international.org/wp-content/uploads/ECMA-48_5th_edition_june_1991.pdf
