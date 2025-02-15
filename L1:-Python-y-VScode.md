@@ -1544,8 +1544,6 @@ Con el cursor situado en la nueva posición eliminamos los espacios, guardamos e
 
 ### Flake8 desde la interfaz gráfica
 
-🚧 (DEBUG) 🚧 
-
 Al instalar la **extensión Flake8** se llama automáticamente al Flake8 cada vez que se guarda el fichero. Desde el editor **NO hay que hacer nada**, simplemente observar TODOS los errores marcados, y corregirlos. Eso sí, cada vez que se solucione uno hay que guardar el fichero para que se vuelva a procesar y se refresquen los errores
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-06.png)  
@@ -1559,6 +1557,8 @@ Lo corregimos: quitamos los espacios entre `test` y el paréntesis de apertura `
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-08.png)  
 
 ### Deshabilitando Flake8
+
+🚧 (DEBUG) 🚧 
 
 Si tenemos instalada la extensión de Flake8, cada vez que **guardamos** el fichero se invoca Flake8 y se muestran los errores de estilo actuales. Puede haber situaciones en las que nos interese que **no se muestren esos errores**. O nos puede interesar pasar al modo manual. En esos casos lo que podemos hacer es **deshabilitar** la extesión Flake8. Basta con ir a la parte de **extensiones**, buscar la de Flake8 y pulsar el botón de **Deshabilitar** la extensión
 
