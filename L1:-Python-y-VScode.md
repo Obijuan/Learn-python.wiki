@@ -1060,11 +1060,11 @@ Cuando se utiliza una **configuración**, hay que especificar el **modo de lanza
 
 ### Ejecución Manual
 
-🚧 (DEBUG) 🚧 
-
 Normalmente usaremos la ejecución automática, pero es interesante conocer la **ejecución manual** para realizar **depuraciones remotas** y para **comprender mejor la arquitectura del depurador**. Para usuarios más avanzandos esta información permite entender cómo podrías construirte tu propio depurador para manejarlo desde la interfaz de VSCode!
 
-Lo primero es crear una configuración para la depuración remota. La llamamos `RUN File (remote)`. Vamos a utilizar el **puerto 5678**. Ahora especificamos que `resquest` es de tipo `attach`, para que se conecte al servidor en vez de lanzarlo
+🚧 (DEBUG) 🚧 
+
+Lo primero es crear una configuración para la **depuración remota**. La llamamos `RUN File (remote)`. Vamos a utilizar el **puerto 5678**. Ahora especificamos que `resquest` es de tipo `attach`, para que se conecte al servidor en vez de lanzarlo
 
 ```json
 {
