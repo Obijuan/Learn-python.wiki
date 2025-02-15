@@ -800,8 +800,6 @@ En esta **animación** se muestra el proceso
 
 # Configuraciones de depuración
 
-🚧 (DEBUG) 🚧
-
 Hasta ahora estamos usando la **configuración de depuración** que viene por defecto, que lanza el depurador desde el **directorio principal del repositorio**, y sin pasar parámetros. Además, la salida de la depuración se muestra en la **consola integrada** del Visual Code. Todo esto se puede cambiar mediante las **configuraciones**
 
 ## Acceso directo al modo de depuración
@@ -818,7 +816,9 @@ Como es la primera vez que ejecutamos en esta sesión, nos pide que indiquemos q
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-03.png)  
 
-Como no hay punto de ruptura, el programa **se ejecuta completamente**, y vemos la salida en la **consola integrada del visual**. Se ha ejecutado de manera similar a como lo hemos hecho hasta ahora, apretando el botón que había en la parte superior derecha del editor
+🚧 (DEBUG) 🚧
+
+Como no hay puntos de ruptura, el programa **se ejecuta completamente**, y vemos la salida en la **consola integrada del visual**. Se ha ejecutado de manera similar a como lo hemos hecho hasta ahora, apretando el botón que había en la parte superior derecha del editor
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-04.png)  
 
