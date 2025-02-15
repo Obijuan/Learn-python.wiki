@@ -1806,8 +1806,6 @@ Se vuelve a la situación inicial
 
 ### Depurando los tests
 
-🚧 (DEBUG) 🚧 
-
 Para ejecutar los test en modo depuración basta con colocar un punto de ruptura en el test a depurar, y pinchar en el botón de depuración de la parte superior izquierda
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-20.png)
@@ -1817,6 +1815,8 @@ La **ejecución se detiene** en el punto indicado, y a partir de aquí ya podemo
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-21.png)  
 
 ### Ejecución individual de cada test
+
+🚧 (DEBUG) 🚧 
 
 Es posible ejecutar cada uno de los test individualmente sin más que apretar el **botón de play verde** situado en la pestaña de edición a la izquierda del nombre de la función de test
 
