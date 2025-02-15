@@ -1213,8 +1213,6 @@ Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si 
 
 ## Probando el hola_mundo6.py
 
-🚧 (DEBUG) 🚧 
-
 Para comprobar el funcionamiento de los paquetes, y hacer pruebas de instalación, vamos a usar el paquete [Colorama](https://pypi.org/project/colorama/) que permite imprimir **texto en color** en la consola. En la siguiente sesión veremos más detenidamente cómo imprimir en colores
 
 Este es el programa:
@@ -1251,6 +1249,8 @@ Si ejecutamos el programa, aparece un mensaje de error, y se **ABORTA** la ejecu
 La solución es instalar el paquete colorama
 
 ## Instalación de paquetes
+
+🚧 (DEBUG) 🚧 
 
 La herramienta **pip** es un gestor de paquetes. Esto significa que nos permite instalar un paquete **junto a todas sus dependencias**. No hace falta instalar las dependencias, se instalan automáticamente
 
