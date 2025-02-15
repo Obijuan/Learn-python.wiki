@@ -109,6 +109,24 @@ Por último aprenderemos a configurar el entorno para hacer **pruebas unitarias*
 
 El **objetivo** de esta sesión es **poner todo en funcionamiento** y **aprender a usar las herramientas** desde VScode. No profundizaremos todavía en nada relativo a python ni a técnicas de programación ni pruebas unitarias (más allá de los ejemplos hola mundo)
 
+## Versión de VSCode
+
+La versión utilizada para la creación de este tutorial es la: **1.97.2**
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/vscode-version.png)  
+
+```
+Version: 1.97.2
+Commit: e54c774e0add60467559eb0d1e229c6452cf8447
+Date: 2025-02-12T23:20:35.343Z
+Electron: 32.2.7
+ElectronBuildId: 10982180
+Chromium: 128.0.6613.186
+Node.js: 20.18.1
+V8: 12.8.374.38-electron.0
+OS: Linux x64 6.11.0-17-generic
+```
+
 # Extensiones de VScode
 
 Para trabajar con **Python** desde **VScode** instalamos las siguientes **extensiones**:
