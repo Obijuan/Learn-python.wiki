@@ -877,8 +877,6 @@ Este es la configuración por defecto que se ha creado. Nos fijamos en el nombre
 
 ## Probando la configuración por defecto
 
-🚧 (DEBUG) 🚧 
-
 Nos vamos al depurador. En la parte superior vemos un **botón de play** con el nombre que tiene la configuración por defecto: **Python Debugger: Current File**. Pinchamos en el botón de Play para ejecutarlo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-11.png)  
@@ -892,6 +890,8 @@ Si tenemos un Breakpoint y ejecutamos, el programa se detiene en el punto de par
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-13.png)  
 
 ## Configuración: Run File
+
+🚧 (DEBUG) 🚧 
 
 Editamos la configuración por defecto para crear una nueva, que llamaremos **Run File** y es la que usaremos para ejecutar/depurar programas en python. La diferencia con la que viene por defecto es que la ejecutaremos desde **su propio directorio** (en vez desde el directorio principal del repo). Además, utilizaremos la **consola del VSCode** en vez de la consola integrada
 
