@@ -1147,8 +1147,6 @@ Vamos a repetir el proceso pero poniendo **un punto de ruptura** desde el VSCode
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-07.png)  
 
-🚧 (DEBUG) 🚧 
-
 En los botones de depuración vemos que el botón para **finalizar** ya no es el de **stop** (el cuadrado), sino que es diferente. Esto es debido a que estamos conectados a un **servidor externo**. El icono simboliza que queremos desconectarnos de ese servidor
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-08.png)  
@@ -1156,6 +1154,8 @@ En los botones de depuración vemos que el botón para **finalizar** ya no es el
 Si lo pinchamos, **el servidor se detiene**, y el VSCode **sale** del modo de depuración
 
 # Entornos virtuales
+
+🚧 (DEBUG) 🚧 
 
 Cuando se trabaja con Python solemos instalar **paquetes externos**, que no forman parte del núcleo de python. Cada proyecto usa sus propias bibliotecas externas, instalando los paquetes correspondientes. Para que no se produzcan problemas con las diferentes versiones de los paquetes instalados, para cada proyecto se crea **un entorno virtual** de python
 
