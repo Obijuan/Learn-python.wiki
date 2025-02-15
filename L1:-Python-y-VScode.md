@@ -93,7 +93,7 @@ Puesta en marcha del **Visual Code** para su uso con el **lenguaje de programaci
     * [Limpiando los resultados](#limpiando-los-resultados)  
     * [Depurando los tests](#depurando-los-tests)  
     * [Ejecución individual de cada test](#ejecuci%C3%B3n-individual-de-cada-test)  
-
+* [Conclusiones](#conclusiones)  
 
 
 # Introducción
