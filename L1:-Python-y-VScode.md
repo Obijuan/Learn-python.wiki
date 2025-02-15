@@ -1280,8 +1280,6 @@ Al cabo de unos segundos se **instala el paquete** y lo podemos ver en la parte 
 
 ## Probando el hola_mundo6.py por segunda vez
 
-🚧 (DEBUG) 🚧 
-
 Ahora que ya está instalado el paquete **colorama** abrimos el ejemplo 6 y vemos que ya NO aparece **ningún mensaje de error**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-11.png)  
@@ -1297,6 +1295,8 @@ También lo podemos ejecutar normalmente desde la **ventana de depuración**, pe
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-13.png)  
 
 ## Mostrando los paquetes instalados
+
+🚧 (DEBUG) 🚧 
 
 Los paquetes instalados en el entorno virtual se pueden ver directamente desde **pip-manager**, en la parte de la izquierda
 
