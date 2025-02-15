@@ -1161,8 +1161,6 @@ Dentro de cada entorno virtual podemos instalar los paquetes que queramos para e
 
 ## Creando el entorno virtual
 
-🚧 (DEBUG) 🚧 
-
 Partimos de un ejemplo que ya tenemos abierto en una pestaña del VSCode (Por ejemplo el `hola_mundo5.py`). En la parte inferior derecha vemos que nos pone la **versión de python** que se está utilizando actualmente. En nuestro caso es la que está instalada en el sistema (Python 3.12.3). Pinchamos con el ratón en ella. Se nos abre una **ventana nueva** donde seleccionamos el intérprete de python a utilizar. Como lo que queremos es crear un entorno virtual nuevo, pinchamos en la opción **Create Virtual Environment...**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-01.png)  
@@ -1184,6 +1182,8 @@ En la parte izquierda, en el navegador de ficheros, vemos que se ha creado una c
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-05.png)  
 
 ## Usando el entorno virtual
+
+🚧 (DEBUG) 🚧 
 
 Una vez creado el entorno virtual, VSCode lo utilizará por defecto. Todas las ejecuciónes y depuraciones que hagamos se harán dentro de ese entorno virtual
 
