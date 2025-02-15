@@ -929,8 +929,6 @@ Ahora nos vamos la zona de depuración. Abrimos la consola de depuración (View/
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-14.png)  
 
-🚧 (DEBUG) 🚧 
-
 El programa se ejecuta totalmente, y vemos su salida en **la consola de depuración** del VSCode
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-15.png)  
@@ -944,6 +942,8 @@ En esta **animación** se muestra el proceso
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-2.gif)  
 
 ## Configuración: RUN File 2
+
+🚧 (DEBUG) 🚧 
 
 Esta es la configuración que vamos a utilizar siempre para **hacer pruebas++. La configuración **RUN File** no la cambiaremos: está para lo que está: ejecutar un programa python desde su propio directorio
 
