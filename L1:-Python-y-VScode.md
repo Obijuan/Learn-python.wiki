@@ -943,8 +943,6 @@ En esta **animación** se muestra el proceso
 
 ## Configuración: RUN File 2
 
-🚧 (DEBUG) 🚧 
-
 Esta es la configuración que vamos a utilizar siempre para **hacer pruebas**. La configuración **RUN File** no la cambiaremos: está para lo que está: ejecutar un programa python desde **su propio directorio**
 
 Abrimos el fichero **launch.json** y añadimos una nueva configuración. Esto se puede hacer con el asistente, pinchando en el botón **Add Configuration**. En esta **animación** se muestra el proceso:
@@ -1006,6 +1004,11 @@ En esta **animación** lo vemos en acción:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-4.gif)  
 
 # Arquitectura del depurador
+
+🚧 (DEBUG) 🚧 
+
+> [!NOTE]
+> Esta es una sección más avanzada, para conocer los detalles internos del depurador. La puedes saltar si quieres
 
 La arquitectura del **depurador integrado** del VScode se basa en el [protocolo DAP](https://microsoft.github.io/debug-adapter-protocol/overview)  (Debug Adapter Protocol). La idea es dividir la depuración en dos partes: un **front end** y un **back end**. El front-end es la parte visual, que integra la interfaz gráfica. En nuestro caso es la que provee el VSCode. El back-end es un **servidor** que escucha en un puerto las peticiones del front-end, y que implementa el motor de depuración: el depurador en sí. Ambas partes, front-end y back-end se comunican siguiendo las reglas definidas en el protocolo DAP
 
