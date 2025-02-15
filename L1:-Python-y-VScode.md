@@ -832,8 +832,6 @@ En esta **animación** se muestra el funcionamiento
 
 ## Creando la configuración por defecto
 
-🚧 (DEBUG) 🚧
-
 La primera configuración que vamos a crear es la que viene por defecto, que es la misma que hemos estado utilizando hasta ahora. Las configuraciones se guardan en el archivo `launch.json` que se encuentra en la carpeta `.vscode` en el directorio principal del repositorio
 
 Este archivo lo podemos crear a mano, o podemos utilizar un **asistente**. Entramos en el modo depuración y pinchamos en la opción **Create a launch.json file**
@@ -857,7 +855,7 @@ Ya tenemos el fichero creado y guardado. Podemos cerrar la pestaña y probarlo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-10.png)  
 
-Este es la configuración por defecto que se ha creado. Nos fijamos en el nombre que le hemos dado **Python Debugger: Current File**
+Este es la configuración por defecto que se ha creado. Nos fijamos en el nombre que le hemos dado, que se encuentra en la propiedad `name`. Es "**Python Debugger: Current File**"
 
 ``` json
 {
