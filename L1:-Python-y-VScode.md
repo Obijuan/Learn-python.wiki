@@ -1332,7 +1332,7 @@ Cuando trabajamos en un proyecto vamos añadiendo paquetes manualmente, según l
 
 En cualquier instante podemos obtener un listado de **TODOS** los paquetes necesarios para nuestro proyecto. Para ello utilizamos el comando `pip freeze`
 
-Como ejemplo hemos instalado el paquete **black** (que es un formateador de código python). Este paquete tiene varias dependencias. Estos son los paquetes que tenemos instalados:
+Como ejemplo hemos instalado el paquete **black** (que es un formateador de código python, que usaremos en la siguiente sección). Este paquete tiene varias dependencias. Estos son los paquetes que tenemos instalados:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-18.png) 
 
