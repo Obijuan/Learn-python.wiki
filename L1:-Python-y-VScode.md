@@ -1727,8 +1727,6 @@ Si pinchamos en continuar se ejecuta hasta al final. PERO como el último test f
 
 ## Modo test de VSCode
 
-🚧 (DEBUG) 🚧 
-
 La **extensión de python** del VSCode incluye una **sección especial de Test**, situado en la parte izquierda.  Esto nos va a permitir ejecutar los test gráficamente, muy fácilmente, y sobre todo ver los resultados rápidamente. También nos permite ejecutar individualmente cada uno de los tests
 
 Para ponerla en marcha primero hay que **configurarla**
@@ -1783,6 +1781,8 @@ Este es el fichero `settings.json`
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-14.png)  
 
 ### Ejecutando Todos los tests
+
+🚧 (DEBUG) 🚧 
 
 Para ejecutar los tests pinchamos en el **icono de Play** de la parte superior izquierda. Se ejecutan TODOS los test y se muestra el resumen en la parte izquierda. En nuestro caso se han ejecutado 3 tests, de cuales 2 han funcionado (en verde) y 1 ha fallado (en rojo). Este mismo resultado lo vemos en la ventana de la parte inferior derecha
 
