@@ -1264,7 +1264,7 @@ La instalación de paquetes se realiza con el comando `pip install <nombre paque
 
 🚧 (DEBUG) 🚧 
 
-Entramos en el **pip-manager** y pinchamos en el **botón +** para añdir paquetes
+Entramos en el **pip-manager** y pinchamos en el **botón +** para añadir paquetes
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-07.png)  
 
