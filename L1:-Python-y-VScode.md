@@ -1062,8 +1062,6 @@ Cuando se utiliza una **configuración**, hay que especificar el **modo de lanza
 
 Normalmente usaremos la ejecución automática, pero es interesante conocer la **ejecución manual** para realizar **depuraciones remotas** y para **comprender mejor la arquitectura del depurador**. Para usuarios más avanzandos esta información permite entender cómo podrías construirte tu propio depurador para manejarlo desde la interfaz de VSCode!
 
-🚧 (DEBUG) 🚧 
-
 Lo primero es crear una configuración para la **depuración remota**. La llamamos `RUN File (remote)`. Vamos a utilizar el **puerto 5678**. Ahora especificamos que `resquest` es de tipo `attach`, para que se conecte al servidor en vez de lanzarlo
 
 ```json
@@ -1142,6 +1140,8 @@ Y en la consola comprobamos que también se ha ejecutado, y vemos la salida:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-05.png)  
 
 Al terminar la ejecución el servidor también termina. Si ahora intentamos volver a ejecutar desde el VSCode se produce un error de conexión: No hay servidor al que conectarse
+
+🚧 (DEBUG) 🚧 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-06.png)  
 
