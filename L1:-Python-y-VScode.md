@@ -1296,8 +1296,6 @@ También lo podemos ejecutar normalmente desde la **ventana de depuración**, pe
 
 ## Mostrando los paquetes instalados
 
-🚧 (DEBUG) 🚧 
-
 Los paquetes instalados en el entorno virtual se pueden ver directamente desde **pip-manager**, en la parte de la izquierda
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-10.png)  
@@ -1307,6 +1305,8 @@ Pero también lo podemos hacer desde la **consola integrada** ejecutando el coma
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-14.png)  
 
 ## Eliminado paquetes
+
+🚧 (DEBUG) 🚧 
 
 Los paquetes también los podemos **eliminar** desde la **línea comandos** o bien **gráficamente** desde pip-manager
 
