@@ -836,7 +836,7 @@ En esta **animación** se muestra el funcionamiento
 
 La primera configuración que vamos a crear es la que viene por defecto, que es la misma que hemos estado utilizando hasta ahora. Las configuraciones se guardan en el archivo `launch.json` que se encuentra en la carpeta `.vscode` en el directorio principal del repositorio
 
-Este archivo lo podemos crear a mano, o podemos utilizar un asistente. Entramos en el modo depuración y pinchamos en la opción **Create a launch.json file**
+Este archivo lo podemos crear a mano, o podemos utilizar un **asistente**. Entramos en el modo depuración y pinchamos en la opción **Create a launch.json file**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-06.png)  
 
