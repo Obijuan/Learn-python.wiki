@@ -1215,7 +1215,7 @@ Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si 
 
 🚧 (DEBUG) 🚧 
 
-Para comprobar el funcionamiento de los paquetes, y hacer pruebas de instalación, vamos a usar el paquete **colorama** que permite imprimir texto en color en la consola. En la siguiente sesión veremos más detenidamente cómo imprimir en colores
+Para comprobar el funcionamiento de los paquetes, y hacer pruebas de instalación, vamos a usar el paquete [Colorama](https://pypi.org/project/colorama/) que permite imprimir **texto en color** en la consola. En la siguiente sesión veremos más detenidamente cómo imprimir en colores
 
 Este es el programa:
 
