@@ -780,13 +780,13 @@ En esta **animación** lo vemos en funcionamiento
 
 ## Breakpoints condicionales (por contador)
 
-🚧 (DEBUG) 🚧
-
 Es posible poner otro tipo de Breakpoints que se activen por **Número de repeticiones**. Estos puntos de ruptura tiene un **contador interno** asociado, que se incrementa cada vez que la ejecución pasa por ahí. Cuando este contador alcanza el número especificado se realiza la parada
 
 En este ejemplo vamos a poner un valor de 3, de manera que se va a detener en la línea 10 la **tercera** vez que llegue
 
-Editamos el breakpoint y seleccionamos la opción **hit count**. Colocamos el valor 12
+Editamos el breakpoint y seleccionamos la opción **hit count**. Colocamos el valor 3
+
+🚧 (DEBUG) 🚧
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-09.png)  
 
