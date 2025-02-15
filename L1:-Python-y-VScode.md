@@ -1316,8 +1316,6 @@ Para eliminar paquetes desde la línea de comando hay que ejecutar el comando: `
 
 ### Desde la interfaz gráfica
 
-🚧 (DEBUG) 🚧 
-
 Nos metemos primero en el pip-manage donde vemos todos los paquetes instalados. Ponemos el ratón sobre el paquete que queremos eliminar (colorama en nuestro caso) y pulsamos el botón derecho. En las propiedades que aparecen pinchamos en **remove**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-16.png)  
@@ -1327,6 +1325,8 @@ El paquete se elimina automáticamente
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-17.png)  
 
 ## Gestión de dependencias
+
+🚧 (DEBUG) 🚧 
 
 Cuando trabajamos en un proyecto vamos añadiendo paquetes manualmente, según los vamos necesitando. Llega un momento en el que ya tenemos varios instalados, junto a todas sus dependencias. Normalmente son bastantes paquetes
 
