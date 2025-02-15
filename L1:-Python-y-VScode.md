@@ -1446,8 +1446,6 @@ print("────────────────────────�
 
 ### Black desde la interfaz gráfica
 
-🚧 (DEBUG) 🚧 
-
 Desde la pestaña donde tenemos abierto el programa a formatear pinchamos con el **botón derecho** del ratón y seleccionamos la opción **Format Document**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-05.png)  
@@ -1461,6 +1459,8 @@ En esta **animación** lo vemos en funcionamiento
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Black-07.gif) 
 
 # Verificación del estilo y calidad del código
+
+🚧 (DEBUG) 🚧 
 
 Existen unas herramientas denominadas **linters** que **analizan** el estilo del código y nos avisan cuando estamos usando prácticas de programación no muy buenas. En python hay una **guía de estilo** descrita en el documento [pep8](https://peps.python.org/pep-0008/). Los linters para python se adhieren a esta guía, y nos marcan los puntos donde NO se está cumpliendo
 
