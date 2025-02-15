@@ -734,8 +734,6 @@ Aquí se muestra la ejecución en VSCode
 
 ## Ejecución del bucle paso a paso
 
-🚧 (DEBUG) 🚧
-
 Colocamos un breakpoint en la **línea 10**, que es la instrucción que se repite en el bucle y lanzamos la depuración. Comprobamos que la **variable i** inicialmente vale 4. También vemos en la propia línea 10 que el valor de i es 4
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-02.png) 
@@ -760,7 +758,9 @@ En esta **Animación** vemos el proceso completo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-debug-1.gif)  
 
-## Breakpoint por expresión
+## Breakpoints condicionales
+
+🚧 (DEBUG) 🚧
 
 Es posible poner **Breakpoints condicionaldes** que se activen cuando una variable tenga un valor determinado, o en general cuando se evalúe una expresión a True. Vamos a colocar un Breakpoint para que se active cuando la variable `i` tenga el valor `12`
 
