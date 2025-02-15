@@ -1637,8 +1637,6 @@ def test_print(self):
 
 ### Test 2: Comprobando el valor de una variable
 
-🚧 (DEBUG) 🚧 
-
 En este segundo test se comprueba que la variable `a` tenga el valor `1`. Primero se le asigna el valor `1`, y luego se comprueba que efectivamente tiene ese valor, llamando al método `assertEqual()` del módulo **unittest**. Este método está en realidad en la clase TestL1, que los ha heredado de su **clase padre** `unittest.TestCase`
 
 ```python
@@ -1667,6 +1665,8 @@ def test_fail(self):
 Este siempre **siempre falla**. Si cambiamos el valor a `False` entonces el test sí que pasará. Usaremos esto para hacer pruebas
 
 ## Ejecutando los tests
+
+🚧 (DEBUG) 🚧 
 
 Los test son programas de python, y por lo tanto los podemos ejecutar como ya sabemos. Vamos a probarlo de **3 formas** diferentes
 
