@@ -10,7 +10,7 @@ Mis notas sobre programación en Lenguaje python
 
 # Licencia
 
-![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)    
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # 🚧 TODO 🚧
 
