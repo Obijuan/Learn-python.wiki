@@ -891,8 +891,6 @@ Si tenemos un Breakpoint y ejecutamos, el programa se detiene en el punto de par
 
 ## Configuración: Run File
 
-🚧 (DEBUG) 🚧 
-
 Editamos la configuración por defecto para **crear una nueva**, que llamaremos **Run File** y es la que usaremos para ejecutar/depurar programas en python. La diferencia con la que viene por defecto es que la ejecutaremos desde **su propio directorio** (en vez desde el directorio principal del repo). Además, utilizaremos la **consola del VSCode** en vez de la consola integrada
 
 Este es el nuevo **archivo de configuración** (`launch.json`). Aprovechamos para meter comentarios explicando cada uno de los campos utilizados
@@ -931,7 +929,9 @@ Ahora nos vamos la zona de depuración. Abrimos la consola de depuración (View/
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-14.png)  
 
-El programa se ejecuta totalmente, y vemos su salida en la consola de depuración del VSCode
+🚧 (DEBUG) 🚧 
+
+El programa se ejecuta totalmente, y vemos su salida en **la consola de depuración** del VSCode
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-15.png)  
 
