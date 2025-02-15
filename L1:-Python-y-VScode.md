@@ -1306,8 +1306,6 @@ Pero también lo podemos hacer desde la **consola integrada** ejecutando el coma
 
 ## Eliminado paquetes
 
-🚧 (DEBUG) 🚧 
-
 Los paquetes también los podemos **eliminar** desde la **línea comandos** o bien **gráficamente** desde pip-manager
 
 ### Desde la línea de comandos
@@ -1318,7 +1316,9 @@ Para eliminar paquetes desde la línea de comando hay que ejecutar el comando: `
 
 ### Desde la interfaz gráfica
 
-Nos metemos primero en el pip-manage donde vemos todos los paquetes instalados. Ponemos el ratón sobre el paquete que queremos eliminar (colorama en nuestro caso) y pulsamos el botón derecho. En la propiedades que aparecen pinchamos en **remove**
+🚧 (DEBUG) 🚧 
+
+Nos metemos primero en el pip-manage donde vemos todos los paquetes instalados. Ponemos el ratón sobre el paquete que queremos eliminar (colorama en nuestro caso) y pulsamos el botón derecho. En las propiedades que aparecen pinchamos en **remove**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-16.png)  
 
