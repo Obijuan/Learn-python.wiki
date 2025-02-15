@@ -1282,7 +1282,7 @@ Al cabo de unos segundos se **instala el paquete** y lo podemos ver en la parte 
 
 🚧 (DEBUG) 🚧 
 
-Ahora que ya está instalado el paquete **colorama** abrimos el ejemplo 6 y vemos que ahora ya NO aparece ningún mensaje de error
+Ahora que ya está instalado el paquete **colorama** abrimos el ejemplo 6 y vemos que ya NO aparece **ningún mensaje de error**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-11.png)  
 
