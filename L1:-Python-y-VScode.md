@@ -1376,8 +1376,6 @@ Además vamos a instalar la extensión [Black formatter](https://marketplace.vis
 
 ## Usando black
 
-🚧 (DEBUG) 🚧 
-
 Para comprobar el funcionamiento vamos a usar este programa que está **sin formatear**
 
 ```python
@@ -1447,6 +1445,8 @@ print("────────────────────────�
 ```
 
 ### Black desde la interfaz gráfica
+
+🚧 (DEBUG) 🚧 
 
 Desde la pestaña donde tenemos abierto el programa a formatear pinchamos con el **botón derecho** del ratón y seleccionamos la opción **Format Document**
 
