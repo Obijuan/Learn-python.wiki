@@ -692,8 +692,6 @@ Arrancamos la depuración. Ahora se detiene directamente en el segundo breakpoin
 
 # Quinto programa: Bucles
 
-🚧 (DEBUG) 🚧
-
 En este ejemplo definimos un bucle para probar los **breakpoints condicionales**
 
 Este es el programa:
@@ -735,6 +733,8 @@ Aquí se muestra la ejecución en VSCode
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-01.png)  
 
 ## Ejecución del bucle paso a paso
+
+🚧 (DEBUG) 🚧
 
 Colocamos un breakpoint en la **línea 10**, que es la instrucción que se repite en el bucle y lanzamos la depuración. Comprobamos que la **variable i** inicialmente vale 4. También vemos en la propia línea 10 que el valor de i es 4
 
