@@ -816,8 +816,6 @@ Como es la primera vez que ejecutamos en esta sesión, nos pide que indiquemos q
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-03.png)  
 
-🚧 (DEBUG) 🚧
-
 Como no hay puntos de ruptura, el programa **se ejecuta completamente**, y vemos la salida en la **consola integrada del visual**. Se ha ejecutado de manera similar a como lo hemos hecho hasta ahora, apretando el botón que había en la parte superior derecha del editor
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-04.png)  
@@ -833,6 +831,8 @@ En esta **animación** se muestra el funcionamiento
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-debug-1.gif)  
 
 ## Creando la configuración por defecto
+
+🚧 (DEBUG) 🚧
 
 La primera configuración que vamos a crear es la que viene por defecto, que es la misma que hemos estado utilizando hasta ahora. Las configuraciones se guardan en el archivo `launch.json` que se encuentra en la carpeta `.vscode` en el directorio principal del repositorio
 
