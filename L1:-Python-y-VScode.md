@@ -1183,8 +1183,6 @@ En la parte izquierda, en el navegador de ficheros, vemos que se ha creado una c
 
 ## Usando el entorno virtual
 
-🚧 (DEBUG) 🚧 
-
 Una vez creado el entorno virtual, VSCode lo utilizará por defecto. Todas las ejecuciónes y depuraciones que hagamos se harán dentro de ese entorno virtual
 
 Si abrimos un **terminal integrado**, observamos en el **prompt** que aparece el prefijo `(.venv)`, que indica que estamos dentro de ese entorno virtual
@@ -1196,6 +1194,8 @@ Para comprobar que funciona ejecutamos el comando `python --version` para ver la
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/venv-07.png)  
 
 # Gestión de paquetes python
+
+🚧 (DEBUG) 🚧 
 
 Todos los paquetes de python creados por la **comunidad** están disponibles en el [repositorio Pypi](https://pypi.org/) y se gestionan a través de la herramienta [pip](https://pypi.org/project/pip/)   
 
