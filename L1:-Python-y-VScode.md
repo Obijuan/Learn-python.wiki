@@ -1157,11 +1157,11 @@ Si lo pinchamos, **el servidor se detiene**, y el VSCode **sale** del modo de de
 
 Cuando se trabaja con Python solemos instalar **paquetes externos**, que NO forman parte del núcleo de python. Cada proyecto usa sus propias **bibliotecas externas**, instalando los paquetes correspondientes. Para que no se produzcan problemas con las diferentes versiones de los paquetes instalados, para cada proyecto se crea **un entorno virtual** de python
 
-🚧 (DEBUG) 🚧 
-
 Dentro de cada entorno virtual podemos instalar los paquetes que queramos para el proyecto en el que trabajamos, sin influir en el resto de proyectos. Si la instalación se hace **global**, entonces es cuando ocurrirían problemas de dependencias que queremos evitar
 
 ## Creando el entorno virtual
+
+🚧 (DEBUG) 🚧 
 
 Partimos de un ejemplo que ya tenemos abierto en una pestaña del VSCode. En la parte inferior derecha vemos que nos pone la **versión de python** que se está utilizando actualmente. En nuestro caso es la que está instalada en el sistema (Python 3.12.3). Pinchamos con el ratón en ella. Se nos abre una **ventana nueva** donde seleccionamos el intérprete de python a utilizar. Como lo que queremos es crear un entorno virtual nuevo, pinchamos en la opción **Create Virtual Environment...**
 
