@@ -1828,7 +1828,9 @@ Este es el resultado. El test 2 se pone en verde porque lo ha pasado. Pero el re
 
 # Conclusiones
 
-🚧 TODO 🚧
+Hemos aprendido a **configurar** el VSCode para trabajar con **Python**. Ya sabemos cómo **ejecutar** un programa, cómo **depurarlo** (ejecución paso a paso) y cómo crear **configuraciones** de depuración. También sabemos cómo crear un **entorno virtual** en el que podemos **instalar** paquetes de python. Hemos visto cómo configurar y usar las herramientas para formatear el código automáticamente y detectar las violaciones del estilo. Finalmente hemos aprendido a configurar los **Tests Unitarios**, y a usarlos desde la interfaz gráfica del VSCode
+
+Ya tenemos todos los conocimientos necesarios para hacer nuestros proyectos con **VSCode** y **Python**. También tenemos el entorno listo para **aprender** más sobre python
 
 # Autor
 
