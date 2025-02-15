@@ -1568,13 +1568,13 @@ Las [pruebas unitarias](https://es.wikipedia.org/wiki/Prueba_unitaria) (o test u
 
 Las **pruebas unitarias** se pueden hacer directamente como cualquier otro **programa python**. Y por tanto las podemos ejecutar y depurar como ya sabemos
 
-🚧 (DEBUG) 🚧 
-
 Sin embargo, normalmente se utilizan **módulos python** especializados que nos facilitan la programación de los tests, su ejecución y la posterior recoleción de estadísticas. Los paquetes más populares para pruebas unitarias en python son [unittest](https://docs.python.org/3/library/unittest.html) y [pytest](https://docs.pytest.org/en/stable/)  
 
 El paquete **unittest** es el que vamos a probar en esta sección. Es el que viene por **defecto** en python, por lo que **NO HAY QUE instalar** nada adicional
 
 ## Programa de test para probar: test_L1.py
+
+🚧 (DEBUG) 🚧 
 
 Comenzamos haciendo un programa de prueba que incluye **3 tests**. El primer test simplemente imprime mensajes en la consola. El segundo comprueba el valor de una variable y finalmente el tercero siempre falla
 
