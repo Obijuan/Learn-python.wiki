@@ -1262,8 +1262,6 @@ La instalación de paquetes se realiza con el comando `pip install <nombre paque
 
 ### Instalación desde pip-manager
 
-🚧 (DEBUG) 🚧 
-
 Entramos en el **pip-manager** y pinchamos en el **botón +** para añadir paquetes
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-07.png)  
@@ -1281,6 +1279,8 @@ Al cabo de unos segundos se **instala el paquete** y lo podemos ver en la parte 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-10.png)  
 
 ## Probando el hola_mundo6.py por segunda vez
+
+🚧 (DEBUG) 🚧 
 
 Ahora que ya está instalado el paquete **colorama** abrimos el ejemplo 6 y vemos que ahora ya NO aparece ningún mensaje de error
 
