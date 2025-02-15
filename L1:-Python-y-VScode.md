@@ -1826,7 +1826,7 @@ Por ejemplo, vamos a ejecutar sólo el test 2. Pinchamos en su botón correspond
 
 Este es el resultado. El test 2 se pone en verde porque lo ha pasado. Pero el resto de test se quedan sin ejecutar
 
-![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-22.png)  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-23.png)  
 
 🚧 TODO 🚧
 
