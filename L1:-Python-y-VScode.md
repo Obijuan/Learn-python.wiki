@@ -1022,14 +1022,14 @@ El funcionamiento es el siguiente: Cuando se lanza el servidor queda a la escuch
 
 ## Ejecución del servidor de depuración
 
-🚧 (DEBUG) 🚧 
-
 El servidor de depuración **lo tiene que lanzar alguien** antes de que el cliente se conecte para iniciar la depuración. Cuando trabajamos con el VSCode este lanzamiento se puede hacer de las siguientes formas:
 
 * **Automático**: El servidor lo arranca el propio VSCode, en un puerto elegido por él, y se conecta a él al iniciar la depuración. Esto se hace de manera transparente al usuario
 * **Manual**: El servidor lo lanza el usuario. En este caso el VSCode sólo tiene que conectarse a él (attach). El modo manual es el que permite realizar una **depuración remota**. El servidor se puede ejecutar en una máquina diferente (como por ejemplo una raspberry), y la depuración se hace desde el propio VSCode en la máquina local 
 
 ### Ejecución Automática
+
+🚧 (DEBUG) 🚧 
 
 La ejecución automática es la que hemos estado haciendo hasta ahora, en sus dos modalidades: Directa y usando configuraciones. Cuando lo ejecutamos usando la configuración por defecto, se usa el terminal integrado de VSCode, y en él podemos ver el comando usado por el VSCode para **lanzar** (launch) el servidor
 
