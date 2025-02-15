@@ -1668,7 +1668,7 @@ Este siempre **siempre falla**. Si cambiamos el valor a `False` entonces el test
 
 🚧 (DEBUG) 🚧 
 
-Los test son programas de python, y por lo tanto los podemos ejecutar como ya sabemos. Vamos a probarlo de **3 formas** diferentes
+Los test son programas de python, y por lo tanto los podemos ejecutar como ya sabemos. En esta sección los vamos a probarlos de **3 formas** diferentes. En la siguiente utilizaremos la **interfaz gráfica** del VSCode
 
 ### Ejecución desde el botón de Play
 
