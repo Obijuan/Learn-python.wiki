@@ -1141,15 +1141,15 @@ Y en la consola comprobamos que también se ha ejecutado, y vemos la salida:
 
 Al terminar la ejecución el servidor también termina. Si ahora intentamos volver a ejecutar desde el VSCode se produce un error de conexión: No hay servidor al que conectarse
 
-🚧 (DEBUG) 🚧 
-
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-06.png)  
 
 Vamos a repetir el proceso pero poniendo **un punto de ruptura** desde el VSCode, en la **linea 14**. Arrancamos el servidor igual que antes y lanzamos la depuración. Desde el VSCode depuramos como ya sabemos. En la consola veremos también la salida actual
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-07.png)  
 
-En los botones de depuración vemos que el botón para **finalizar** ya no es el de **stop** (el cuadrado), sino que es diferente. Esto es debido a que estamos conectados a un servidor externo. El icono simboliza que queremos desconectarnos de ese servidor
+🚧 (DEBUG) 🚧 
+
+En los botones de depuración vemos que el botón para **finalizar** ya no es el de **stop** (el cuadrado), sino que es diferente. Esto es debido a que estamos conectados a un **servidor externo**. El icono simboliza que queremos desconectarnos de ese servidor
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-08.png)  
 
