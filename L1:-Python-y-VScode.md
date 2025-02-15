@@ -1250,8 +1250,6 @@ La solución es instalar el paquete colorama
 
 ## Instalación de paquetes
 
-🚧 (DEBUG) 🚧 
-
 La herramienta **pip** es un gestor de paquetes. Esto significa que nos permite instalar un paquete **junto a todas sus dependencias**. No hace falta instalar las dependencias, se instalan automáticamente
 
 Como ejemplo vamos a instalar el paquete [colorama](https://pypi.org/project/colorama/)
@@ -1263,6 +1261,8 @@ La instalación de paquetes se realiza con el comando `pip install <nombre paque
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-03.png)  
 
 ### Instalación desde pip-manager
+
+🚧 (DEBUG) 🚧 
 
 Entramos en el **pip-manager** y pinchamos en el **botón +** para añdir paquetes
 
