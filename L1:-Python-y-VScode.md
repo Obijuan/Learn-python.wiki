@@ -1460,8 +1460,6 @@ En esta **animación** lo vemos en funcionamiento
 
 # Verificación del estilo y calidad del código
 
-🚧 (DEBUG) 🚧 
-
 Existen unas herramientas denominadas **linters** que **analizan** el estilo del código y nos avisan cuando estamos usando prácticas de programación no muy buenas. En python hay una **guía de estilo** descrita en el documento [pep8](https://peps.python.org/pep-0008/). Los linters para python se adhieren a esta guía, y nos marcan los puntos donde NO se está cumpliendo
 
 Dos de los linters más populares son [Flake8](https://pypi.org/project/flake8/) y [pylint](https://pypi.org/project/pylint/). En esta guía vamos a usar el primero: Flake8
@@ -1479,6 +1477,8 @@ Además vamos a instalar la extensión [Flake8](https://marketplace.visualstudio
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-02.png)  
 
 ## Usando Flake8
+
+🚧 (DEBUG) 🚧 
 
 Para comprobar el funcionamiento vamos a usar el mismo programa que empleamos con Black: **Black-test.py**. Lo vamos a probar tanto gráficamente como en línea de comandos
 
