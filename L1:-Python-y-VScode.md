@@ -96,6 +96,7 @@ Puesta en marcha del **Visual Code** para su uso con el **lenguaje de programaci
 * [Conclusiones](#conclusiones)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
+* [Enlaces](#enlaces)  
 
 
 # Introducción
@@ -1842,8 +1843,6 @@ Ya tenemos todos los conocimientos necesarios para hacer nuestros proyectos con 
 
 [![](https://github.com/Obijuan/Learn-python/blob/main/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
-
-🚧 TODO 🚧
 
 # Enlaces
 
