@@ -1478,8 +1478,6 @@ Además vamos a instalar la extensión [Flake8](https://marketplace.visualstudio
 
 ## Usando Flake8
 
-🚧 (DEBUG) 🚧 
-
 Para comprobar el funcionamiento vamos a usar el mismo programa que empleamos con Black: **Black-test.py**. Lo vamos a probar tanto gráficamente como en línea de comandos
 
 ### Flake8 desde la línea de comandos
@@ -1536,7 +1534,10 @@ La descripción de todas las **reglas violadas** se puede consultar en este enla
 
 Vamos a analizar el **primer mensaje de error**, que tiene el **código E211**. Encontramos más información en este enlace: [E211: White space before '('](https://www.flake8rules.com/rules/E211.html). Este error se produce porque hay un espacio innecesario entre el nombre de la función y el paréntesis de apertura `(`
 
-Para corregirlo hay que situarse primero en el luegar donde se ha producido el error. Eso se hace fácilmente colocando el ratón sobre el mensaje `Black-test.py:7:9:` y pulsando el **botón izquierdo** del ratón a la vez que **la tecla control**. El cursor se nos sitúa automáticamente en esa posición, para que solucionemos el error. En esta **animación** lo vemos en acción:  
+
+🚧 (DEBUG) 🚧 
+
+Para corregirlo hay que situarse primero en el lugar donde se ha producido el error. Eso se hace fácilmente colocando el ratón sobre el mensaje `Black-test.py:7:9:` y pulsando el **botón izquierdo** del ratón a la vez que **la tecla control**. El cursor se nos sitúa automáticamente en esa posición, para que solucionemos el error. En esta **animación** lo vemos en acción:  
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Flake8-04.gif)  
 
