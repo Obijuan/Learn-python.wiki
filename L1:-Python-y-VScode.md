@@ -40,7 +40,7 @@ Puesta en marcha del **Visual Code** para su uso con el **lenguaje de programaci
 * [Quinto programa: Bucles](#quinto-programa-bucles)  
   * [Ejecución](#ejecuci%C3%B3n-3)  
   * [Ejecución del bucle paso a paso](#ejecuci%C3%B3n-del-bucle-paso-a-paso)  
-  * [Breakpoints condicionales](#breakpoints-condicionales)  
+  * [Breakpoints condicionales (por expresión)](#breakpoints-condicionales-por-expresi%C3%B3n)  
   * [Breakpoint por número de repeticiones](#breakpoint-por-n%C3%BAmero-de-repeticiones)  
 * [Configuraciones de depuración](#configuraciones-de-depuraci%C3%B3n)  
   * [Acceso directo al modo de depuración](#acceso-directo-al-modo-de-depuraci%C3%B3n)  
