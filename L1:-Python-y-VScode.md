@@ -1639,7 +1639,7 @@ def test_print(self):
 
 🚧 (DEBUG) 🚧 
 
-En este segundo test se comprueba que la variable `a` tenga el valor `1`. Primero se le asigna el valor `1`, y luego se comprueba que efectivamente tiene ese valor, llamando al método `assertEqual()` del módulo **unnittest**. Este método está en realidad en la clase TestL1, que los ha heredado de su **clase padre** `unittest.TestCase`
+En este segundo test se comprueba que la variable `a` tenga el valor `1`. Primero se le asigna el valor `1`, y luego se comprueba que efectivamente tiene ese valor, llamando al método `assertEqual()` del módulo **unittest**. Este método está en realidad en la clase TestL1, que los ha heredado de su **clase padre** `unittest.TestCase`
 
 ```python
 def test_var(self):
