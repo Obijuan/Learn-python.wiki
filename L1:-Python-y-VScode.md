@@ -822,7 +822,7 @@ Como no hay puntos de ruptura, el programa **se ejecuta completamente**, y vemos
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-04.png)  
 
-Si ahora volvemos a pinchar en **Run and Debug** ya no nos pregunta la configuración a usar. Directamente lo ejecutará. Este comportamiento permanecerá así durante toda la sesión. La próxima vez que ejecutemos el visual code nos volverá a pedir que elegimos la configuración
+Si ahora volvemos a pinchar en **Run and Debug** ya no nos pregunta la configuración a usar. Directamente lo ejecutará. Este comportamiento permanecerá así durante toda la sesión. La próxima vez que ejecutemos el visual code nos volverá a pedir que **seleccionemos** la configuración
 
 Si colocamos un **punto de ruptura**, entonces el programa se detendrá al alcanzarlo, y podremos depurar como ya sabemos
 
