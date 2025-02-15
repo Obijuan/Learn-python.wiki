@@ -766,7 +766,7 @@ Es posible poner **Breakpoints condicionaldes** que se activen cuando una variab
 
 Vamos a colocar un Breakpoint para que se active cuando la variable `i` tenga el valor `12`. La expresión a utilizar es `i==12`
 
-Editamos el breakpoint y seleccionamos la opción **expression**. Escribimos la expresión `i==12`
+Editamos el breakpoint y seleccionamos la opción **expression**. Escribimos `i==12`
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-07.png)  
 
