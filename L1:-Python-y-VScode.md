@@ -1826,9 +1826,17 @@ Este es el resultado. El test 2 se pone en verde porque lo ha pasado. Pero el re
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-23.png)  
 
+# Conclusiones
+
 🚧 TODO 🚧
 
-🚧 (DEBUG) 🚧 
+# Autor
+
+🚧 TODO 🚧
+
+# Licencia
+
+🚧 TODO 🚧
 
 # Enlaces
 
