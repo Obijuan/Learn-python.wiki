@@ -1157,7 +1157,7 @@ Si lo pinchamos, **el servidor se detiene**, y el VSCode **sale** del modo de de
 
 🚧 (DEBUG) 🚧 
 
-Cuando se trabaja con Python solemos instalar **paquetes externos**, que NO forman parte del núcleo de python. Cada proyecto usa sus propias bibliotecas externas, instalando los paquetes correspondientes. Para que no se produzcan problemas con las diferentes versiones de los paquetes instalados, para cada proyecto se crea **un entorno virtual** de python
+Cuando se trabaja con Python solemos instalar **paquetes externos**, que NO forman parte del núcleo de python. Cada proyecto usa sus propias **bibliotecas externas**, instalando los paquetes correspondientes. Para que no se produzcan problemas con las diferentes versiones de los paquetes instalados, para cada proyecto se crea **un entorno virtual** de python
 
 Dentro de cada entorno virtual podemos instalar los paquetes que queramos para el proyecto en el que trabajamos, sin influir en el resto de proyectos. Si la instalación se hace **global**, entonces es cuando ocurrirían problemas de dependencias que queremos evitar
 
