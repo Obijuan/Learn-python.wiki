@@ -1326,8 +1326,6 @@ El paquete se elimina automáticamente
 
 ## Gestión de dependencias
 
-🚧 (DEBUG) 🚧 
-
 Cuando trabajamos en un proyecto vamos añadiendo paquetes manualmente, según los vamos necesitando. Llega un momento en el que ya tenemos varios instalados, junto a todas sus dependencias. Normalmente son bastantes paquetes
 
 En cualquier instante podemos obtener un listado de **TODOS** los paquetes necesarios para nuestro proyecto. Para ello utilizamos el comando `pip freeze`
@@ -1361,6 +1359,8 @@ Si partimos de un proyecto recién clonado del github, hay que crear el entorno 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-21.png)  
 
 # Formateado automático de código
+
+🚧 (DEBUG) 🚧 
 
 Existen herramientas que formatean el código automáticamente por nosotros. Esto garantiza que sea más legible, y  con un estilo unificado. Se llaman **formateadores de código**. Existen muchos. Uno muy popular en python es [Black](https://pypi.org/project/black/)
 
