@@ -1031,7 +1031,7 @@ El servidor de depuración **lo tiene que lanzar alguien** antes de que el clien
 
 🚧 (DEBUG) 🚧 
 
-La ejecución automática es la que hemos estado haciendo hasta ahora, en sus dos modalidades: Directa y usando configuraciones. Cuando lo ejecutamos usando la configuración por defecto, se usa el terminal integrado de VSCode, y en él podemos ver el comando usado por el VSCode para **lanzar** (launch) el servidor
+La **ejecución automática** es la que hemos estado haciendo hasta ahora, en sus dos modalidades: **Directa** y **usando configuraciones**. Cuando lo ejecutamos usando la configuración por defecto, se usa el terminal integrado de VSCode, y en él podemos ver el comando usado por el VSCode para **lanzar** (launch) el servidor
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-02.png)  
 
