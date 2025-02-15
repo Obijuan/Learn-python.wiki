@@ -758,11 +758,13 @@ En esta **Animación** vemos el proceso completo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-debug-1.gif)  
 
-## Breakpoints condicionales
+## Breakpoints condicionales (por expresión)
 
 🚧 (DEBUG) 🚧
 
-Es posible poner **Breakpoints condicionaldes** que se activen cuando una variable tenga un valor determinado, o en general cuando se evalúe una expresión a True. Vamos a colocar un Breakpoint para que se active cuando la variable `i` tenga el valor `12`
+Es posible poner **Breakpoints condicionaldes** que se activen cuando una variable tenga un valor determinado, o en general cuando se evalúe **una expresión** a True. Por ello, estos breakpoints están asociados a **una expresión** que hay que introducir cuando se crean
+
+Vamos a colocar un Breakpoint para que se active cuando la variable `i` tenga el valor `12`
 
 Editamos el breakpoint y seleccionamos la opción **expression**. Añadimos la condición `i==12`
 
