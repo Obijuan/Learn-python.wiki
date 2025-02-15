@@ -855,6 +855,8 @@ Ya tenemos el fichero creado y guardado. Podemos cerrar la pestaña y probarlo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world6-10.png)  
 
+🚧 (DEBUG) 🚧 
+
 Este es la configuración por defecto que se ha creado. Nos fijamos en el nombre que le hemos dado, que se encuentra en la propiedad `name`. Es "**Python Debugger: Current File**"
 
 ``` json
