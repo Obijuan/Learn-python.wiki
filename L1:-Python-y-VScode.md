@@ -1796,8 +1796,6 @@ En el caso del test que ha fallado, además, hay información adicional. Si pinc
 
 ### Limpiando los resultados
 
-🚧 (DEBUG) 🚧 
-
 Para eliminar los errores y todos los resultados y poder ver el código como en la situación inicial pinchamos en el botón de la parte superior derecha y seleccionamos la opción **Clear All Results**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-18.png)  
@@ -1807,6 +1805,8 @@ Se vuelve a la situación inicial
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-19.png)  
 
 ### Depurando los tests
+
+🚧 (DEBUG) 🚧 
 
 Para ejecutar los test en modo depuración basta con colocar un punto de ruptura en el test a depurar, y pinchar en el botón de depuración de la parte superior izquierda
 
