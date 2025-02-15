@@ -1834,7 +1834,7 @@ Ya tenemos todos los conocimientos necesarios para hacer nuestros proyectos con 
 
 # Autor
 
-🚧 TODO 🚧
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 # Licencia
 
