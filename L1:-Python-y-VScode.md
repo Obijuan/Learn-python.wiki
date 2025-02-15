@@ -1005,8 +1005,6 @@ En esta **animación** lo vemos en acción:
 
 # Arquitectura del depurador
 
-🚧 (DEBUG) 🚧 
-
 > [!NOTE]
 > Esta es una sección más avanzada, para conocer los detalles internos del depurador. La puedes saltar si quieres
 
@@ -1023,6 +1021,8 @@ Para el caso de python, el back-end que se usa es [Debugpy](https://github.com/m
 El funcionamiento es el siguiente: Cuando se lanza el servidor queda a la escucha en un **puerto**. El VSCode, cuando entra en modo depuración, **se conecta con el servidor**, a través de ese puerto. Utilizando el protocolo DAP el VSCode se comunica con el depurador. Se intercambian información como por ejemplo la posición de los Breakpoints, que se ejecute un paso de depuración, cuándo se ha alcanzado un breakpoint, etc...
 
 ## Ejecución del servidor de depuración
+
+🚧 (DEBUG) 🚧 
 
 El servidor de depuración **lo tiene que lanzar alguien** antes de que el cliente se conecte para iniciar la depuración. Cuando trabajamos con el VSCode este lanzamiento se puede hacer de las siguientes formas:
 
