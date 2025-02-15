@@ -1816,8 +1816,6 @@ La **ejecución se detiene** en el punto indicado, y a partir de aquí ya podemo
 
 ### Ejecución individual de cada test
 
-🚧 (DEBUG) 🚧 
-
 Es posible ejecutar cada uno de los test individualmente sin más que apretar el **botón de play verde** situado en la pestaña de edición a la izquierda del nombre de la función de test
 
 Por ejemplo, vamos a ejecutar sólo el test 2. Pinchamos en su botón correspondiente de ejecución
@@ -1829,6 +1827,8 @@ Este es el resultado. El test 2 se pone en verde porque lo ha pasado. Pero el re
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-23.png)  
 
 🚧 TODO 🚧
+
+🚧 (DEBUG) 🚧 
 
 # Enlaces
 
