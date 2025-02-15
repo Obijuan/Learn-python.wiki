@@ -1145,7 +1145,7 @@ Al terminar la ejecución el servidor también termina. Si ahora intentamos volv
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-06.png)  
 
-Vamos a repetir el proceso pero poniendo un punto de ruptura desde el VSCode, en la **linea 14**. Arrancamos el servidor igual que antes y lanzamos la depuración. Desde el VSCode depuramos como ya sabemos. En la consola veremos también la salida actual
+Vamos a repetir el proceso pero poniendo **un punto de ruptura** desde el VSCode, en la **linea 14**. Arrancamos el servidor igual que antes y lanzamos la depuración. Desde el VSCode depuramos como ya sabemos. En la consola veremos también la salida actual
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/Debugger-arch-07.png)  
 
