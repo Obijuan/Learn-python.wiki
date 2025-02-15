@@ -1195,8 +1195,6 @@ Para comprobar que funciona ejecutamos el comando `python --version` para ver la
 
 # Gestión de paquetes python
 
-🚧 (DEBUG) 🚧 
-
 Todos los paquetes de python creados por la **comunidad** están disponibles en el [repositorio Pypi](https://pypi.org/) y se gestionan a través de la herramienta [pip](https://pypi.org/project/pip/), que funciona en la **línea de comandos**   
 
 Esta herramienta queda instalada cuando **creamos el entorno virtual**. Desde VSCode no hay más que **abrir un terminal integrado** y ejecutar el **comando pip** correspondiente
@@ -1214,6 +1212,8 @@ Una vez instalado, veremos que en la parte izquierda aparece un nuevo icono. Si 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/pip-02.png)  
 
 ## Probando el hola_mundo6.py
+
+🚧 (DEBUG) 🚧 
 
 Para comprobar el funcionamiento de los paquetes, y hacer pruebas de instalación, vamos a usar el paquete **colorama** que permite imprimir texto en color en la consola. En la siguiente sesión veremos más detenidamente cómo imprimir en colores
 
