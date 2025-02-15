@@ -1666,8 +1666,6 @@ Este siempre **siempre falla**. Si cambiamos el valor a `False` entonces el test
 
 ## Ejecutando los tests
 
-🚧 (DEBUG) 🚧 
-
 Los test son programas de python, y por lo tanto los podemos ejecutar como ya sabemos. En esta sección los vamos a probarlos de **3 formas** diferentes. En la siguiente utilizaremos la **interfaz gráfica** del VSCode
 
 ### Ejecución desde el botón de Play
@@ -1728,6 +1726,8 @@ Si pinchamos en continuar se ejecuta hasta al final. PERO como el último test f
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/unittest-07.png)  
 
 ## Modo test de VSCode
+
+🚧 (DEBUG) 🚧 
 
 La **extensión de python** del VSCode incluye una **sección especial de Test**, situado en la parte izquierda.  Esto nos va a permitir ejecutar los test gráficamente, muy fácilmente, y sobre todo ver los resultados rápidamente. También nos permite ejecutar individualmente cada uno de los tests
 
