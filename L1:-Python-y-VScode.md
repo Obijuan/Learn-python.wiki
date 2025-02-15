@@ -786,8 +786,6 @@ En este ejemplo vamos a poner un valor de 3, de manera que se va a detener en la
 
 Editamos el breakpoint y seleccionamos la opción **hit count**. Colocamos el valor 3
 
-🚧 (DEBUG) 🚧
-
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-09.png)  
 
 Pulsamos **ENTER** y lanzamos la depuración. Efectivamente al llegar la tercera vez el programa se detiene. En la consola están impresos los dos números anteriores: 4 y 6, y en la vuelta actual la variable vale 8
@@ -801,6 +799,8 @@ En esta **animación** se muestra el proceso
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L1/hello_world5-debug-3.gif)  
 
 # Configuraciones de depuración
+
+🚧 (DEBUG) 🚧
 
 Hasta ahora estamos usando la **configuración de depuración** que viene por defecto, que lanza el depurador desde el directorio principal del repositorio, y sin pasar parámetros. Además, la salida de la depuración se muestra en la consola integrada de Visual Code. Todo esto se puede cambiar mediante las **configuraciones**
 
