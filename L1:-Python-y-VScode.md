@@ -1382,7 +1382,7 @@ Para comprobar el funcionamiento vamos a usar este programa que está **sin form
 
 ```python
 # ──────────────────────────────────────────────────────
-# ── Programa de prueba para Black (sin formateear) ───
+# ── Programa de prueba para Black (sin formatear)   ───
 # ──────────────────────────────────────────────────────
 import colorama
 
