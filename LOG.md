@@ -4104,6 +4104,14 @@ Los teletipos permitían la comunicación punto a punto entre dos localizaciones
 
 https://es.wikipedia.org/wiki/T%C3%A9lex#/media/Archivo:Telexmaskin.jpg
 
+Un tío que se ha logeado a ubuntu con un teletipo:
+
+https://x.com/MattisLind/status/1147488665192587264
+
+Este tío es un crack de lo retro. Tienen montón de cosas interesantes:
+
+https://github.com/MattisLind
+
 
 
 ---------------
