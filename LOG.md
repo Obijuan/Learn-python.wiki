@@ -4096,6 +4096,10 @@ El VSCode manda un objeto json. Lo voy a poner formateado:
 }
 ```
 
+## 2025-02-16 (Febrero)
+
+Voy a empezar a preparar la sesión L2, sobre Salida por consola. Voy a empezar a organizar los contenidos y ver exactamente qué incluir
+
 ---------------
 TODO
 
