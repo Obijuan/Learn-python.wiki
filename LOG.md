@@ -4100,6 +4100,12 @@ El VSCode manda un objeto json. Lo voy a poner formateado:
 
 Voy a empezar a preparar la sesión L2, sobre Salida por consola. Voy a empezar a organizar los contenidos y ver exactamente qué incluir
 
+Los teletipos permitían la comunicación punto a punto entre dos localizaciones separadas. Lo que recibe el teletipo lo "imprime" en papel, de izquierda a derecha, como una máquina de escribir
+
+https://es.wikipedia.org/wiki/T%C3%A9lex#/media/Archivo:Telexmaskin.jpg
+
+
+
 ---------------
 TODO
 
