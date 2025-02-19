@@ -4,6 +4,9 @@
 * Concepto cursor
 * Concepto código ascii
 * Unicode, UTF8
+* Métodos encode/decode
+* Longitud de una cadena (en caracteres)
+* Longitud de una cadena en bytes
 * Concepto: Caracteres especiales
 * Salto de línea, retorno de carro
 * Salida: Cadenas de caracteres
