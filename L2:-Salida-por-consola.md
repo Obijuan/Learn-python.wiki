@@ -1,6 +1,21 @@
 🚧 TODO 🚧
 
-
+* Pantallas de texto antiguas: 80x25 caracteres
+* Concepto cursor
+* Concepto código ascii
+* Unicode, UTF8
+* Concepto: Caracteres especiales
+* Salto de línea, retorno de carro
+* Salida: Cadenas de caracteres
+* Tipos de cadenas en python
+  * raw, format, expresiones regulares...
+  * Comillas, dobles comillas
+  * Cadenas con triples comillas: incluyen saltos de línea
+  * Caracteres de escape...
+  * Tamaño de las cadenas
+* Instrucción PRINT
+* Parámetros de print (end, flush...)
+* 
 
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
