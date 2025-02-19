@@ -5,6 +5,7 @@
 ## Sesiones
 
 * [L1: Python y VScode](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode)  
+* [L2: Salida por consola](https://github.com/Obijuan/Learn-python/wiki/L2:-Salida-por-consola)  
 
 ## Otros
 
