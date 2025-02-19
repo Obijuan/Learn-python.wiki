@@ -4112,7 +4112,7 @@ Este tío es un crack de lo retro. Tienen montón de cosas interesantes:
 
 https://github.com/MattisLind
 
-
+Todo esto me ha llevado a estudiar la evolución de las ideas hasta llegar al terminal. Esta parte de la documentación la estoy escribiendo aquí:  [Terminales](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
 
 ---------------
 TODO
