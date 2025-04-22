@@ -1,9 +1,29 @@
+<!-- TODO: Portada -->  
+
+# Descripción
+
+🚧 TODO 🚧
+
+# Contenido
+
+🚧 TODO 🚧
+
+# Introducción
+
+🚧 TODO 🚧
+
+# Programa Hola Mundo
 
 🚧 TODO 🚧
 
 * Programa Hola mundo
   * Suponemos que ya tenemos VSCode instalado. Y lo sabemos manejar (Visto en L1)
   * Hacer un hola mundo cutre, sólo con un print() (Revisar si ya está en L1)
+
+# OTROS 
+
+🚧 TODO 🚧
+
 * Ejecución en consola/Linea comandos/Terminal
   * Hay que usar python nombre-prog.py
 * Ejecución directa
