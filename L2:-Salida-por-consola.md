@@ -19,7 +19,6 @@ Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los f
 🚧 TODO 🚧
 
 * Programa Hola mundo
-  * Suponemos que ya tenemos VSCode instalado. Y lo sabemos manejar (Visto en L1)
   * Hacer un hola mundo cutre, sólo con un print() (Revisar si ya está en L1)
 
 # OTROS 
