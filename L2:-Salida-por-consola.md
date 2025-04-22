@@ -14,7 +14,7 @@
 
 # Programa Hola Mundo
 
-Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los ficheros python, los **editamos**, los **ejecutamos** y los **depuramos**
+Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los ficheros python, los **editamos**, los **ejecutamos** y los **depuramos**. Todo esto ya lo vimos en la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode)  
 
 🚧 TODO 🚧
 
