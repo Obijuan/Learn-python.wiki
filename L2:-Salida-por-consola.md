@@ -24,17 +24,15 @@ El programa **Hola mundo** ya lo conocemos. Es el **programa mínimo** que nos p
 print("Hola mundo")
 ```
 
-🚧 TODO 🚧
+## Ejecución desde el terminal
 
-* Programa Hola mundo
-  * Hacer un hola mundo cutre, sólo con un print() (Revisar si ya está en L1)
+🚧 TODO 🚧
+ * Hay que usar python nombre-prog.py
 
 # OTROS 
 
 🚧 TODO 🚧
-
-* Ejecución en consola/Linea comandos/Terminal
-  * Hay que usar python nombre-prog.py
+ 
 * Ejecución directa
     * Hay que dar permisos ejecución
     * Añadir el Bang-see??:  ./nombre-prog.py
