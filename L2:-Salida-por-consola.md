@@ -1,3 +1,31 @@
+
+🚧 TODO 🚧
+
+* Programa Hola mundo
+  * Suponemos que ya tenemos VSCode instalado. Y lo sabemos manejar (Visto en L1)
+  * Hacer un hola mundo cutre, sólo con un print() (Revisar si ya está en L1)
+* Ejecución en consola/Linea comandos/Terminal
+  * Hay que usar python nombre-prog.py
+* Ejecución directa
+    * Hay que dar permisos ejecución
+    * Añadir el Bang-see??:  ./nombre-prog.py
+    * ¿Probar a ejecutar en consola de texto?
+* Hablar sobre la consola de salida y lo que ocurre al ejecutar desde el terminal (Hereda la consola de salida!)
+  * ¿ver tamaño de la consola con tput?
+* Impresión en salida estándar: print()
+  * 1er param: Cadena
+  * Mostrar otros parametros (Sep?)
+  * Comportamiento buffer de salida
+  * Carácter "\n". Caracteres visibles / Caracteres de control
+  * Variables de tipo cadena
+* Cadenas
+  * Propiedad: Longitud cadena (en caracteres)
+  * Cadenas normales: "", '', """ """"
+  * Concatenación cadenas: "hola "mundo"
+  * Recordar operador \  ("""\)
+  
+
+
 🚧 TODO 🚧
 
 * Pantallas de texto antiguas: 80x25 caracteres
