@@ -14,6 +14,8 @@
 
 # Programa Hola Mundo
 
+Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los ficheros python, los **editamos**, los **ejecutamos** y los **depuramos**
+
 🚧 TODO 🚧
 
 * Programa Hola mundo
