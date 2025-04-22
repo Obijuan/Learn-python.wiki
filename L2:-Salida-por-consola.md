@@ -16,6 +16,14 @@
 
 Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los ficheros python, los **editamos**, los **ejecutamos** y los **depuramos**. Todo esto ya lo vimos en la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode)  
 
+El programa **Hola mundo** ya lo conocemos. Es el **programa mínimo** que nos permite poner todo en marcha. Su misión es imprimir la **cadena** `"Hola mundo"` en la consola. Esta es la pinta que tiene
+
+* **Fichero**: 01-hola_mundo.py
+
+```python
+print("Hola mundo")
+```
+
 🚧 TODO 🚧
 
 * Programa Hola mundo
