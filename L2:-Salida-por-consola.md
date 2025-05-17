@@ -14,7 +14,7 @@
 
 Antes de la llegada de los **entornos gráficos**, la comunicación entre el usuario y el ordenador se realizaba en **modo texto**, esto es intercambiando **caracteres**. El usuario escribe **comandos** con el **teclado** y el ordenador responde imprimiendo mensajes en la **pantalla**. La resolución típica de las pantallas de texto era de **80x24**:  24 líneas de 80 caracteres cada una. Esa resolución se sigue manteniendo en los **terminales** gráficos actuales
 
-El conjunto teclado + pantalla recibe el nombre de **Consola**. Por tanto, la consola es el elementos que usamos para comunicarnos con el ordenador
+El conjunto **teclado + pantalla** recibe el nombre de **Consola**. Es el elementos que usamos para comunicarnos con el ordenador
 
 (Dibujo)  
 
