@@ -6,12 +6,13 @@
 
 # Contenido
 
-* [Introducción](https://github.com/Obijuan/Learn-python/wiki/L2:-Salida-por-consola#introducci%C3%B3n)  
+* [Introducción](#introducci%C3%B3n)  
   * [La consola](#la-consola)  
   * [Pantalla en modo texto](#pantalla-en-modo-texto)  
   * [Terminales gráficos](#terminales-gr%C3%A1ficos)  
-  * [Consola de salida](https://github.com/Obijuan/Learn-python/wiki/L2:-Salida-por-consola#consola-de-salida)  
+  * [Consola de salida](#consola-de-salida)  
 * [Programa Hola Mundo](#programa-hola-mundo)  
+  * [Ejecución desde el Terminal](#ejecuci%C3%B3n-desde-el-terminal)  
 
 🚧 TODO 🚧
 
