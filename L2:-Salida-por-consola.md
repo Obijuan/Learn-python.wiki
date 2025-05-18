@@ -116,7 +116,7 @@ print("Hola mundo 2")
 Para convertirlo en ejecutable simplemente le damos permisos de ejcución con el comando `chmod +x 02-hola-mundo.py`  
 Para ejecutarlo simplemente hay que escribir `./02-hola-mundo.py`
 
-(Foto)
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/hello-world-03-ejecucion-directa.png)  
 
 
 (DEBUG)
