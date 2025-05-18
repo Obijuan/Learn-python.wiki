@@ -84,6 +84,8 @@ print("Hola mundo")
 
 ## Ejecución desde el terminal
 
+En la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode) también vimos cómo podemos configurar el VSCode para que el programa python se ejecute en una **terminal externo**. Con externo nos referimos a uno que está fuera del VSCode
+
 (DEBUG)
 🚧 TODO 🚧
  * Hay que usar python nombre-prog.py
