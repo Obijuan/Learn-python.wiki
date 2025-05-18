@@ -129,9 +129,9 @@ Los caracteres se dividen en dos grandes grupos: **caracteres visibles** y **car
 
 ## Caracteres visibles
 
-Los **caracteres visibles** son los que el usuario puede leer. Se trata de **Letras** (Mayúsuculas y minúsculas), **Dígitos** (0-9), signos de puntuación (punto, punto y coma, dos puntos, paréntesis...), símbolos para operaciones (más, menos, asterisco...), etc.
+Los **caracteres visibles** son los que el usuario puede leer. Se trata de **Letras** (Mayúsuculas y minúsculas), **Dígitos** (0-9), signos de puntuación (punto, punto y coma, dos puntos, paréntesis...), símbolos para operaciones (más, menos, asterisco...), etc. Los emoticonos también son caracteres válidos, así como el resto de caracteres gráficos
 
-Agrupando los caracteres para formar textos que están delimtados por las sobles comillas ('"') obtenemos las **cadenas de caracteres**
+Agrupando los caracteres construimos los **mensajes de texto**. Cuando los delimitamos por comillas dobles (`"`) o simples (`''`) obtenemos las **cadenas de caracteres**
 
 Hay un ejemplo de cadena que ya conocemos, la que hemos usado en el programa Hola mundo: `"Hola Mundo"`. Estas cadenas se denominan **literales** (porque son cadenas constantes)
 
