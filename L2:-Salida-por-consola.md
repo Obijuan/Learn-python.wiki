@@ -18,6 +18,10 @@ El conjunto **teclado + pantalla** recibe el nombre de **Consola**. Es el dispos
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/Intro-01-consola.svg)   
 
+Al **arrancar** los ordenadores retro, se inicia el **sistema operativo** y aparece una **pantalla en modo texto**. Tras introducir el nombre de usuario y el password, entramos en el sistema. Estamos en lo que se conoce como **la terminal** o **la línea de comandos**. Desde la terminal introducimos **comandos** para que los ejecute el sistema operativo. Es decir, la terminal es lo que nos permite **dialogar** con el sistema operativo
+
+Aunque los ordenadores de ahora son gráficos, en las máquinas Linux todavía puedes acceder al modo texto. Por ejemplo, en Ubuntu puedes acceder a la terminal de texto pulsando....
+
 🚧 TODO 🚧
 
 # Programa Hola Mundo
