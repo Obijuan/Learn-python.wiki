@@ -96,6 +96,11 @@ En esta **animación** se muestra el proceso
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/hello-world-02-terminal-externo.gif)  
 
+Los programas de python son **interpretados**. Por ello primero se ejecuta el intérprete de python y este a su vez ejecuta el programa en python
+
+## Programa ejecutable en python
+
+Hay una manera de crear un fichero **ejecutable** que se puede arrancar sin escribir primero `python3`. Este fichero ejecutable se comporta como cualquier otro
 
 (DEBUG)
 🚧 TODO 🚧
