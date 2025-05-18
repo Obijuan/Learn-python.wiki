@@ -155,8 +155,30 @@ Observamos que cada cadena literal se ha impreso en la consola en **líneas dife
 
 ## Caracteres de control
 
+El otro grupo de caracteres son los de **control**, que NO están asociados a una representación gráfica, sino a una **acción de control** de la consola de salida. Estos caracteres, cuando se envían a la consola de salida, modifican su comportamiento
 
+Un ejemplo es el carácter de control de **salto de línea**, que se representa con este símbolo: `\n`. Cuando la consola recibe este carácter provoca que el **cursor** se sitúe en el extremo izquierdo de la línea siguiente
 
+Esto nos permite crear cadenas literales que contengan saltos de línea en su interior. Por ejemplo la cadena `"PRIMERA LINEA\nSEGUNDA LINEA"` provoca que se imprime el mensaje en dos líneas separadas
+
+Otro ejemplo de carácter de control es el de **tabulación**, que se representa como `\t`. Cuando la consola recibe este carácter avanza el cursor hacia la derecha hasta alcanzar el comienzo de la siguiente región
+
+En este ejemplo se usan los caracteres de control `\n` y `\t`
+
+* **Fichero**: 03-cadena-literal.py
+
+```python
+#!/usr/bin/env python3
+
+print("PRIMERA LINEA\nSEGUNDA LINEA")
+print("Campo1\tCampo2")
+print("1\t2")
+print("10\t20")
+``` 
+
+Esta es la salida en la consola:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-02-Ej-04.png)  
 
 (DEBUG)
 🚧 TODO 🚧
