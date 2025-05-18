@@ -137,14 +137,15 @@ Hay un ejemplo de cadena que ya conocemos, la que hemos usado en el programa Hol
 
 Para mostrar cadenas de caracteres por la salida estándar utilizamos la intrucción **print()**, que ya conocemos
 
-En este ejemplo se imprimen **2 cadenas de caracteres literales**: "Esto es una prueba..." y "PROBANDO!!!"
+En este ejemplo se imprimen **2 cadenas de caracteres literales**: "Esto es una prueba...😀" y "✅PROBANDO!!!"
 
 * **Fichero**: 03-cadena-literal.py
 
 ```python
 #!/usr/bin/env python3
 
-print("Hola mundo 2")
+print("Esto es una prueba...😀")
+print("✅PROBANDO!!!")
 ``` 
 
 Esta es la **salida** en la **consola integrada** del Visual Code:
