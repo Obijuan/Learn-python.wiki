@@ -15,6 +15,7 @@
   * [Ejecución desde el Terminal](#ejecuci%C3%B3n-desde-el-terminal)  
   * [Programa ejecutable en python](#programa-ejecutable-en-python)  
 * [Cadena de caracteres](#cadena-de-caracteres)  
+  * [Caracteres visibles](#caracteres-visibles)  
 
 🚧 TODO 🚧
 
