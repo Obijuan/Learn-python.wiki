@@ -424,7 +424,7 @@ print()
   * Mostrar otros parametros (Sep?)
   * Comportamiento buffer de salida
   * Variables de tipo cadena
-
+* Métodos de cadenas: https://x.com/Python_Dv/status/1923564629222957219/photo/1
 
 🚧 TODO 🚧
 
