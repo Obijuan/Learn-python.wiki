@@ -186,7 +186,64 @@ Observamos cómo los números se han distribuido en dos regiones. Ambas están s
 
 ## Concatenación de cadenas literales
 
+Dos cadenas literales separadas por espacios se consideran como si fuesen la misma cadena única. Por ejemplo si tenemos estas dos cadenas `"Hola " "Mundo"`, es equivalente a tener sólo una cadena: `"Hola Mundo"`
 
+Esto nos permite escribir mensajes multilínea con un único **print()**
+
+Si queremos escribir un mensaje de varias líneas tendríamos estas posibilidades.
+
+1. Utilizar un *print* por cada línea
+
+```python
+  print("LINEA 1")
+  print("LINEA 2")
+  print("LINEA 3")
+```
+
+2. Utilizar un único print con una única cadena
+
+```python
+  print("LINEA 1\nLINEA 2\n LINEA 3\n")
+```
+3. Dividir la cadena anterior en 3 subcadenas, para mejorar la legibilidad
+
+```python
+  print("LINEA 1\n"
+        "LINEA 2\n"
+        "LINEA 3\n")
+```
+
+En el ejemplo 5 lo vemos en funcionamiento
+
+* **Fichero**: 05-cadenas-lit-concat.py
+
+```python
+#!/usr/bin/env python3
+
+# -- Una cadena formada por dos subcadenas concatenadas
+print()
+print("Hola " "Mundo")
+print("───────" "───────")
+print()
+
+# -- Multilineas con la opción 1
+print("LINEA 1")
+print("LINEA 2")
+print("LINEA 3")
+print()
+
+# -- Multilineas con la opción 2
+print("LINEA 1\nLINEA 2\nLINEA 3\n")
+
+# -- Multilíneas con cadenas literales concatenadas
+print("LINEA 1\n"
+      "LINEA 2\n"
+      "LINEA 3\n")
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-03-Ej-05.png)  
 
 (DEBUG)
 🚧 TODO 🚧
