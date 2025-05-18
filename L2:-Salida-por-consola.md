@@ -418,6 +418,7 @@ print()
 
 🚧 TODO 🚧
   
+* Tipo str
 * Impresión en salida estándar: print()
   * 1er param: Cadena
   * Mostrar otros parametros (Sep?)
