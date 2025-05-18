@@ -86,8 +86,6 @@ print("Hola mundo")
 
 (DEBUG)
 🚧 TODO 🚧
-
-🚧 TODO 🚧
  * Hay que usar python nombre-prog.py
 
 # OTROS 
@@ -98,8 +96,6 @@ print("Hola mundo")
     * Hay que dar permisos ejecución
     * Añadir el Bang-see??:  ./nombre-prog.py
     * ¿Probar a ejecutar en consola de texto?
-* Hablar sobre la consola de salida y lo que ocurre al ejecutar desde el terminal (Hereda la consola de salida!)
-  * ¿ver tamaño de la consola con tput?
 * Impresión en salida estándar: print()
   * 1er param: Cadena
   * Mostrar otros parametros (Sep?)
