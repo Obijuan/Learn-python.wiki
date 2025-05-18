@@ -415,9 +415,6 @@ print()
 # OTROS 
 
 🚧 TODO 🚧
- 
-* Cadenas
-  * Propiedad: Longitud cadena (en caracteres)
   
 * Impresión en salida estándar: print()
   * 1er param: Cadena
@@ -426,14 +423,12 @@ print()
   * Variables de tipo cadena
 
 
-
 🚧 TODO 🚧
 
 * Concepto cursor
 * Concepto código ascii
 * Unicode, UTF8
 * Métodos encode/decode
-* Longitud de una cadena (en caracteres)
 * Longitud de una cadena en bytes
 * Salida: Cadenas de caracteres
 * Tipos de cadenas en python
