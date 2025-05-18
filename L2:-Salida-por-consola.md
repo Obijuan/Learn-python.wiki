@@ -335,6 +335,8 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-04-Ej-06.png)  
 
+## Longitud de las cadenas, en caracteres
+
 (DEBUG)
 🚧 TODO 🚧
 
