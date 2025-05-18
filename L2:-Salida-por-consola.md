@@ -199,7 +199,6 @@ Observamos cómo los números han distribuido en dos regiones. Ambas están sepa
   * 1er param: Cadena
   * Mostrar otros parametros (Sep?)
   * Comportamiento buffer de salida
-  * Carácter "\n". Caracteres visibles / Caracteres de control
   * Variables de tipo cadena
 
 
@@ -212,8 +211,6 @@ Observamos cómo los números han distribuido en dos regiones. Ambas están sepa
 * Métodos encode/decode
 * Longitud de una cadena (en caracteres)
 * Longitud de una cadena en bytes
-* Concepto: Caracteres especiales
-* Salto de línea, retorno de carro
 * Salida: Cadenas de caracteres
 * Tipos de cadenas en python
   * raw (b'), format(f'), expresiones regulares...
