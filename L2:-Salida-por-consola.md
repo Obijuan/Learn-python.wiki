@@ -183,6 +183,10 @@ Esta es la salida en la consola:
 
 Observamos cómo los números se han distribuido en dos regiones. Ambas están separadas por un tab. Los números se alinean a la izquierda de cada región
 
+## Concatenación de cadenas literales
+
+
+
 (DEBUG)
 🚧 TODO 🚧
 
