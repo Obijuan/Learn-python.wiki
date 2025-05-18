@@ -344,9 +344,6 @@ Este es el resultado:
  
 * Cadenas
   * Propiedad: Longitud cadena (en caracteres)
-  * Cadenas normales: "", '', """ """"
-  * Concatenación cadenas: "hola "mundo"
-  * Recordar operador \  ("""\)
   
 * Impresión en salida estándar: print()
   * 1er param: Cadena
