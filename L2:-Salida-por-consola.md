@@ -13,7 +13,7 @@
 
 # Introducción
 
-Empezamos nuestra aventura de **programar en python**. Pero antes, veremos primero algunos conceptos fundamentales, que nos ponen en contexto
+Empezamos nuestra aventura de **programar en python**. Pero antes, veremos primero algunos **conceptos fundamentales**, que nos ponen en contexto
 
 ## La consola
 
