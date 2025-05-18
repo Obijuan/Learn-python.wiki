@@ -102,6 +102,22 @@ Los programas de python son **interpretados**. Por ello primero se ejecuta el in
 
 Hay una manera de crear un fichero **ejecutable** que se puede arrancar sin escribir primero `python3`. Este fichero ejecutable se comporta como cualquier otro
 
+Este segundo ejemplo es el mismo "hola mundo" que el primero, pero ahora se puede convertir en ejecutable. Basta con añadir esta primera línea: `#!/usr/bin/env python3` 
+
+* **Fichero**: 02-hola_mundo.py
+
+```python
+#!/usr/bin/env python3
+
+print("Hola mundo 2")
+```
+
+Para convertirlo en ejecutable simplemente le damos permisos de ejcución con el comando `chmod +x 02-hola-mundo.py`  
+Para ejecutarlo simplemente hay que escribir `./02-hola-mundo.py`
+
+(Foto)
+
+
 (DEBUG)
 🚧 TODO 🚧
 
