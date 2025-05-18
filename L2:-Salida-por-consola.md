@@ -8,6 +8,7 @@
 
 * [Introducción](https://github.com/Obijuan/Learn-python/wiki/L2:-Salida-por-consola#introducci%C3%B3n)  
   * [La consola](#la-consola)  
+  * [Pantalla en modo texto](#pantalla-en-modo-texto)  
 
 🚧 TODO 🚧
 
