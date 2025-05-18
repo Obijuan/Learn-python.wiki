@@ -88,6 +88,14 @@ En la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VSc
 
 Para **ejecutarlo desde el terminal**, al margen del VSCode, lo que hacemos es abrir el terminal, situarnos en el directorio donde se encuentra el fichero `01-hola_mundo.py` y escribir este comando: `python 01-hola_mundo.py`
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/hello-world-01-terminal-externo.png)  
+
+Desde el propio VSCode podemos llegar a este terminal sin tener que escribir en la línea de comandos. Hay que situarse sobre el fichero .py, pulsar el botón derecha y seleccionar la opción **Open containing Folder**. Esto nos abre el explorador de ficheros local, que en mi caso es **Nautilus**. Dentro de nautilus pinchamos también el botón derecho y seleccionamos la opción **Open in Terminal**
+
+En esta **animación** se muestra el proceso
+
+(Animación)  
+
 (DEBUG)
 🚧 TODO 🚧
  * Hay que usar python nombre-prog.py
