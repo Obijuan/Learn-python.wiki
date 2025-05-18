@@ -142,7 +142,6 @@ Para ejecutarlo simplemente hay que escribir `./02-hola-mundo.py`
 
 🚧 TODO 🚧
 
-* Pantallas de texto antiguas: 80x25 caracteres
 * Concepto cursor
 * Concepto código ascii
 * Unicode, UTF8
