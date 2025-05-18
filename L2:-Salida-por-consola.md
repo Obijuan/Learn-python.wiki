@@ -18,6 +18,7 @@
   * [Caracteres visibles](#caracteres-visibles)  
   * [Caracteres de control](#caracteres-de-control)  
   * [Concatenación de cadenas literales](#concatenaci%C3%B3n-de-cadenas-literales)  
+  * [Cadenas multilíneas](#cadenas-multil%C3%ADneas)  
 
 🚧 TODO 🚧
 
