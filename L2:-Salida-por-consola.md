@@ -58,8 +58,11 @@ obijuan@JANEL:~/Develop/Learn-python/wiki$ tput lines cols
 
 ## Consola de salida
 
+La pantalla del terminal gráfico es nuestra **consola de salida**. Es el lugar por donde nuestros **programas en python** mostrarán los mensajes de salida
+
 (DEBUG)
 🚧 TODO 🚧
+* Salida estándar. Es del Sistema operativo. Al ejecutar nuestro programa la "hereda". Todos los programas python imprimen por su salida estándar.
 
 # Programa Hola Mundo
 
