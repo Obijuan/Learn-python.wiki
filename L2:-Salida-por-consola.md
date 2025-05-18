@@ -13,6 +13,7 @@
   * [Consola de salida](#consola-de-salida)  
 * [Programa Hola Mundo](#programa-hola-mundo)  
   * [Ejecución desde el Terminal](#ejecuci%C3%B3n-desde-el-terminal)  
+  * [Programa ejecutable en python](#programa-ejecutable-en-python)  
 
 🚧 TODO 🚧
 
