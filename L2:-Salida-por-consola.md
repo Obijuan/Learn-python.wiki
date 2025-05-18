@@ -45,7 +45,15 @@ En este pantallazo se muestra un terminal gráfico en mi ordenador con Ubuntu/Li
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/Intro-03-ubuntu-terminal.png)  
 
+Los terminales gráficos imitan los antiguos terminales de texto. Y aunque podemos cambiar su resolución sin más que cambiar el tamaño de la ventana, por defecto tienen una resolución de 24x80
 
+Con el comando `tput lines cols` se muestra la resolución actual de la consola
+
+```bash
+obijuan@JANEL:~/Develop/Learn-python/wiki$ tput lines cols
+24
+80
+```
 
 
 (DEBUG)
