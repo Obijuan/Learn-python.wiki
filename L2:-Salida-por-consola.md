@@ -129,7 +129,9 @@ Los **caracteres visibles** son los que el usuario puede leer. Se trata de **Let
 
 Agrupando los caracteres para formar textos que están delimtados por las sobles comillas ('"') obtenemos las **cadenas de caracteres**
 
-Hay un ejemplo de cadena que ya conocemos, la que hemos usado en el programa Hola mundo: `"Hola Mundo"`. 
+Hay un ejemplo de cadena que ya conocemos, la que hemos usado en el programa Hola mundo: `"Hola Mundo"`. Estas cadenas se denominan **literales** (porque son cadenas constantes)
+
+Para mostrar cadenas de caracteres por la salida estándar utilizamos la intrucción **print()**, que ya conocemos
 
 (DEBUG)
 🚧 TODO 🚧
