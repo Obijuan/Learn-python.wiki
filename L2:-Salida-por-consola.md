@@ -67,7 +67,7 @@ Cuando se ejecutan los programas desde el entorno VSCode, la salida estándar es
 
 En esta sesión nos centraremos en el **manejo de la pantalla de texto** de nuestra consola de salida
 
-Puedes encontrar más información sobre los terminales y su evolución en la [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
+Puedes encontrar **más información** sobre los terminales y su evolución en la [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
 
 # Programa Hola Mundo
 
