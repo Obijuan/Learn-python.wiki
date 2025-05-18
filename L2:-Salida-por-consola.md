@@ -41,7 +41,7 @@ Pulsando **Ctrl+Alt+F2** vuelves al entorno gráfico
 
 Actualmente **los terminales son gráficos**. Son ventanas que se abren en el escritorio, y en su interior aparece la **línea de comandos**. Si tenemos la ventana seleccionada, el teclado sólo envía caracteres a ese terminal, y los mensajes devueltos por el sistema operativo se muestran sólo en esa ventana
 
-En este pantallazo se muestra un terminal gráfico en mi ordenador con Ubuntu/Linux, donde se han escrito varios comandos para ver los ficheros y cambiar de directorios. Los comandos están señalados con una flecha en rojo
+En este pantallazo se muestra un terminal gráfico en mi ordenador con Ubuntu/Linux, donde se han escrito **varios comandos** para ver los ficheros y cambiar de directorios. Los comandos están señalados con una flecha en rojo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/Intro-03-ubuntu-terminal.png)  
 
