@@ -121,6 +121,16 @@ Para ejecutarlo simplemente hay que escribir `./02-hola-mundo.py`
 
 # Cadena de caracteres
 
+Los programas se comunican con el usuario mediante el envío de **mensajes** a la salida estándar, que se muestran en la consola de salida. Estos mensajes de texto están compuestos por **caracteres**
+
+Los caracteres se dividen en dos grandes grupos: **caracteres visibles** y **caracteres de control**
+
+Los **caracteres visibles** son los que el usuario puede leer. Se trata de **Letras** (Mayúsuculas y minúsculas), **Dígitos** (0-9), signos de puntuación (punto, punto y coma, dos puntos, paréntesis...), símbolos para operaciones (más, menos, asterisco...), etc.
+
+Agrupando los caracteres para formar textos que están delimtados por las sobles comillas ('"') obtenemos las **cadenas de caracteres**
+
+Hay un ejemplo de cadena que ya conocemos, la que hemos usado en el programa Hola mundo: `"Hola Mundo"`. 
+
 (DEBUG)
 🚧 TODO 🚧
 
