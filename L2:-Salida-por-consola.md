@@ -12,11 +12,17 @@
 
 # Introducción
 
-Antes de la llegada de los **entornos gráficos**, la comunicación entre el usuario y el ordenador se realizaba en **modo texto**, esto es intercambiando **caracteres**. El usuario escribe **comandos** con el **teclado** y el ordenador responde imprimiendo mensajes en la **pantalla**. La resolución típica de las pantallas de texto era de **80x24**:  24 líneas de 80 caracteres cada una. Esa resolución se sigue manteniendo en los **terminales** gráficos actuales
+Empezamos nuestra aventura de **programar en python**. Pero antes, veremos primero algunos conceptos fundamentales, que nos ponen en contexto
+
+## La consola
+
+Actualmente los ordenadores son gráficos, y utilizamos ratones, pantallas táctles y teclados virtuales para interactuar con las aplicaciones. Sin embargo, antes de la llegada de los escritorios gráficos, la comunicación entre el usuario y el ordenador se realizaba en **modo texto**, esto es intercambiando **caracteres**. El usuario escribe **comandos** con el **teclado** y el ordenador responde imprimiendo mensajes en la **pantalla**. La resolución típica de las pantallas de texto era de **80x24**:  24 líneas de 80 caracteres cada una. Esa resolución se sigue manteniendo en los **terminales** gráficos actuales
 
 El conjunto **teclado + pantalla** recibe el nombre de **Consola**. Es el dispositivo que usamos para comunicarnos con las **aplicaciones** en modo texto
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/Intro-01-consola.svg)   
+
+## Pantalla en modo texto
 
 Al **arrancar** los ordenadores retro, se inicia el **sistema operativo** y aparece una **pantalla en modo texto**. Tras introducir el nombre de usuario y el password, entramos en el sistema. Estamos en lo que se conoce como **la terminal** o **la línea de comandos**. Desde la terminal introducimos **comandos** para que los ejecute el sistema operativo. Es decir, la terminal es lo que nos permite **dialogar** con el sistema operativo
 
@@ -28,9 +34,11 @@ Pulsando **Ctrl+Alt+F2** vuelves al entorno gráfico
 
 Actualmente **los terminales son gráficos**. Son ventanas que se abren en el escritorio, y en su interior aparece la **línea de comandos**. Si tenemos la ventana seleccionada, el teclado sólo envía caracteres a ese terminal, y los mensajes devueltos por el sistema operativo se muestran sólo en esa ventana
 
-En este pantallazo se muestra un terminal gráfico en mi ordenador con Ubuntu/Linux, donde se han escrito varios comandos para ver los ficheros y cambiar de directorios
+En este pantallazo se muestra un terminal gráfico en mi ordenador con Ubuntu/Linux, donde se han escrito varios comandos para ver los ficheros y cambiar de directorios. Los comandos están señalados con una flecha en rojo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/Intro-03-ubuntu-terminal.png)  
+
+
 
 
 (DEBUG)
