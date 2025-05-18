@@ -375,7 +375,7 @@ Este es el resultado:
 
 ## Longitud de las cadenas, en caracteres
 
-Las cadenas están formadas por caracteres, visibles o de control. La función `len()` devuelve la longitud en caracteres de una cadena. Da igual el tipo de caracteres que tenga la cadena: emojis, letras acentuadas, letras normales, números... Cada caracter cuenta como 1
+Las cadenas están formadas por caracteres, visibles o de control. La función `len()` devuelve **la longitud en caracteres** de una cadena. Da igual el tipo de caracteres que tenga la cadena: emojis, letras acentuadas, letras normales, números... Cada caracter cuenta como 1
 
 * **Fichero**: 08-len-car.py
 
