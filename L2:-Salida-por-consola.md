@@ -66,12 +66,10 @@ Cuando se ejecutan los programas desde el entorno VSCode, la salida estándar es
 
 En esta sesión nos centraremos en el **manejo de la pantalla de texto** de nuestra consola de salida
 
+# Programa Hola Mundo
 
 (DEBUG)
 🚧 TODO 🚧
-* Salida estándar. Es del Sistema operativo. Al ejecutar nuestro programa la "hereda". Todos los programas python imprimen por su salida estándar.
-
-# Programa Hola Mundo
 
 Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los ficheros python, los **editamos**, los **ejecutamos** y los **depuramos**. Todo esto ya lo vimos en la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode)  
 
