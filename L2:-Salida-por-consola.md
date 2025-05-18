@@ -14,7 +14,7 @@
 * [Programa Hola Mundo](#programa-hola-mundo)  
   * [Ejecución desde el Terminal](#ejecuci%C3%B3n-desde-el-terminal)  
   * [Programa ejecutable en python](#programa-ejecutable-en-python)  
-* [Cadena de caracteres](#cadena-de-caracteres)  
+* [Cadenas de caracteres](#cadenas-de-caracteres)  
   * [Caracteres visibles](#caracteres-visibles)  
   * [Caracteres de control](#caracteres-de-control)  
   * [Concatenación de cadenas literales](#concatenaci%C3%B3n-de-cadenas-literales)  
@@ -126,7 +126,7 @@ Para ejecutarlo simplemente hay que escribir `./02-hola-mundo.py`
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/hello-world-03-ejecucion-directa.png)  
 
-# Cadena de caracteres
+# Cadenas de caracteres
 
 Los programas se comunican con el usuario mediante el envío de **mensajes** a la salida estándar, que se muestran en la consola de salida. Estos mensajes de texto están compuestos por **caracteres**
 
