@@ -125,6 +125,8 @@ Los programas se comunican con el usuario mediante el envío de **mensajes** a l
 
 Los caracteres se dividen en dos grandes grupos: **caracteres visibles** y **caracteres de control**
 
+## Caracteres visibles
+
 Los **caracteres visibles** son los que el usuario puede leer. Se trata de **Letras** (Mayúsuculas y minúsculas), **Dígitos** (0-9), signos de puntuación (punto, punto y coma, dos puntos, paréntesis...), símbolos para operaciones (más, menos, asterisco...), etc.
 
 Agrupando los caracteres para formar textos que están delimtados por las sobles comillas ('"') obtenemos las **cadenas de caracteres**
@@ -132,6 +134,27 @@ Agrupando los caracteres para formar textos que están delimtados por las sobles
 Hay un ejemplo de cadena que ya conocemos, la que hemos usado en el programa Hola mundo: `"Hola Mundo"`. Estas cadenas se denominan **literales** (porque son cadenas constantes)
 
 Para mostrar cadenas de caracteres por la salida estándar utilizamos la intrucción **print()**, que ya conocemos
+
+En este ejemplo se imprimen **2 cadenas de caracteres literales**: "Esto es una prueba..." y "PROBANDO!!!"
+
+* **Fichero**: 03-cadena-literal.py
+
+```python
+#!/usr/bin/env python3
+
+print("Hola mundo 2")
+``` 
+
+Esta es la **salida** en la **consola integrada** del Visual Code:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-01-Ej-03.png)  
+
+Observamos que cada cadena literal se ha impreso en la consola en **líneas diferentes**
+
+## Caracteres de control
+
+
+
 
 (DEBUG)
 🚧 TODO 🚧
