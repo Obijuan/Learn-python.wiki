@@ -165,7 +165,7 @@ Otro ejemplo de carácter de control es el de **tabulación**, que se representa
 
 En este ejemplo se usan los caracteres de control `\n` y `\t`
 
-* **Fichero**: 03-cadena-literal.py
+* **Fichero**: 04-caracteres-control.py
 
 ```python
 #!/usr/bin/env python3
@@ -180,7 +180,7 @@ Esta es la salida en la consola:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-02-Ej-04.png)  
 
-Observamos cómo los números han distribuido en dos regiones. Ambas están sepadas por un tab. Los números se alinean a la izquierda de cada región
+Observamos cómo los números han distribuido en dos regiones. Ambas están separadas por un tab. Los números se alinean a la izquierda de cada región
 
 (DEBUG)
 🚧 TODO 🚧
