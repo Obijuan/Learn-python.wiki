@@ -94,11 +94,11 @@ Desde el propio VSCode podemos llegar a este terminal sin tener que escribir en 
 
 En esta **animación** se muestra el proceso
 
-(Animación)  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/hello-world-02-terminal-externo.gif)  
+
 
 (DEBUG)
 🚧 TODO 🚧
- * Hay que usar python nombre-prog.py
 
 # OTROS 
 
