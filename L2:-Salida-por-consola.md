@@ -180,7 +180,7 @@ Esta es la salida en la consola:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-02-Ej-04.png)  
 
-Observamos cómo los números han distribuido en dos regiones. Ambas están separadas por un tab. Los números se alinean a la izquierda de cada región
+Observamos cómo los números se han distribuido en dos regiones. Ambas están separadas por un tab. Los números se alinean a la izquierda de cada región
 
 (DEBUG)
 🚧 TODO 🚧
