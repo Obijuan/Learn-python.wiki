@@ -16,6 +16,7 @@
   * [Programa ejecutable en python](#programa-ejecutable-en-python)  
 * [Cadena de caracteres](#cadena-de-caracteres)  
   * [Caracteres visibles](#caracteres-visibles)  
+  * [Caracteres de control](#caracteres-de-control)  
 
 🚧 TODO 🚧
 
