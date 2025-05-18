@@ -245,6 +245,95 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-03-Ej-05.png)  
 
+## Cadenas multilíneas
+
+Existe otra manera de imprimir mensajes multilinea, utilizando como delimitador 3 comillas simples (`"""`). Las cadenas delimitadas de esa forma pueden contener directamente varias líneas, sin tener que poner explícitamente el carácter `\n`
+
+Este es un ejemplo de cadena multilínea
+
+```python
+"""LINEA 1
+LINEA 2
+LINEA 3
+"""
+```
+
+Lo que se imprime son las 3 líneas del apartado anterior:
+
+```
+LINEA 1
+LINEA 2
+LINEA 3
+```
+
+Para hacerlo más legible podríamos definir la cadena de esta manera:
+
+```python
+"""
+LINEA 1
+LINEA 2
+LINEA 3
+"""
+```
+
+Sin embargo esto genera un salto de línea antes de la primera línea (El que está detrás de `"""`). El mensaje impreso sería ahora este:
+
+```
+
+LINEA 1
+LINEA 2
+LINEA 3
+```
+
+Se puede ignorar ese salto de línea colocando el carácter `\` tras las tres comillas:
+
+```python
+"""\
+LINEA 1
+LINEA 2
+LINEA 3
+"""
+```
+
+Todo esto se resumen en el ejemplo 6
+
+* **Fichero**: 06-cadenas-multilinea.py
+
+```python
+#!/usr/bin/env python3
+
+# -- Todas estas impresiones en consola producen
+# -- el mismo resultado
+print("""LINEA 1
+LINEA 2
+LINEA 3
+""")
+
+print("""\
+LINEA 1
+LINEA 2
+LINEA 3
+""")
+
+print(
+    """\
+LINEA 1
+LINEA 2
+LINEA 3
+""")
+
+# -- Si no se pone \, se añade el \n tras """"
+print("""
+LINEA 1
+LINEA 2
+LINEA 3
+""")
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-04-Ej-06.png)  
+
 (DEBUG)
 🚧 TODO 🚧
 
