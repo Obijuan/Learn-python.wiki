@@ -58,7 +58,14 @@ obijuan@JANEL:~/Develop/Learn-python/wiki$ tput lines cols
 
 ## Consola de salida
 
-La pantalla del terminal gráfico es nuestra **consola de salida**. Es el lugar por donde nuestros **programas en python** mostrarán los mensajes de salida
+La pantalla del terminal gráfico es nuestra **consola de salida**. Es el lugar por donde nuestros **programas en python** mostrarán los mensajes que se quieren enseñar al usuario
+
+Cuando se **ejecutan** los programas **desde la terminal**, heredan esta consola de salida, que pasa a llamarse la **salida estándar**. Cuando se usa el comando `print` para generar un mensaje, se saca por su salida estándar. Todos los programas python tiene asociada esta salida estándar
+
+Cuando se ejecutan los programas desde el entorno VSCode, la salida estándar está asociada a una **ventana del VSCode**. Pero desde el punto de vista del programa da igual. Simplemente se sacan mensajes por esta salida estándar
+
+En esta sesión nos centraremos en el **manejo de la pantalla de texto** de nuestra consola de salida
+
 
 (DEBUG)
 🚧 TODO 🚧
