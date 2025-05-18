@@ -118,6 +118,7 @@ Para ejecutarlo simplemente hay que escribir `./02-hola-mundo.py`
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/hello-world-03-ejecucion-directa.png)  
 
+# Cadena de caracteres
 
 (DEBUG)
 🚧 TODO 🚧
@@ -126,18 +127,19 @@ Para ejecutarlo simplemente hay que escribir `./02-hola-mundo.py`
 
 🚧 TODO 🚧
  
-* Impresión en salida estándar: print()
-  * 1er param: Cadena
-  * Mostrar otros parametros (Sep?)
-  * Comportamiento buffer de salida
-  * Carácter "\n". Caracteres visibles / Caracteres de control
-  * Variables de tipo cadena
 * Cadenas
   * Propiedad: Longitud cadena (en caracteres)
   * Cadenas normales: "", '', """ """"
   * Concatenación cadenas: "hola "mundo"
   * Recordar operador \  ("""\)
   
+* Impresión en salida estándar: print()
+  * 1er param: Cadena
+  * Mostrar otros parametros (Sep?)
+  * Comportamiento buffer de salida
+  * Carácter "\n". Caracteres visibles / Caracteres de control
+  * Variables de tipo cadena
+
 
 
 🚧 TODO 🚧
