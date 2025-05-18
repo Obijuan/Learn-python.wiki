@@ -55,6 +55,7 @@ obijuan@JANEL:~/Develop/Learn-python/wiki$ tput lines cols
 80
 ```
 
+## Consola de salida
 
 (DEBUG)
 🚧 TODO 🚧
