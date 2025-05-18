@@ -336,6 +336,42 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-04-Ej-06.png)  
 
+## Cadenas formateadas
+
+Las cadenas formateadas nos permiten crear una cadena a partir de **variables**. Estas variables se meten dentro de la propia cadena como **parámetros**. Las cadenas formateadas comienzan por `f"` o `f'`
+
+En el ejemplo 7 vemos estas cadenas en funcionamiento. Primero se definen las variables, y luego se construye una cadena formateada con todas ellas. Esta cadena se imprime en la consola
+
+* **Fichero**: 07-cadenas-format.py
+
+```python
+#!/usr/bin/env python3
+
+# ----------------------------------
+# -- Ejemplo de cadena formateada
+# ----------------------------------
+
+# -- Definimos las variables
+v1 = 1
+v2 = 1
+suma = v1 + v2
+resta = v1 - v2
+
+# -- Cadena formateada
+cad = f"La suma de {v1} + {v2} es {suma}"
+
+# -- Imprimimos la cadena
+print(cad)
+
+# -- La cadena formateada se puede poner dentro de
+# -- la instruccion de print
+print(f"La resta de {v1} menos {v2} es {resta}")
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-05-Ej-07-format.png)  
+
 ## Longitud de las cadenas, en caracteres
 
 (DEBUG)
