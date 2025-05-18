@@ -126,10 +126,6 @@ Para ejecutarlo simplemente hay que escribir `./02-hola-mundo.py`
 
 🚧 TODO 🚧
  
-* Ejecución directa
-    * Hay que dar permisos ejecución
-    * Añadir el Bang-see??:  ./nombre-prog.py
-    * ¿Probar a ejecutar en consola de texto?
 * Impresión en salida estándar: print()
   * 1er param: Cadena
   * Mostrar otros parametros (Sep?)
