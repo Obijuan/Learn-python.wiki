@@ -21,6 +21,7 @@
   * [Cadenas multilíneas](#cadenas-multil%C3%ADneas)  
   * [Cadenas formateadas](#cadenas-formateadas)  
   * [Longitud de las cadenas, en caracteres](#longitud-de-las-cadenas-en-caracteres)  
+  * [Tipo Str](#tipo-str)  
 * [La función PRINT](#la-funci%C3%B3n-print)  
 
 🚧 TODO 🚧
