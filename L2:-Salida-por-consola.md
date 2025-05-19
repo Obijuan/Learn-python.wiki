@@ -409,6 +409,10 @@ print(f"Cadena {cad5} --> Longitud: {len5}")
 print(f"Cadena {cad6} --> Longitud: {len6}")
 print()
 ```
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-06-Ej-08-len.png)  
+
 # La función PRINT
 
 (DEBUG)
