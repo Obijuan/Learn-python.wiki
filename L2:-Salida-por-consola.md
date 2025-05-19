@@ -99,7 +99,7 @@ Para **ejecutarlo desde el terminal**, al margen del VSCode, lo que hacemos es a
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/hello-world-01-terminal-externo.png)  
 
-Desde el propio VSCode podemos llegar a este terminal sin tener que escribir en la línea de comandos. Hay que situarse sobre el fichero .py, pulsar el botón derecha y seleccionar la opción **Open containing Folder**. Esto nos abre el explorador de ficheros local, que en mi caso es **Nautilus**. Dentro de nautilus pinchamos también el botón derecho y seleccionamos la opción **Open in Terminal**
+Desde el propio VSCode podemos llegar a este terminal sin tener que escribir en la línea de comandos. Hay que situarse sobre el fichero 01-hola_mundo.py, pulsar el botón derecho y seleccionar la opción **Open containing Folder**. Esto nos abre el explorador de ficheros local, que en mi caso es **Nautilus**. Dentro de nautilus pinchamos también el botón derecho y seleccionamos la opción **Open in Terminal**
 
 En esta **animación** se muestra el proceso
 
