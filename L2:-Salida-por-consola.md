@@ -422,7 +422,7 @@ Las **cadenas** son uno de los tipos básicos de python. Para conocer de qué ti
 
 Si lo que le pasamos como argumento a type es una cadena, responde con `<class 'str'>`. Nos indica que el elemento pertenece a la clase str (que es la que define el tipo str)
 
-Esto lo podemos probar directamente desde dentro del intérprete de python, que se ejecuta en el terminal de VSCode
+Esto lo podemos probar directamente desde dentro del intérprete de python, que se ejecuta en el terminal de VSCode. Ejecutamos el comando `type("Hola")`, al que le estamos pasando como parámetro una cadena literal
 
 ```python
 (.venv) obijuan@JANEL:~/Develop/Learn-python$ python
@@ -432,7 +432,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 <class 'str'>
 >>>
 ```
-
+(DEBUG)
+🚧 TODO 🚧
 
 # La función PRINT
 
