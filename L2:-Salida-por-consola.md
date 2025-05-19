@@ -413,6 +413,8 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-06-Ej-08-len.png)  
 
+En el último ejemplo nos fijamos que la longitud de "Hola" es de 5, porque se está contando también el carácter de salto de línea
+
 # La función PRINT
 
 (DEBUG)
