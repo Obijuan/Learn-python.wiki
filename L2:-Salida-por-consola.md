@@ -415,6 +415,24 @@ Este es el resultado:
 
 En el último ejemplo nos fijamos que la longitud de "Hola" es de 5, porque se está contando también el carácter de salto de línea
 
+## Tipo str
+
+Las **cadenas** son uno de los tipos básicos de python. Para conocer de qué tipo es una constante o una variable utilizamos la palabra reservada `type()`
+
+Si lo que le pasamos como argumento a type es una cadena, responde con `<class 'str'>`. Nos indica que el elemento pertenece a la clase str (que es la que define el tipo str)
+
+Esto lo podemos probar directamente desde dentro del intérprete de python, que se ejecuta en el terminal de VSCode
+
+```python
+(.venv) obijuan@JANEL:~/Develop/Learn-python$ python
+Python 3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> type("Hola")
+<class 'str'>
+>>>
+```
+
+
 # La función PRINT
 
 (DEBUG)
