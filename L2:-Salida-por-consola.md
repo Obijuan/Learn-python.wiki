@@ -32,7 +32,7 @@ Empezamos nuestra aventura de **programar en python**. Pero antes, veremos prime
 
 ## La consola
 
-Actualmente los **ordenadores** son **gráficos**, y utilizamos ratones, pantallas táctles y teclados virtuales para **interactuar con las aplicaciones**. Sin embargo, antes de la llegada de los escritorios gráficos, la comunicación entre el usuario y el ordenador se realizaba en **modo texto**, esto es, intercambiando **caracteres**
+Actualmente los **ordenadores** son **gráficos**, y utilizamos ratones, pantallas táctiles y teclados virtuales para **interactuar con las aplicaciones**. Sin embargo, antes de la llegada de los escritorios gráficos, la comunicación entre el usuario y el ordenador se realizaba en **modo texto**, esto es, intercambiando **caracteres**
 
 El usuario escribe **comandos** con el **teclado** y el ordenador responde imprimiendo mensajes en la **pantalla**. La **resolución típica** de las **pantallas de texto** era de **80x24**:  24 líneas de 80 caracteres cada una. Esa resolución se sigue manteniendo en los **terminales** gráficos actuales
 
