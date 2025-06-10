@@ -506,10 +506,8 @@ Este es el resultado:
 🚧 TODO 🚧
   
 * Impresión en salida estándar: print()
-  * 1er param: Cadena
-  * Mostrar otros parametros (Sep?)
+  * Parametro: end
   * Comportamiento buffer de salida
-  * Variables de tipo cadena
 * Métodos de cadenas: https://x.com/Python_Dv/status/1923564629222957219/photo/1
 
 🚧 TODO 🚧
