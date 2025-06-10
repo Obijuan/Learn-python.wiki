@@ -439,6 +439,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 <class 'str'>
 >>>
 ```
+# El operador *
+
 (DEBUG)
 🚧 TODO 🚧
 
