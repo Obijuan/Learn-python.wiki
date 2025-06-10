@@ -80,6 +80,10 @@ En esta sesión nos centraremos en el **manejo de la pantalla de texto** de nues
 
 Puedes encontrar **más información** sobre los terminales y su evolución en la [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
 
+## El cursor
+
+
+
 # Programa Hola Mundo
 
 Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los ficheros python, los **editamos**, los **ejecutamos** y los **depuramos**. Todo esto ya lo vimos en la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode)  
