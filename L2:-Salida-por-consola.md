@@ -518,21 +518,13 @@ Este es el resultado:
 
 🚧 TODO 🚧
 
-* Concepto cursor
 * Concepto código ascii
 * Unicode, UTF8
 * Métodos encode/decode
 * Longitud de una cadena en bytes
-* Salida: Cadenas de caracteres
 * Tipos de cadenas en python
   * raw (b'), format(f'), expresiones regulares...
-  * Comillas, dobles comillas
-  * Cadenas con triples comillas: incluyen saltos de línea
   * Caracteres de escape...
-  * Tamaño de las cadenas
-* Instrucción PRINT
-* Parámetros de print (end, flush...)
-* 
 
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
