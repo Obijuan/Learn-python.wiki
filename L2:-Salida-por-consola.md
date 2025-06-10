@@ -464,8 +464,11 @@ Este es e resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-07-Ej-09-asterisco.png)  
 
-
 # La función PRINT
+
+La función **print** ya la conocemos y la hemos estado usando en los ejemplos anteriores. Vamos a analizar qué otros parámetros tiene
+
+
 
 (DEBUG)  
 🚧 TODO 🚧  
