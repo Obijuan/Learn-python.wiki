@@ -475,9 +475,11 @@ La función **print** ya la conocemos y la hemos estado usando en los ejemplos a
 
 ## Parametro sep: separador de elementos
 
-Podemos imprimir todos los elementos que queramos, separados por una coma (`,`). Estos elementos no sólo pueden ser cadenas (con o sin formato), sino cualquier otra variable, de cualquier tipo. Por defecto, los diferentes elementos se imprimen usando como separador por defecto un espacio
+Podemos imprimir todos los elementos que queramos, pasándolos como argumentos separados por una coma (`,`). Estos elementos no sólo pueden ser cadenas (con o sin formato), sino cualquier otra variable, de cualquier tipo. Por defecto, los diferentes elementos se imprimen usando como separador un espacio
 
 Sin embargo esto lo podemos modificar cambiando el valor de parámetro `sep`, que por defecto vale `" "`
+
+En este ejemplo se muestra 4 elementos, primero usando el separador por defecto (espacio) y luego usando como separador una coma (`,`)
 
 * **Fichero**: 10-operador-sep.py
 
