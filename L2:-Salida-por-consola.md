@@ -474,7 +474,7 @@ La función **print** ya la conocemos y la hemos estado usando en los ejemplos a
 
 Podemos imprimir todos los elementos que queramos, separados por `,`. Estos elementos no sólo pueden ser cadenas (con o sin formato), sino cualquier otra variable, de cualquier tipo. Por defecto, los diferentes elementos se imprimen separador por un espacio
 
-Sin embargo esto lo podemos modificar cambiando el valor de parámetro `sep`, que por defecto vale " "
+Sin embargo esto lo podemos modificar cambiando el valor de parámetro `sep`, que por defecto vale `" "`
 
 * **Fichero**: 10-operador-sep.py
 
