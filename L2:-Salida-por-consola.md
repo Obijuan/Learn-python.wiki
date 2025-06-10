@@ -461,9 +461,7 @@ print('─' * len(cad))
 
 Este es e resultado:
 
-```bash
-
-```
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-07-Ej-09-asterisco.png)  
 
 (DEBUG)
 🚧 TODO 🚧
