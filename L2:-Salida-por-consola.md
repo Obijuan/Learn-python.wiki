@@ -463,7 +463,7 @@ Este es e resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-07-Ej-09-asterisco.png)  
 
-(DEBUG)
+(DEBUG)  
 🚧 TODO 🚧
 
 # La función PRINT
@@ -475,7 +475,6 @@ Este es e resultado:
 
 🚧 TODO 🚧
   
-* El operador * con caracteres
 * Impresión en salida estándar: print()
   * 1er param: Cadena
   * Mostrar otros parametros (Sep?)
