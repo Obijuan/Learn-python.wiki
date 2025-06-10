@@ -136,7 +136,7 @@ Para ejecutarlo hay que escribir `./02-hola-mundo.py`
 
 # Cadenas de caracteres
 
-Los programas se comunican con el usuario mediante el envío de **mensajes** a la salida estándar, que se muestran en la consola de salida. Estos mensajes de texto están compuestos por **caracteres**
+Los programas se comunican con el usuario mediante el envío de **mensajes** a la salida estándar, que se muestran en la consola de salida, en la posición del **cursor**. Estos mensajes de texto están compuestos por **caracteres**
 
 Los caracteres se dividen en dos grandes grupos: **caracteres visibles** y **caracteres de control**
 
