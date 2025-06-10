@@ -472,7 +472,9 @@ Este es e resultado:
 
 La función **print** ya la conocemos y la hemos estado usando en los ejemplos anteriores. Vamos a analizar qué otros parámetros tiene
 
-Podemos imprimir todos los elementos que queramos, separados por `,`. Estos elementos no sólo pueden ser cadenas (con o sin formato), sino cualquier otra variable, de cualquier tipo. Por defecto, los diferentes elementos se imprimen separador por un espacio
+## Parametro sep: separador de elementos
+
+Podemos imprimir todos los elementos que queramos, separados por una coma (`,`). Estos elementos no sólo pueden ser cadenas (con o sin formato), sino cualquier otra variable, de cualquier tipo. Por defecto, los diferentes elementos se imprimen usando como separador por defecto un espacio
 
 Sin embargo esto lo podemos modificar cambiando el valor de parámetro `sep`, que por defecto vale `" "`
 
