@@ -508,6 +508,7 @@ Este es el resultado:
 * Impresión en salida estándar: print()
   * Parametro: end
   * Comportamiento buffer de salida
+  * Parametro: Flush
 * Métodos de cadenas: https://x.com/Python_Dv/status/1923564629222957219/photo/1
 
 🚧 TODO 🚧
