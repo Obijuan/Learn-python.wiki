@@ -439,7 +439,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 <class 'str'>
 >>>
 ```
-# El operador *
+## El operador *
 
 ```python
 #!/usr/bin/env python3
