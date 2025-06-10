@@ -25,6 +25,7 @@
   * [Tipo Str](#tipo-str)  
   * [El operador *](#el-operador-)  
 * [La función PRINT](#la-funci%C3%B3n-print)  
+  * [Parámetro sep: Separador de elementos](#parametro-sep-separador-de-elementos)  
 
 🚧 TODO 🚧
 
