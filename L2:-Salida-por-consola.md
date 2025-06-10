@@ -23,6 +23,7 @@
   * [Cadenas formateadas](#cadenas-formateadas)  
   * [Longitud de las cadenas, en caracteres](#longitud-de-las-cadenas-en-caracteres)  
   * [Tipo Str](#tipo-str)  
+  * [El operador *](#el-operador-)  
 * [La función PRINT](#la-funci%C3%B3n-print)  
 
 🚧 TODO 🚧
