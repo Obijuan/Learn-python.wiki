@@ -444,7 +444,6 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 🚧 TODO 🚧
   
-* Tipo str
 * El operador * con caracteres
 * Impresión en salida estándar: print()
   * 1er param: Cadena
