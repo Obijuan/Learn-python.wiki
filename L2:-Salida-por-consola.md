@@ -442,6 +442,10 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 ## El operador *
 
+El operador `*` se usa para construir una nueva cadena formada por la **repetición** de la cadena original. Así por ejemplo, la cadena `"H" * 3` se transforma en una cadena que tiene 3 caracteres `H`: "HHH"
+
+* **Fichero**: 09-operador-asterisco.py
+
 ```python
 #!/usr/bin/env python3
 
@@ -468,7 +472,31 @@ Este es e resultado:
 
 La función **print** ya la conocemos y la hemos estado usando en los ejemplos anteriores. Vamos a analizar qué otros parámetros tiene
 
+Podemos imprimir todos los elementos que queramos, separados por `,`. Estos elementos no sólo pueden ser cadenas (con o sin formato), sino cualquier otra variable, de cualquier tipo. Por defecto, los diferentes elementos se imprimen separador por un espacio
 
+Sin embargo esto lo podemos modificar cambiando el valor de parámetro `sep`, que por defecto vale " "
+
+* **Fichero**: 10-operador-sep.py
+
+```python
+#!/usr/bin/env python3
+
+cad1 = "Cadena1"
+cad2 = "Cadena2"
+num = 5
+
+# -- Imprimir diferentes objetos usando el separador
+# -- por defecto (un espacio)
+print("Probando", cad1, num, cad2)
+
+# -- Imprimir los mismos objetos pero usando como
+# -- separador una coma (,)
+print("Probando", cad1, num, cad2, sep=",")
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-01-Ej-10-sep.png)  
 
 (DEBUG)  
 🚧 TODO 🚧  
