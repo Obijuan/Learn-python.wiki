@@ -542,12 +542,18 @@ Este es el resultado:
 (DEBUG)  
 🚧 TODO 🚧  
 
+* Los caracteres se envían uno a uno a un buffer, en vez de directamente a la pantalla
+* Cuando se recibe el carácter '\n'  el buffer se vuelca en la pantalla
+* Mientas no se reciba '\n' el bufferf crece y acumula caracteres
+* Mediante el parámetro flush forzamos a que se vuelque el buffer. Utiliza para imprimir barras de prograso, o impresiones carácter a carácter
+* dibujo del buffer... (pensar)  
+
+
 # OTROS 
 
 🚧 TODO 🚧
   
 * Impresión en salida estándar: print()
-  * Parametro: end
   * Comportamiento buffer de salida
   * Parametro: Flush
 * Métodos de cadenas: https://x.com/Python_Dv/status/1923564629222957219/photo/1
