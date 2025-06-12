@@ -549,6 +549,12 @@ En esta **animación** se muestra el funcionamiento. Los caracteres se almacenan
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-04-buffer-anim.gif)   
 
+El buffer también se vacía, volcándose en la pantalla, cuando recibe la orden **flush**
+
+## El parámetro flush
+
+En cualquier momento, sin necesidad de que llegue un carácter `\n`, si se hace un **print** con el parámetro `flush` a `True`, se vuelca el buffer en la pantalla (y se vacía)
+
 (DEBUG)  
 🚧 TODO 🚧  
 
