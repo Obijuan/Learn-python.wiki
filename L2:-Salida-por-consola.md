@@ -28,6 +28,7 @@
   * [Parámetro sep: Separador de elementos](#parametro-sep-separador-de-elementos)  
   * [Parámetro end: Terminador de líneas](#parametro-end-terminador-de-l%C3%ADneas)  
   * [El buffer de salida](#el-buffer-de-salida)  
+  * [El parámetro flush](#el-par%C3%A1metro-flush)  
 
 🚧 TODO 🚧
 
