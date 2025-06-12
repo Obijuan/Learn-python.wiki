@@ -510,7 +510,31 @@ Cuando la instrucción print ha terminado de imprimir todos los elementos pasado
 
 Sin embargo, con el parámetro `end` podemos indicar que se escriba otro carácter diferente al final, o incluso que no se escriba ninguno
 
+* **Fichero**: 11-print-end.py
 
+```python
+#!/usr/bin/env python3
+
+print()
+print("Terminador de línea por defecto:")
+print("Hola")
+print("Mundo")
+
+print()
+print("Impresiones sin terminador")
+print("Hola", end='')
+print("Mundo")
+
+print()
+print("Impresiones con Otro terminador")
+print("Hola", end='*')
+print("Mundo")
+print()
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-02-Ej-11-end.png)  
 
 (DEBUG)  
 🚧 TODO 🚧  
