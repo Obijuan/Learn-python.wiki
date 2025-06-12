@@ -536,6 +536,8 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-02-Ej-11-end.png)  
 
+## El buffer de salida
+
 (DEBUG)  
 🚧 TODO 🚧  
 
