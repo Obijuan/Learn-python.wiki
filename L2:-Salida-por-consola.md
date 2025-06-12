@@ -539,6 +539,8 @@ Este es el resultado:
 
 ## El buffer de salida
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-03-buffer.svg)   
+
 (DEBUG)  
 🚧 TODO 🚧  
 
