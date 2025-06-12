@@ -506,6 +506,12 @@ Este es el resultado:
 
 ## Parametro end: terminador de líneas
 
+Cuando la instrucción print ha terminado de imprimir todos los elementos pasados como parámetros, añade un **carácter final de terminación**, que por defecto es `\n` (Salto de línea). Es decir, que por defecto, print imprime un mensaje y realiza un **salto de línea**, para que el siguiente print se produzca en la siguiente línea
+
+Sin embargo, con el parámetro `end` podemos indicar que se escriba otro carácter diferente al final, o incluso que no se escriba ninguno
+
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
