@@ -556,6 +556,10 @@ El buffer también se vacía, volcándose en la pantalla, cuando recibe la orden
 
 En cualquier momento, sin necesidad de que llegue un carácter `\n`, si se hace un **print** con el parámetro `flush` a `True`, se vuelca el buffer en la pantalla (y se vacía)
 
+Esto resulta útil para crear barras de progreso o **animaciones**
+
+(Ejemplo)  
+
 (DEBUG)  
 🚧 TODO 🚧  
 
