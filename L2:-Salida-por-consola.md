@@ -539,7 +539,15 @@ Este es el resultado:
 
 ## El buffer de salida
 
+La impresiones de mensaje en la pantalla se realizan a través del **sistema operativo**. La instrucción `print` envía la cadena de caracteres al sistema operativo, y éste la procesa **carácter a carácter**. Pero en vez de imprimir carácter a carácter, el sistema operativo los almacena en un **buffer**
+
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-03-buffer.svg)   
+
+Cuando se recibe el carácter `\n` (salto de línea) el sistema operativo vuelca el buffer en la pantalla, imprimendo toda la cadena "de golpe". Esto se hace así para que sea más eficiente
+
+En esta **animación** se muestra el funcionamiento. Los caracteres se almacenan en el buffer según llegan, y sólo cuando se recibe `\n` se envían a la pantalla
+
+(Animación)  
 
 (DEBUG)  
 🚧 TODO 🚧  
