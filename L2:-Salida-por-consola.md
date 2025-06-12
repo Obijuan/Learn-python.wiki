@@ -503,6 +503,8 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-01-Ej-10-sep.png)  
 
+## Parametro end: terminador de líneas
+
 (DEBUG)  
 🚧 TODO 🚧  
 
