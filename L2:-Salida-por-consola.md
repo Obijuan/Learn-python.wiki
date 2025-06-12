@@ -547,7 +547,7 @@ Cuando se recibe el carácter `\n` (salto de línea) el sistema operativo vuelca
 
 En esta **animación** se muestra el funcionamiento. Los caracteres se almacenan en el buffer según llegan, y sólo cuando se recibe `\n` se envían a la pantalla
 
-(Animación)  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-04-buffer-anim.gif)   
 
 (DEBUG)  
 🚧 TODO 🚧  
