@@ -490,13 +490,39 @@ En este ejemplo se imprimen 4 cadenas "Hola", a razón de una por segundo
 * **Fichero**: test-time.py
 
 ```python
+#!/usr/bin/env python3
 
+# -- Importar el módulo time
+import time
+
+
+# -- Imprimir primer mensaje
+print()
+print("hola")
+
+# -- Esperar un segundo
+time.sleep(1)
+
+# -- Imprimir el segundo mensaje
+print("hola")
+
+# -- Esperar otro segundo
+time.sleep(1)
+
+# -- Imprimir tercer mensaje
+print("hola")
+
+# -- Hacer la última pausa
+time.sleep(1)
+
+# -- Imprimir el cuarto mensaje
+print("hola")
+print()
 ```
+En esta **animación** se muestra el resultado
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/time-01-ej.gif)  
 
-
-(DEBUG)  
-🚧 TODO 🚧  
 
 # La función PRINT
 
