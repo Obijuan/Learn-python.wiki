@@ -683,7 +683,7 @@ print()
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-05-progess-bar-anim.gif)  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-06-progess-bar-anim.gif)  
 
 ¡Ahora si! Cada vez que se imprime un asterisco se visualiza en la pantalla, y hasta que no pasa un segundo no se muestra el siguiente. Ya sabemos cómo utilizar el parámetro `flush`. Nos resultará muy útil de ahora en adelante
 
