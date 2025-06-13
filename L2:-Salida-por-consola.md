@@ -653,9 +653,39 @@ El problema está en el **buffer**. Según se imprimen los caracteres, como no l
 
 ¿Cómo lo solucionamos?. En cada impresión de carácter hay que añadir el parámetro `flush=True` para que el buffer se vuelque en la pantalla, y se vea el carácter. Este es el nuevo programa
 
+* **Fichero**: 13-print-progress.py
 
+```python
+#!/usr/bin/env python3
 
-(Ejemplo)  
+import time
+
+# -- Imprimir un carácter, sin salto de línea
+print('*', end='', flush=True)
+
+# -- Pausa
+time.sleep(1)
+
+# -- Lo mismo: Impresión + pausa
+print('*', end='', flush=True)
+time.sleep(1)
+
+# -- Impresión + pausa
+print('*', end='', flush=True)
+time.sleep(1)
+
+# -- Impresión + pausa
+print('*', end='', flush=True)
+time.sleep(1)
+
+print()
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-05-progess-bar-anim.gif)  
+
+¡Ahora si! Cada vez que se imprime un asterisco se visualiza en la pantalla, y hasta que no pasa un segundo no se muestra el siguiente. Ya sabemos cómo utilizar el parámetro `flush`. Nos resultará muy útil de ahora en adelante
 
 (DEBUG)  
 🚧 TODO 🚧  
