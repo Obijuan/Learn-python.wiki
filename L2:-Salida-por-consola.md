@@ -687,8 +687,16 @@ Este es el resultado:
 
 ¡Ahora si! Cada vez que se imprime un asterisco se visualiza en la pantalla, y hasta que no pasa un segundo no se muestra el siguiente. Ya sabemos cómo utilizar el parámetro `flush`. Nos resultará muy útil de ahora en adelante
 
+# Cadenas de caracteres II
+
+Ya conocemos las cadenas de caracteres **normales** y las **formateadas**. Por ejemplo `"Hola"` es una cadena de texto normal, formada por 4 caracteres, mientras que `f'valor: {a}'` es una **cadena de texto formateada**. A priori no sabemos su valor concreto, sino que depende de la variable `a`, que puede ser otra cadena, un número o cualquier otro objeto
+
 (DEBUG)  
 🚧 TODO 🚧  
+
+* Cadenas crudas: r''
+* Cadenas de bytes: b''
+
 
 
 # OTROS 
