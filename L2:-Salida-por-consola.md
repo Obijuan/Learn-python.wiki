@@ -645,6 +645,14 @@ print()
 
 En esta **animación** vemos el funcionamiento:
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-05-progess-bar-anim.gif)  
+
+¿Qué está pasando? ¡¡No vemos la barra de progreso!!  
+
+El problema está en el **buffer**. Según se imprimen los caracteres, como no llega el carácter `\n` porque lo hemos eliminado, los caracteres se están guardando en el buffer a razón de 1 por segundo, PERO NO SE MUESTRAN EN PANTALLA
+
+¿Cómo lo solucionamos?. En cada impresión de carácter hay que añadir el parámetro `flush=True` para que el buffer se vuelque en la pantalla, y se vea el carácter. Este es el nuevo programa
+
 
 
 (Ejemplo)  
