@@ -31,6 +31,7 @@
   * [Parámetro end: Terminador de líneas](#parametro-end-terminador-de-l%C3%ADneas)  
   * [El buffer de salida](#el-buffer-de-salida)  
   * [El parámetro flush](#el-par%C3%A1metro-flush)  
+* [Cadenas de caracteres II](#cadenas-de-caracteres-ii)  
 
 🚧 TODO 🚧
 
