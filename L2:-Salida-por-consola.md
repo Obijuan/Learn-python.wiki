@@ -25,6 +25,7 @@
   * [Tipo Str](#tipo-str)  
   * [El operador *](#el-operador-)  
 * [El módulo time](#el-m%C3%B3dulo-time)  
+  * [La función sleep](#la-funci%C3%B3n-sleep)  
 * [La función PRINT](#la-funci%C3%B3n-print)  
   * [Parámetro sep: Separador de elementos](#parametro-sep-separador-de-elementos)  
   * [Parámetro end: Terminador de líneas](#parametro-end-terminador-de-l%C3%ADneas)  
