@@ -820,6 +820,10 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 # Codificación de caracteres
 
+Los humanos usamos los caracteres para construir palabras y frases. Para noostros son **símbolos gráficos**, que podemos escribir sobre superficies como papel, pizarra, etc... Sin embargo, los ordenadores sólo trabajan internamente con **números**. Todo, absolutamente todo, se tiene que convertir a números para que los ordenadores lo procesen. Las imágenes son números. Los sonidos son números. Las aplicaciones son números... **¡los caracteres son números!**
+
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
