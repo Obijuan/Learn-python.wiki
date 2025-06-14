@@ -745,9 +745,40 @@ A
 >>>
 ```
 
-En este ejemplo utilizamos el caraćter especial `\b` para generar una animación de una cuenta atrás desde 3 hasta 0. Cada vez que se imprime un dígito se imprime el carácter de retroceso `\b` para que el cursor retroceda un carácter y el siguiente número se sobreescriba sobre el anterior
+En este ejemplo utilizamos el caraćter especial `\b` para generar una animación de una cuenta atrás desde 3 hasta 0. Antes de imprimir un dígito se imprime el carácter de retroceso `\b` para que el cursor retroceda un carácter y el siguiente número se sobreescriba sobre el anterior
 
+* **Fichero**: 14-print-countdown.py 
 
+```python
+#!/usr/bin/env python3
+
+import time
+
+# -- Imprimir primer digito de la cuenta atrás
+# -- Y retroceder el cursor una posición
+print('3', end='', flush=True)
+
+# -- Pausa
+time.sleep(1)
+
+# -- Imprimir segundo dígito de la cuenta atrás
+print('\b2', end='', flush=True)
+time.sleep(1)
+
+# -- Impresión tercer dígito de la cuenta atrás
+print('\b1', end='', flush=True)
+time.sleep(1)
+
+# -- Impresión + pausa
+print('\b0', end='', flush=True)
+time.sleep(1)
+
+print()
+```
+
+Este es el resultado:
+
+(Animación)  
 
 (DEBUG)  
 🚧 TODO 🚧  
