@@ -836,7 +836,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 * Concepto código ascii
 * Unicode, UTF8
 * Métodos encode/decode
-
+  * "ñ".encode()
 
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
