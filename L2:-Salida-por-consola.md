@@ -697,7 +697,7 @@ Veremos dos nuevos tipos de cadenas: las **cadenas tipo raw** (crudas) y las **c
 
 ## Carácter especial \
 
-El carácter `\` es **especial**. Se denomina **carácter de escape** (no confundir con la secuencia de escape que veremos más adelante)  
+El carácter `\` es **especial**. Se denomina **carácter de escape** (no confundir con la secuencia de escape que veremos más adelante). Es el carácter que usamos para definir otros **caracteres especiales**, como por ejemplo el **salto de línea** `\n` o la **tabulación** `\t`
 
 (DEBUG)  
 🚧 TODO 🚧  
