@@ -32,6 +32,7 @@
   * [El buffer de salida](#el-buffer-de-salida)  
   * [El parámetro flush](#el-par%C3%A1metro-flush)  
 * [Cadenas de caracteres II](#cadenas-de-caracteres-ii)  
+  * [Carácter especial \](#car%C3%A1cter-especial-)  
 
 🚧 TODO 🚧
 
