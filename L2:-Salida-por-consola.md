@@ -33,6 +33,7 @@
   * [El parámetro flush](#el-par%C3%A1metro-flush)  
 * [Cadenas de caracteres II](#cadenas-de-caracteres-ii)  
   * [Carácter especial \\](#car%C3%A1cter-especial-)  
+  * [Cadenas crudas (raw)](#cadenas-crudas-raw)  
 
 🚧 TODO 🚧
 
