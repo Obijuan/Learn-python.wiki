@@ -805,7 +805,7 @@ Comandos especiales: \x41 \n \r \t \b
 
 Para comunicarnos con el usuario utilizamos las **cadenas normales** que ya conocemos. Están formadas por **caracteres**. Sin embargo, cuando estamos trabajando con **sistemas empotrados** o a **bajo nivel** nos interesa conocer el **tamaño real en bytes** de las cadenas. También, la mayoría de periféricos a bajo nivel, como el puerto serie, trabajan a nivel de bytes. Lo que se recibe desde estos dispositivos son **cadenas de bytes**. En realidad no son más que bytes concatenados, uno detrás de otro
 
-En python las cadenas de bytes empiezan por el prefijo `b'`. Por ejemplo, tras la lectura de datos de un periférico, podemos obtener una cadena de bytes como esta: ´b'\x00\x40\x5A'´. Si calculamos su longitud nos devolverá 3:
+En python las cadenas de bytes empiezan por el prefijo `b'`. Por ejemplo, tras la lectura de datos de un periférico, podemos obtener una cadena de bytes como esta: `b'\x00\x40\x5A'`. Si calculamos su longitud nos devolverá 3:
 
 ```python
 (.venv) obijuan@JANEL:~/Develop/Learn-python$ python
