@@ -843,6 +843,7 @@ Esta representación de caracteres mediante números la llamamamos **codificaci�
 * Unicode, UTF8
 * Métodos encode/decode
   * "ñ".encode()
+  * Punto de código unicode
 
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
