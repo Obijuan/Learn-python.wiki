@@ -34,6 +34,7 @@
 * [Cadenas de caracteres II](#cadenas-de-caracteres-ii)  
   * [Carácter especial \\](#car%C3%A1cter-especial-)  
   * [Cadenas crudas (raw)](#cadenas-crudas-raw)  
+  * [Cadenas de bytes](#cadenas-de-bytes)  
 
 🚧 TODO 🚧
 
