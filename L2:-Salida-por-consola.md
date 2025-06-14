@@ -783,6 +783,10 @@ Este es el resultado:
 
 ## Cadenas crudas (raw)
 
+Las **cadenas crudas** (raw) ignoran el carácter de espape `\` y lo tratan como un carácter normal. Se identifican mediante el prefijo `r` al comienzo de la cadena. Por ejemplo, vamos a imprimir la cadena cruda `r'\n'`:
+
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
