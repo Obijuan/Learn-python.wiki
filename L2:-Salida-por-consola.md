@@ -817,10 +817,10 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> 
 ```
 
+# Codificación de caracteres
+
 (DEBUG)  
 🚧 TODO 🚧  
-
-* Cadenas de bytes: b''
 
 
 
