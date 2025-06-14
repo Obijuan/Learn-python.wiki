@@ -699,6 +699,44 @@ Veremos dos nuevos tipos de cadenas: las **cadenas tipo raw** (crudas) y las **c
 
 El carácter `\` es **especial**. Se denomina **carácter de escape** (no confundir con la secuencia de escape que veremos más adelante). Es el carácter que usamos para definir otros **caracteres especiales**, como por ejemplo el **salto de línea** `\n` o la **tabulación** `\t`
 
+¿Qué ocurre si intentamos imprimir únicamente este carácter?. Vamos a probarlo. Abrimos el intérprete de python. Esto es lo que ocurre
+
+```python
+(.venv) obijuan@JANEL:~/Develop/Learn-python$ python
+Python 3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> print("\")
+  File "<stdin>", line 1
+    print("\")
+          ^
+SyntaxError: unterminated string literal (detected at line 1)
+>>> 
+```
+
+Se produce un error. Esto es debido a que `\` es especial. Tras este carácter se espera que venga otro, que define el carácter final a mostrar. ¿Cómo podemos entonces imprimir sólo el carácter `\`? Hay que utilizar esta secuencia especial: `\\`:
+
+```python
+Python 3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> print("\\")
+\
+>>>
+```
+
+En la siguiente **tabla** se definen algunos de los **caracteres especiales**:
+
+| Secuencia | Carácter que representa | Descripción |
+|-----------|-------------------------| ------------|
+| \\        |  `\`                    | Barra invertida |
+| \"        |  `"`                    | Comillas dobles |
+| \n        |  `\n`                   | Salto de liena  |
+| \r        |  `\r`                   | Retorno de carro |
+| \t        |  `\t`                   | Tabulación horizontal |
+| \b        |  `\b`                   | Backspace: Retroceso del cursor |
+
+
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
