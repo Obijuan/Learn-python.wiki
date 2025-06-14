@@ -836,10 +836,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 * Concepto código ascii
 * Unicode, UTF8
 * Métodos encode/decode
-* Longitud de una cadena en bytes
-* Tipos de cadenas en python
-  * bytes (b'), Crudas (raw) r'', expresiones regulares...
-  * Caracteres de escape...
+
 
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
