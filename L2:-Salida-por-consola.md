@@ -697,6 +697,8 @@ Veremos dos nuevos tipos de cadenas: las **cadenas tipo raw** (crudas) y las **c
 
 ## Carácter especial \
 
+El carácter `\` es **especial**. Se denomina **carácter de escape** (no confundir con la secuencia de escape que veremos más adelante)  
+
 (DEBUG)  
 🚧 TODO 🚧  
 
