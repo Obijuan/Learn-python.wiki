@@ -36,6 +36,7 @@
   * [Cadenas crudas (raw)](#cadenas-crudas-raw)  
   * [Cadenas de bytes](#cadenas-de-bytes)  
 * [Codificación de caracteres](#codificaci%C3%B3n-de-caracteres)  
+  * [Unicode](#unicode)  
 
 🚧 TODO 🚧
 
