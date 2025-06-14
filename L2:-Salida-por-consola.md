@@ -785,12 +785,26 @@ Este es el resultado:
 
 Las **cadenas crudas** (raw) ignoran el carácter de espape `\` y lo tratan como un carácter normal. Se identifican mediante el prefijo `r` al comienzo de la cadena. Por ejemplo, vamos a imprimir la cadena cruda `r'\n'`:
 
+```python
+>>> print(r'\n')
+\n
+>>>
+```
 
+Observamos que NO SE IMPRIME UN SALTO DE LÍNEA, sino los caracteres `\` y `n`
+
+Vamos a probar más ejemplos:
+
+```python
+>>> print(r'Comandos especiales: \x41 \n \r \t \b')
+Comandos especiales: \x41 \n \r \t \b
+```
+
+## Cadenas de bytes
 
 (DEBUG)  
 🚧 TODO 🚧  
 
-* Cadenas crudas: r''
 * Cadenas de bytes: b''
 
 
