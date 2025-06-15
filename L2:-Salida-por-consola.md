@@ -935,6 +935,39 @@ Este es el resultado:
 
 ## La funcion ord()
 
+La **función ord()** es la inversa de `chr()`. Es también una función del núcleo de python, que se puede usar sin tener que importar ningún módulo adicional. Se le pasa como argumento una cadena con un carácter y devuelve el punto de código unicode
+
+En este ejemplo se parte de los mismos caracteres anteriores, y se calculan sus códigos, que se imprimen en hexadecimal
+
+* **Fichero**: 16-unicode-ord.py 
+
+```python
+#!/usr/bin/env python3
+
+# -- Caracteres
+car1 = 'A'
+car2 = 'Ñ'
+car3 = '░'
+car4 = '🙂'
+
+# -- Calcular su código unicode
+cod1 = ord(car1)
+cod2 = ord(car2)
+cod3 = ord(car3)
+cod4 = ord(car4)
+
+print("\nCodigos UNICODE")
+print(f"• {car1} ➜ U+{cod1:X}")
+print(f"• {car2} ➜ U+{cod2:X}")
+print(f"• {car3} ➜ U+{cod3:X}")
+print(f"• {car4} ➜ U+{cod4:X}")
+print()
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/unicode-02-Ej-16-ord.png)  
+
 (DEBUG)  
 🚧 TODO 🚧  
 
