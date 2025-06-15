@@ -845,6 +845,7 @@ Esta representación de caracteres mediante números la llamamamos **codificaci�
   * "ñ".encode()
   * Punto de código unicode
   * https://en.wikipedia.org/wiki/List_of_Unicode_characters
+  * https://symbl.cc/es/unicode-table/
 
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
