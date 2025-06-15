@@ -850,9 +850,9 @@ En este enlace se puede encontrar la **tabla completa** con TODOS los caracteres
 
 ## Código ASCII
 
-El código ASCII fue el primer estándar para la representación de los caracteres. Es un código de 7 bits (que permite representar 128 caracteres). Los 32 primeros caracteres (del 0 al 31) son **caracteres de control** (no visibles). Incluye las letras  minúsuculas, mayúsculas, números, operaciones matemáticas y símbolos de puntuación. NO INCLUYE la ñ y ni los caracteres con acento
+El **código ASCII** fue el primer estándar para la representación de los caracteres. Es un código de **7 bits** (que permite representar 128 caracteres). Los 32 primeros caracteres (del 0 al 31) son **caracteres de control** (no visibles). Incluye las letras  minúsuculas, mayúsculas, números, operaciones matemáticas y símbolos de puntuación. NO INCLUYE la ñ y ni los caracteres con acento
 
-El código ASCII está integrado en Unicode, en los primeros 128 puntos de código (U+0000 hasta U-007F). Se ha hecho así para que sean compatibles
+El código ASCII **está integrado en Unicode**, en los primeros 128 puntos de código (U+0000 hasta U-007F). Se ha hecho así para que sean compatibles
 
 Puedes encontrar más información sobre el código ASCII en el apartado [Código ascii](https://github.com/Obijuan/Learn-computers/wiki/Terminales#c%C3%B3digo-ascii) del Cuaderno Técnico sobre terminales: De la pluma al terminal
 
