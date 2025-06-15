@@ -1014,6 +1014,8 @@ El método **decode()** es el contrario a **encode()**. Convierte una cadena de 
 >>>
 ```
 
+# Métodos de cadena
+
 (DEBUG)  
 🚧 TODO 🚧  
 
