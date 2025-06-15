@@ -853,6 +853,7 @@ En este enlace se puede encontrar la **tabla completa** con TODOS los caracteres
 (DEBUG)  
 🚧 TODO 🚧  
 
+Puedes encontrar más información sobre el código ASCII en el apartado [Código ascii](https://github.com/Obijuan/Learn-computers/wiki/Terminales#c%C3%B3digo-ascii) del Cuaderno Técnico sobre terminales: De la pluma al terminal
 
 # OTROS 
 
