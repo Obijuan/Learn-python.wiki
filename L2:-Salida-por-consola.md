@@ -38,6 +38,7 @@
 * [Codificación de caracteres](#codificaci%C3%B3n-de-caracteres)  
   * [Unicode](#unicode)  
   * [Código ASCII](#c%C3%B3digo-ascii)  
+    * [Las funciones chr() y ord()](#las-funciones-chr-y-ord)  
 
 🚧 TODO 🚧
 
