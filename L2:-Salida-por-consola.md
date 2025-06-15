@@ -1020,7 +1020,15 @@ El método **decode()** es el contrario a **encode()**. Convierte una cadena de 
 (DEBUG)  
 🚧 TODO 🚧  
 
-
+* upper()
+* lower()
+* strip()
+* startwith()
+* endwith()
+* split()
+* join()
+* replace()
+* find()
 
 # OTROS 
 
