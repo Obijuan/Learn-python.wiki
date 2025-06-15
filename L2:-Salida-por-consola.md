@@ -39,6 +39,7 @@
   * [Unicode](#unicode)  
   * [Código ASCII](#c%C3%B3digo-ascii)  
   * [La función chr()](#la-funcion-chr)  
+  * [La función ord()](#la-funcion-ord)  
 
 🚧 TODO 🚧
 
