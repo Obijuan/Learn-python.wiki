@@ -1027,11 +1027,6 @@ El método **decode()** es el contrario a **encode()**. Convierte una cadena de 
 
 🚧 TODO 🚧
 
-* UTF8
-* Métodos encode/decode
-  * "ñ".encode()
-
-
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
 * https://ecma-international.org/wp-content/uploads/ECMA-48_5th_edition_june_1991.pdf
