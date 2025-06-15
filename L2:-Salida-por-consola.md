@@ -971,7 +971,18 @@ Este es el resultado:
 
 ## Codificación UTF8
 
+El código UNICODE es **Abstracto**. Asigna un número a cada carácter. Sin embargo, este número **NO SE USA** directamente para representar los caracteres. Se transforma a otro código más adecuado. Uno de los más extendidos y utilizados es lo que se conoce como [codificación UTF-8](https://es.wikipedia.org/wiki/UTF-8)  
 
+La mayoría de los caracteres se pueden representar con el código ASCII, es decir, que sólo se necesita 1 byte para su prepresentación. Por eso, en UTF-8 los caracteres del código ascii se codifican con sus correspondientes código ASCII. El resto de caracteres se codifican con más de 1 byte. Pero lo mejor es ver algunos ejemplos
+
+| Caracter | Código Unicode | UTF8                | Tamaño UTF8 |
+|----------|----------------|---------------------|-------------|
+|   A      |  U+0041        | 0x41                | 1 byte      |
+|   Ñ      |  U+00D1        | 0xc3 0x91           | 2 bytes     |
+|   ░      |  U+2591        | 0xe2 0x96 0x91      | 3 bytes     |
+|   🙂     |  U+1F642       | 0xf0 0x9f 0x99 0x82 | 4 bytes     |
+
+Como vemos, hay caracteres que ocupan 1 byte, 2 bytes, 3 bytes ó 4 bytes
 
 (DEBUG)  
 🚧 TODO 🚧  
