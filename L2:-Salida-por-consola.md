@@ -968,6 +968,10 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/unicode-02-Ej-16-ord.png)  
 
+## Codificación UTF8
+
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
