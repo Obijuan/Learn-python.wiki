@@ -987,6 +987,10 @@ Como vemos, hay caracteres que ocupan 1 byte, 2 bytes, 3 bytes ó 4 bytes
 
 ## Método encode()
 
+Las cadenas tienen un **método** llamado `encode()` que generan una **cadena nueva de bytes** con la codificación indicada. Si no se indica nada, por defecto se codifica en UTF8
+
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
