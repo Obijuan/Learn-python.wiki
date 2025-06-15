@@ -858,6 +858,11 @@ El código ASCII **está integrado en Unicode**, en los primeros 128 puntos de c
 
 Puedes encontrar más información sobre el código ASCII en el apartado [Código ascii](https://github.com/Obijuan/Learn-computers/wiki/Terminales#c%C3%B3digo-ascii) del Cuaderno Técnico sobre terminales: De la pluma al terminal
 
+## Conversión a hexadecimal
+
+(DEBUG)  
+🚧 TODO 🚧  
+
 ## La funcion chr()
 
 La función `chr()` forma parte del núcleo de python, por lo que no es necesario importar ningún módulo para utilizarla. Esta función toma como entrada un **punto de código unicode** y devuelve una **cadena** con el carácter unicode correspondiente
