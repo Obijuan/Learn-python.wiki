@@ -41,6 +41,7 @@
   * [Conversión a hexadecimal](#conversi%C3%B3n-a-hexadecimal)  
   * [La función chr()](#la-funcion-chr)  
   * [La función ord()](#la-funcion-ord)  
+  * [Codificación UTF-8](#codificaci%C3%B3n-utf8)  
 
 🚧 TODO 🚧
 
