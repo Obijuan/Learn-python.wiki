@@ -989,7 +989,20 @@ Como vemos, hay caracteres que ocupan 1 byte, 2 bytes, 3 bytes ó 4 bytes
 
 Las cadenas tienen un **método** llamado `encode()` que generan una **cadena nueva de bytes** con la codificación indicada. Si no se indica nada, por defecto se codifica en UTF8
 
+En este ejemplo almacenamos la cadena `"Hola🙂"` en la variable `cad`, la convertimos a cadena de bytes y calculamos su **Longitud en bytes**
 
+```python
+>>> cad = "Hola🙂"
+>>> cad.encode()
+b'Hola\xf0\x9f\x99\x82'
+>>> len(cad.encode())
+8
+>>> 
+``` 
+
+Cuando estamos trabajando a bajo nivel, y queremos por ejemplo enviar una cadena a un dispositivo externo por el puerto serie, hay que convertir la cadena primero a bytes, y luego enviar los bytes uno a uno. Esa es la principal utilidad del método **encode()**
+
+## Método decode()
 
 (DEBUG)  
 🚧 TODO 🚧  
