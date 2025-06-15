@@ -857,7 +857,7 @@ El código ASCII **está integrado en Unicode**, en los primeros 128 puntos de c
 
 Puedes encontrar más información sobre el código ASCII en el apartado [Código ascii](https://github.com/Obijuan/Learn-computers/wiki/Terminales#c%C3%B3digo-ascii) del Cuaderno Técnico sobre terminales: De la pluma al terminal
 
-### Las funciones chr() y ord()
+## La funcion chr()
 
 (DEBUG)  
 🚧 TODO 🚧  
