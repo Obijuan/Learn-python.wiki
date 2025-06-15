@@ -42,6 +42,7 @@
   * [La función chr()](#la-funcion-chr)  
   * [La función ord()](#la-funcion-ord)  
   * [Codificación UTF-8](#codificaci%C3%B3n-utf8)  
+  * [Método encode()](#m%C3%A9todo-encode)  
 
 🚧 TODO 🚧
 
