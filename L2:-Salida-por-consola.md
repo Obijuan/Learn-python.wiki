@@ -1005,6 +1005,15 @@ Cuando estamos trabajando a bajo nivel, y queremos por ejemplo enviar una cadena
 
 ## Método decode()
 
+El método **decode()** es el contrario a **encode()**. Convierte una cadena de bytes a su equivalente cadena normal. Su principal utilidad es para obtener cadenas recibidas de un dispositivo externo por puerto serie. Lo que se reciben son los bytes, y con el método **decode()** se convierten en su cadena correspondiente
+
+```python
+>>> cad = b'Hola\xf0\x9f\x99\x82'
+>>> cad.decode()
+'Hola🙂'
+>>>
+```
+
 (DEBUG)  
 🚧 TODO 🚧  
 
