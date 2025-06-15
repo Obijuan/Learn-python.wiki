@@ -847,6 +847,8 @@ Estos son algunos ejemplos de caracteres y sus **puntos de código** correspondi
 
 En este enlace se puede encontrar la **tabla completa** con TODOS los caracteres unicode: https://symbl.cc/es/unicode-table/
 
+## Código ASCII
+
 (DEBUG)  
 🚧 TODO 🚧  
 
