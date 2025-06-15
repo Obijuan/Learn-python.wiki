@@ -827,6 +827,25 @@ Esta representación de caracteres mediante números la llamamamos **codificaci�
 
 ## Unicode
 
+El estándard [unicode](https://es.wikipedia.org/wiki/Unicode) define más de **medio millón de símbolos**. Incluye los caracteres de todas las lenguas, números, símbolos matemáticos, emoticonos, símbolos para dibujar recuadros...
+
+Unicode asigna un **nombre** a cada carácter y un **código**, denominado **punto de código** (code point). Los puntos de código se denotan mediante el prefijo `U+` seguido del código en hexadecimal
+
+Estos son algunos ejemplos de caracteres y sus **puntos de código** correspondientes
+
+| Caracter | Punto de código | Descripción |
+|----------|-----------------|-------------|
+|  \n      |    U+000A       | Salto de línea (No visible)  |    
+|  A       |    U+0041       | Letra A mayúscula            |
+|  a       |    U+0061       | Letra a minúscula            |
+|  Ñ       |    U+00D1       | Letra Ñ mayúscula            |
+|  á       |    U+00E1       | Letra a acentuada            |
+|  ñ       |    U+00F1       | Letra ñ minúscula            |
+|  ─       |    U+2500       | Línea horizontal. Dibujo de recuadros |
+|  ░       |    U+2591       | Carácter de relleno          |
+| 🙂       |    U+1F642      | Emijo: carita sonriente      |
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
