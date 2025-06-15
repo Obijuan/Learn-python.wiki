@@ -845,6 +845,7 @@ Estos son algunos ejemplos de caracteres y sus **puntos de código** correspondi
 |  ░       |    U+2591       | Carácter de relleno          |
 | 🙂       |    U+1F642      | Emijo: carita sonriente      |
 
+En este enlace se puede encontrar la **tabla completa** con TODOS los caracteres unicode: https://symbl.cc/es/unicode-table/
 
 (DEBUG)  
 🚧 TODO 🚧  
@@ -859,12 +860,10 @@ Estos son algunos ejemplos de caracteres y sus **puntos de código** correspondi
 🚧 TODO 🚧
 
 * Concepto código ascii
-* Unicode, UTF8
+* UTF8
 * Métodos encode/decode
   * "ñ".encode()
-  * Punto de código unicode
-  * https://en.wikipedia.org/wiki/List_of_Unicode_characters
-  * https://symbl.cc/es/unicode-table/
+
 
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
@@ -876,3 +875,4 @@ Estos son algunos ejemplos de caracteres y sus **puntos de código** correspondi
 
 # Enlaces
 * [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)   
+* [Tabla completa de caracteres unicode](https://symbl.cc/es/unicode-table/)  
