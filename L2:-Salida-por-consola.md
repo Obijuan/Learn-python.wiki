@@ -984,6 +984,8 @@ La mayoría de los caracteres se pueden representar con el código ASCII, es dec
 
 Como vemos, hay caracteres que ocupan 1 byte, 2 bytes, 3 bytes ó 4 bytes
 
+## Método encode()
+
 (DEBUG)  
 🚧 TODO 🚧  
 
