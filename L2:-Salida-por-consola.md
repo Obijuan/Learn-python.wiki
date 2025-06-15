@@ -893,6 +893,8 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/unicode-01-Ej-15-chr.png)  
 
+## La funcion ord()
+
 (DEBUG)  
 🚧 TODO 🚧  
 
