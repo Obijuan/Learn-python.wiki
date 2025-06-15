@@ -873,13 +873,29 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
 
-(DEBUG)  
-🚧 TODO 🚧  
+En los ejemplos de las siguientes secciones necesitamos **mostrar números en hexadecimal**. Esto se puede hacer de dos formas
 
-* Funcion hex() --> prefijo 0x por defecto
-* Impresión con f'{var:X}', f'{var:x}'
+* Por un lado podemos utilizar la función `hex()`. Devuelve una cadena con el número convertido a hexadecimal. Como parte de la cadena se añade el prefijo `0x`
 
+```python
+>>> hex(255)
+'0xff'
+>>> hex(10)
+'0xa'
+>>>
+```
 
+* Por otro lado se puede untilizar **cadenas f**. Tras el nombre de la variable a imprimir, se pueden colocar el sufijo `:x`, que significa que se imprima el valor en hexadecimal. Si se utiliza el sufijo `:X` (x en mayúsculas) se imprime el número en hexadecimal pero utilizando caracteres en mayúsculas. Con este método no se imprime el prefijo `0x`
+
+```python
+>>> var1 = 255
+>>> var2 = 28
+>>> print(f"{var1:X}, {var1:x}")
+FF, ff
+>>> print(f"{var2:X}, {var2:x}")
+1C, 1c
+>>>
+```
 
 ## La funcion chr()
 
