@@ -981,7 +981,6 @@ Este es el resultado:
 
 🚧 TODO 🚧
 
-* Concepto código ascii
 * UTF8
 * Métodos encode/decode
   * "ñ".encode()
