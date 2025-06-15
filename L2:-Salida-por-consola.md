@@ -38,7 +38,7 @@
 * [Codificación de caracteres](#codificaci%C3%B3n-de-caracteres)  
   * [Unicode](#unicode)  
   * [Código ASCII](#c%C3%B3digo-ascii)  
-  * [La función chr](#la-funcion-chr)  
+  * [La función chr()](#la-funcion-chr)  
 
 🚧 TODO 🚧
 
