@@ -861,8 +861,25 @@ Puedes encontrar más información sobre el código ASCII en el apartado [Códig
 
 ## Conversión a hexadecimal
 
+La función **print**, por defecto, imprime los números en formato decimal. Así por ejemplo, si inicializamos la variable con el valor `0xFF` (que es 255 en decimal), y luego la imprimimos con print, se obtiene el valor `255`
+
+```python
+(.venv) obijuan@JANEL:~/Develop/Learn-python$ python
+Python 3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> var = 0xFF
+>>> print(var)
+255
+>>>
+```
+
 (DEBUG)  
 🚧 TODO 🚧  
+
+* Funcion hex() --> prefijo 0x por defecto
+* Impresión con f'{var:X}', f'{var:x}'
+
+
 
 ## La funcion chr()
 
