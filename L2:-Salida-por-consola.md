@@ -1080,13 +1080,10 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/string-methods-02.png)  
 
+# Slice: Extrayendo subcadenas a partir de las posiciones
 
 (DEBUG)  
 🚧 TODO 🚧  
-
-# OTROS 
-
-🚧 TODO 🚧
 
 ## ANSI
 * https://ecma-international.org/publications-and-standards/standards/ecma-48/
