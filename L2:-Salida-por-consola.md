@@ -1078,17 +1078,13 @@ print()
 ```
 Este es el resultado:
 
-
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/string-methods-02.png)  
 
 
 (DEBUG)  
 🚧 TODO 🚧  
 
 # OTROS 
-
-🚧 TODO 🚧
-  
-* Métodos de cadenas: https://x.com/Python_Dv/status/1923564629222957219/photo/1
 
 🚧 TODO 🚧
 
