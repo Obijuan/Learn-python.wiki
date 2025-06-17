@@ -1017,18 +1017,36 @@ El método **decode()** es el contrario a **encode()**. Convierte una cadena de 
 
 # Métodos de cadena
 
+Cuando definimos una cadena, bien literal o bien mediante una variable de tipo `str`, disponemos de una serie de **métodos** para crear cadenas nuevas a partir de ellas
+
+Por ejemplo, si tenemos la cadena "hola", podemos obtener su correspondiente cadena en mayúsculas aplicando directamente el método `upper()`. Desde el intérprete de python lo probamos fácilmente:
+
+```python
+(.venv) obijuan@JANEL:~/Develop/Learn-python$ python
+Python 3.12.3 (main, May 26 2025, 18:50:19) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> "hola".upper()
+'HOLA'
+>>>
+```
+En esta tabla se han resumido algunos de los métodos más importantes, aunque hay muchos más:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/string-methods-01.svg)  
+
+Los métodoso `upper()` y `lower()` permiten pasar la cadena a mayúsculas o minúsculas respectivamente.  Mediante `strip()` eliminamos los caracteres en blanco sobrantes que rodean a una cadena: espacios, tabuladores, saltos de línea...
+
+Los métodos `starswith()` y `endswith()` nos permiten comprobar si una cadena empieza o termina por una subcadena dada. El resultado es de tipo **booleano**: True o False. Aunque todavía no hemos usados los tipos booleanos 
+
+El método `split()` divide una cadena en subcadenas, utilizando como separador por defecto los espacios, pero podemos especificar otra subcadena como separador. Nos devuelve una lista con las subcadenas. Las listas no las hemos visto todavía, las veremos más adelante
+
+Con `join()` hacemos lo contrario. Definimos la cadena que queremos utilizar como **unión** de otras subcadenas. Como argumento hay que pasar una lista con las subcadenas que queremos unir
+
+Si necesitamos sustituir una subcadena por otra, usamos el método `replace()`. Por último, con el método `find()` podemos encontrar subcadenas dentro de cadenas. Lo que nos devuelve la posición de la subcadena dentro de la cadena, siendo `0` la posición del primer carácter. Devuelve el valor `-1` si la subcadena NO se ha encontrado. 
+
+Las posiciones de los caracteres dentro de las cadenas las veremos en el siguiente apartado
+
 (DEBUG)  
 🚧 TODO 🚧  
-
-* upper()
-* lower()
-* strip()
-* startwith()
-* endwith()
-* split()
-* join()
-* replace()
-* find()
 
 # OTROS 
 
