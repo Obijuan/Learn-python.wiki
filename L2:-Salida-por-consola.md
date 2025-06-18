@@ -1098,3 +1098,4 @@ Este es el resultado:
 * [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)   
 * [Código ascii](https://github.com/Obijuan/Learn-computers/wiki/Terminales#c%C3%B3digo-ascii). Apartado dentro del cuaderno técnico sobre Terminales: De la pluma al terminal  
 * [Tabla completa de caracteres unicode](https://symbl.cc/es/unicode-table/)  
+* [Otra web con los caracteres y conceptos definidos en UNICODE](https://www.compart.com/en/unicode/)  
