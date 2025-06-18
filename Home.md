@@ -16,5 +16,6 @@ Mis notas sobre programación en Lenguaje python
 
 * Configuración de proyecto con .toml
 * Paquete estándar para usar con pypi (upload, tokens, configuración...)  
+* Métodos para listas: https://mail.google.com/mail/u/0/#inbox/KtbxLxGSrWmdBfZvrMVWvRwGJpvXXKmhpL
 
 🚧 (DEBUG) 🚧
