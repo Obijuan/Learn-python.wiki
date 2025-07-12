@@ -150,6 +150,10 @@ Con estas extensiones podemos **ejecutar** y **depurar** programas python, crear
 
 De momento no hace falta que instales estas extensiones adicionales. Se incará cómo hacerlo en el apartado correspondiente
 
+🚧 TODO 🚧
+* Extensión: Python Environments:
+https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs
+
 # Programa Hola Mundo
 
 Empezamos por lo más básico: hacer el programa **hola mundo** para comprobar que todo funciona.  Este programa sólo tiene una instrucción: `print()`, para imprimir una cadena en la consola
