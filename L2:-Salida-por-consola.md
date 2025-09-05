@@ -1195,6 +1195,7 @@ IndexError: string index out of range
 
 Por ello, siempre que se accede a la lectura de un carácter, hay que asegurarse que el índice está dentro del rango
 
+## Acceso a subcadenas
 
 (DEBUG)  
 🚧 TODO 🚧  
