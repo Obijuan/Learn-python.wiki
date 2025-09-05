@@ -1149,7 +1149,7 @@ print()
 
 En esta **animación** se muestra en funcionamiento:
 
-(Animación)  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-02-hola-anim.gif)  
 
 (DEBUG)  
 🚧 TODO 🚧  
