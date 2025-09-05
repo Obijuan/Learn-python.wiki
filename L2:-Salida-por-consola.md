@@ -1175,6 +1175,27 @@ Lo comprobamos en la consola de python, con este ejemplo:
 ```
 ## Acceso a caracteres fuera de rango
 
+Si se accede a una posición que está fuera de rango se produce la excepción `IndexError`
+
+```python
+>>> cad[4]
+'🙂'
+>>> cad[5]
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+IndexError: string index out of range
+>>> cad[-5]
+'H'
+>>> cad[-6]
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+IndexError: string index out of range
+>>>
+```
+
+Por ello, siempre que se accede a la lectura de un carácter, hay que asegurarse que el índice está dentro del rango
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
