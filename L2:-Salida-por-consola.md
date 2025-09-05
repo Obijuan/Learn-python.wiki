@@ -1089,6 +1089,8 @@ Cuando definimos cadenas, podemos acceder fragmentos de ellas, con caracteres co
 
 
 
+* **Fichero**: 18-slice-one-char.py
+
 ```python
 #!/usr/bin/env python3
 
