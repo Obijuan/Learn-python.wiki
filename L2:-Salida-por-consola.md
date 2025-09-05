@@ -1152,7 +1152,11 @@ En esta **animación** se muestra en funcionamiento:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-02-hola-anim.gif)  
 
-También es posible acceder a los caracteres en orden inverso
+También es posible acceder a los caracteres en orden inverso. El índice -1 se refiere al último carácter, el -2 al penúltimo y así sucesivamente
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-03-hola.svg)  
+
+
 
 (DEBUG)  
 🚧 TODO 🚧  
