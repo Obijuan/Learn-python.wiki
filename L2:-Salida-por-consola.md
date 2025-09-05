@@ -1089,7 +1089,27 @@ Cuando definimos cadenas, podemos acceder fragmentos de ellas, con caracteres co
 
 Los caracteres, dentro de una cadena, están numerados **comenzando por 0**. Así por ejemplo, si escribimos la cadena "HOLA🙂", la 'H' está en la posición 0, la 'O' en la 1 y así sucesivamente hasta el carácter '🙂' que está en la 4
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-01-hola.svg)  
+
+Lo probamos directamente en el intérprete de python:
+
+```python
+obijuan@JANEL:~$ python
+Python 3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> cad = "HOLA🙂"
+>>> cad[0]
+'H'
+>>> cad[1]
+'O'
+>>> cad[2]
+'L'
+>>> cad[3]
+'A'
+>>> cad[4]
+'🙂'
+>>>
+```
 
 
 * **Fichero**: 18-slice-one-char.py
