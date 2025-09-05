@@ -1156,7 +1156,23 @@ También es posible acceder a los caracteres en orden inverso. El índice -1 se 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-03-hola.svg)  
 
+Lo comprobamos en la consola de python, con este ejemplo:
 
+```python
+>>> cad = "HOLA🙂"
+>>> cad[-1]
+'🙂'
+>>> cad[-2]
+'A'
+>>> cad[-3]
+'L'
+>>> cad[-4]
+'O'
+>>> cad[-5]
+'H'
+>>>
+```
+## Acceso a caracteres fuera de rango
 
 (DEBUG)  
 🚧 TODO 🚧  
