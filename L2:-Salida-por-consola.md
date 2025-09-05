@@ -1111,27 +1111,45 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
 
+En este ejemplo lo mostramos en una animación. Se imprime un caracter cada vez
 
 * **Fichero**: 18-slice-one-char.py
 
 ```python
 #!/usr/bin/env python3
+import time
 
 # -- Definir cadenas para hacer pruebas
-cad = "HOLA"
+cad = "HOLA🙂"
 
-# -- Impresión del primer carácter
-print(cad[0])
+# -- Imprimir el primer carácter
+print(cad[0], end='', flush=True)
 
-# -- Segundo caracter
-print(cad[1])
+# -- Pausa
+time.sleep(1)
 
-# -- Tercer caracter
-print(cad[2])
+# -- Imprimir segundo carácter, borrando el anterior
+print(f'\b{cad[1]}', end='', flush=True)
+time.sleep(1)
 
-# -- Cuarto carácter
-print(cad[3])
+# -- Impresión tercer caracter
+print(f'\b{cad[2]}', end='', flush=True)
+time.sleep(1)
+
+# -- Impresión cuarto caracter
+print(f'\b{cad[3]}', end='', flush=True)
+time.sleep(1)
+
+# -- Imprimir el último carácter
+print(f'\b{cad[4]}', end='', flush=True)
+time.sleep(1)
+
+print()
 ```
+
+En esta **animación** se muestra en funcionamiento:
+
+(Animación)  
 
 (DEBUG)  
 🚧 TODO 🚧  
