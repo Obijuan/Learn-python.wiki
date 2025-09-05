@@ -1083,6 +1083,31 @@ Este es el resultado:
 
 # Slice: Extrayendo subcadenas a partir de las posiciones
 
+Cuando definimos cadenas, podemos acceder fragmentos de ellas, con caracteres contiguos. El fragmento más pequeño posible es un único carácter
+
+## Acceso a caracteres individuales
+
+
+
+```python
+#!/usr/bin/env python3
+
+# -- Definir cadenas para hacer pruebas
+cad = "HOLA"
+
+# -- Impresión del primer carácter
+print(cad[0])
+
+# -- Segundo caracter
+print(cad[1])
+
+# -- Tercer caracter
+print(cad[2])
+
+# -- Cuarto carácter
+print(cad[3])
+```
+
 (DEBUG)  
 🚧 TODO 🚧  
 
