@@ -1087,6 +1087,9 @@ Cuando definimos cadenas, podemos acceder fragmentos de ellas, con caracteres co
 
 ## Acceso a caracteres individuales
 
+Los caracteres, dentro de una cadena, están numerados **comenzando por 0**. Así por ejemplo, si escribimos la cadena "HOLA🙂", la 'H' está en la posición 0, la 'O' en la 1 y así sucesivamente hasta el carácter '🙂' que está en la 4
+
+(Dibujo)  
 
 
 * **Fichero**: 18-slice-one-char.py
