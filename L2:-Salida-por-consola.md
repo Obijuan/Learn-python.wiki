@@ -47,6 +47,7 @@
 * [Métodos de cadena](#m%C3%A9todos-de-cadena)  
 * [Slice: Extrayendo subcadenas a partir de las posiciones](#slice-extrayendo-subcadenas-a-partir-de-las-posiciones)  
   * [Acceso a caracteres individuales](#acceso-a-caracteres-individuales)  
+  * [Acceso a caracteres fuera de rango](#acceso-a-caracteres-fuera-de-rango)  
 
 🚧 TODO 🚧
 
