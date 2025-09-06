@@ -1198,6 +1198,13 @@ Por ello, siempre que se accede a la lectura de un carácter, hay que asegurarse
 
 ## Acceso a subcadenas
 
+Dada una cadena podemos obtener una subcadena dentro de ella aportando los índices del carácter inicial (`i`) y final (`f`) usando la notación `cadena[i:f]`. Las subcadena extraida se denomina `slice` (rodaja). En este ejemplo partimos de la cadena `HOLA🙂` y obtenemos la subcadena `HO`, que contiene solo los dos primeros caracteres
+
+(Ejemplo)
+
+>[!NOTE]
+> HOLIIII 
+
 (DEBUG)  
 🚧 TODO 🚧  
 
