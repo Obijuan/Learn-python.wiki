@@ -1349,7 +1349,26 @@ Este es el resultado
 
 El cursor está en la línea 2
 
+Para que el programa sea más legible, definimos la constante **HOME** a la que le asignamos el código ANSI de home:
+
+```python
+# --------- Codigos ANSI
+# -- Llevar el cursor a la posicion (1,1)
+HOME = "\x1b[H"
+```
+
+Para llevar el cursor a Home ejecutamos esto:
+
+```python
+# -- Cursor a Home
+print(HOME, end='', flush=True)
+```
+
 ## Borrando la pantalla
+
+Para borrar la pantalla hay que usar 2 comandos ANSI. Con el primero se borra lo que hay desde el cursor hacia abajo, y desde el cursor hacia arriba. Pero la posición del cursor se queda donde está. Por ello aplicamos luego un HOME. Así logramos que se borre la pantalla y el cursor se posicione en el origen (1,1)
+
+
 
 (DEBUG)  
 🚧 TODO 🚧  
