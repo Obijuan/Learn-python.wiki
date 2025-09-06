@@ -1239,6 +1239,60 @@ Si no se incluye el índice izquierdo, pero sí el derecho, se obtiene la subcad
 >>> 
 ```
 
+En este ejemplo se utilizan las subcadenas para mostrar cómo el mensaje `HOLA` aparece por la derecha mostrándose los caracteres de izquierda a derecha. Se genera la **animación** de una cadena que se desplaza hacia la izquierda
+
+* **Fichero**: 19-slice-moving-chars.py
+
+```python
+#!/usr/bin/env python3
+import time
+
+# -- Definir cadenas para hacer pruebas
+cad = "    HOLA"
+
+# -- Imprimir primer tramo
+i = 0
+print(cad[i:i+4], end='', flush=True)
+
+# -- Pausa
+time.sleep(1)
+
+# -- Imprimir segundo tramo
+i = 1
+print('\b' * 4 + cad[i:i+4], end='', flush=True)
+
+# -- Pausa
+time.sleep(1)
+
+# -- Imprimir tercer tramo
+i = 2
+print('\b' * 4 + cad[i:i+4], end='', flush=True)
+
+# -- Pausa
+time.sleep(1)
+
+# -- Imprimir cuarto tramo
+i = 3
+print('\b' * 4 + cad[i:i+4], end='', flush=True)
+
+# -- Pausa
+time.sleep(1)
+
+# -- Imprimir quinto tramo
+i = 4
+print('\b' * 4 + cad[i:i+4], end='', flush=True)
+
+# -- Pausa
+time.sleep(1)
+
+print()
+```
+
+Este es el resultado:
+
+
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
