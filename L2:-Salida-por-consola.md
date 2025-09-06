@@ -1488,6 +1488,8 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-04-color-tinta.png)  
 
+## Cambiando el color del fondo
+
 (DEBUG)  
 🚧 TODO 🚧  
 
