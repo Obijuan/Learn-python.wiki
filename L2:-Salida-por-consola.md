@@ -53,6 +53,7 @@
   * [Cursor a Home](#cursor-a-home)  
   * [Borrando la pantalla](#borrando-la-pantalla)  
   * [Cambiando el color del primer plano](#cambiando-el-color-del-primer-plano)  
+  * [Cambiando el color del fondo](#cambiando-el-color-del-fondo)  
 
 
 
