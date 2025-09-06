@@ -1226,6 +1226,19 @@ Observamos que NO se incluye el carácter indicado por el índice derecho. Estos
 >>>
 ```
 
+Si no se incluye el índice izquierdo, pero sí el derecho, se obtiene la subcadena que comienza en `0`. Si no se especifica el índice derecho pero sí el izquierdo, se obtiene la subcadena que llega hasta el final, como vemos en este ejemplo
+
+```python
+>>> cad = "HOLA🙂"
+>>> cad[:3]
+'HOL'
+>>> cad[3:]
+'A🙂'
+>>> cad[:2]+cad[2:]
+'HOLA🙂'
+>>> 
+```
+
 (DEBUG)  
 🚧 TODO 🚧  
 
