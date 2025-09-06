@@ -1398,6 +1398,8 @@ Cada vez que ejecutamos este programa se borra la pantalla y el cursor se sitúa
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-03-cls.png)  
 
+## Cambiando el color del primer plano
+
 (DEBUG)  
 🚧 TODO 🚧  
 
