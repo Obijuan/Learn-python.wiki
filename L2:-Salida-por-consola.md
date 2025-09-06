@@ -1292,6 +1292,22 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-04-hola-anim.gif)  
 
+## subcadenas fuera de rango
+
+A diferencia del acceso a los caracteres individuales usando un índice, en el caso de las slices NO SE PRODUCE UN ERROR. Si se lee una subcadena que cae fuera de la cadena, se devuelve la cadena nula ''
+
+```python
+>>> cad = "HOLA🙂"
+>>> cad[3:8]
+'A🙂'
+>>> cad[8:12]
+''
+>>> 
+```
+
+NO se produce NINGUNA excepción
+
+# Códigos ANSI
 
 (DEBUG)  
 🚧 TODO 🚧  
