@@ -1656,14 +1656,18 @@ print()
 
 ## Ocultando/Mostrando el cursor
 
-
-
 (DEBUG)  
 🚧 TODO 🚧  
 
+## Posicionando el cursor
+
+## Desplazando el cursor
+
+## Guardando/recuperando la posición del cursor
+
+## Borrando una linea
+
 ## ANSI
-* https://ecma-international.org/publications-and-standards/standards/ecma-48/
-* https://ecma-international.org/wp-content/uploads/ECMA-48_5th_edition_june_1991.pdf
 * Colorama
 * Termcolor
 * https://es.wikipedia.org/wiki/C%C3%B3digo_escape_ANSI
