@@ -1312,6 +1312,10 @@ NO se produce NINGUNA excepción
 
 # Códigos ANSI
 
+Los códigos ansi son cadenas de caracteres que al imprimirse en la consola permiten controlar su funcionamiento. Son como los **caracteres de control**, pero con formato de cadena. Con estos códigos podemos cambiar el color del texto que se imprime en la consola, posicionar el cursor en cualquier posición, borrar la pantalla...
+
+## Borrando la pantalla
+
 (DEBUG)  
 🚧 TODO 🚧  
 
