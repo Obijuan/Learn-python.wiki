@@ -1653,6 +1653,10 @@ print()
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-06-color-fondo-azul.png)  
 
+## Ocultando/Mostrando el cursor
+
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
