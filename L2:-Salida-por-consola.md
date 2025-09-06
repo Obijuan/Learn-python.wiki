@@ -1318,11 +1318,13 @@ Los códigos ansi son cadenas de caracteres que al imprimirse en la consola perm
 
 Estos códigos tienen la característica de que empiezan por el carácter `\x1b` (Código de control ESC) seguido por `[`.  Esto indica el **comienzo de un commando**. A continuación se envía el **comando** en sí, que suelen ser números y letras con un formato determinado
 
-🚧 TODO 🚧  
+Las pantallas de texto tienen típicamente un tamaño de 80 x 24: 24 líneas de 80 caracteres. El origen de la pantalla está en la parte superior izquierda, en las coordenadas (1,1):  Columna=1, fila=1
 
-* Dibujo tamaño pantalla: 80 x 24. Origen en posicion 1,1
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-01-size.svg)  
 
 ## Cursor a Home
+
+🚧 TODO 🚧  
 
 ## Borrando la pantalla
 
