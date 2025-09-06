@@ -1290,7 +1290,7 @@ print()
 
 Este es el resultado:
 
-
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-04-hola-anim.gif)  
 
 
 (DEBUG)  
