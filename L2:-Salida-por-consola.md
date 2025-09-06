@@ -1318,6 +1318,10 @@ Los códigos ansi son cadenas de caracteres que al imprimirse en la consola perm
 
 Estos códigos tienen la característica de que empiezan por el carácter `\x1b` (Código de control ESC) seguido por `[`.  Esto indica el **comienzo de un commando**. A continuación se envía el **comando** en sí, que suelen ser números y letras con un formato determinado
 
+🚧 TODO 🚧  
+
+* Dibujo tamaño pantalla: 80 x 24. Origen en posicion 1,1
+
 ## Cursor a Home
 
 ## Borrando la pantalla
