@@ -1209,6 +1209,23 @@ Dada una cadena podemos obtener una subcadena dentro de ella aportando los índi
 >[!NOTE]
 > El carácter final indicado en la rodaja NO forma parte de la subcadena
 
+Observamos que NO se incluye el carácter indicado por el índice derecho. Estos son otros ejemplos de subcadenas:
+
+```python
+>>> cad = "HOLA🙂"
+>>> cad[1:3]
+'OL'
+>>> cad[3:4]
+'A'
+>>> cad[-2:-1]
+'A'
+>>> cad[-3:-1]
+'LA'
+>>> cad[2:4]
+'LA'
+>>>
+```
+
 (DEBUG)  
 🚧 TODO 🚧  
 
