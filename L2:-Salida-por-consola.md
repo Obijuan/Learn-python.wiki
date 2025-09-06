@@ -1401,6 +1401,11 @@ Cada vez que ejecutamos este programa se borra la pantalla y el cursor se sitúa
 
 ## Cambiando el color del primer plano
 
+El color de los mensajes impresos también se puede cambiar. Es lo que se denomina color del primer plano o **tinta**. En el siguiente programa de ejemplo se imprimen mensaje en los diferentes colores
+
+Con el código ansi DEFAULT se vuelve a los atributos que originales, los que trae el terminal al arrancar
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
