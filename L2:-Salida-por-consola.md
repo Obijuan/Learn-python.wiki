@@ -1748,10 +1748,13 @@ print(CURSOR_ON)
 
 En esta animación se muestra el funcionamiento:
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-07-cursor-on-off.gif)  
+
+## Posicionando el cursor
+
 (DEBUG)  
 🚧 TODO 🚧  
 
-## Posicionando el cursor
 
 ## Desplazando el cursor
 
