@@ -57,6 +57,7 @@
   * [Ocultando/mostrando el cursor](#ocultandomostrando-el-cursor)  
   * [Posicionando el cursor](#posicionando-el-cursor)  
   * [Desplazando el cursor](#desplazando-el-cursor)  
+  * [Guardando/recuperando la posición del cursor](#guardandorecuperando-la-posici%C3%B3n-del-cursor)  
 
 🚧 TODO 🚧
 
