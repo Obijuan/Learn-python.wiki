@@ -1656,6 +1656,98 @@ print()
 
 ## Ocultando/Mostrando el cursor
 
+Normalmente el cursor se muestra en la consola. Esto es interesante para la introducción de datos. Moviendo el cursor podemos editar la información que introducimos, borrarla, actualizarla... Sabemos en todo momento dónde se escribirá el siguiente carácter
+
+Sin embargo en aplicaciones donde se muestra información en la pantalla el cursor puede estorbar. Esto ya lo hemos padecido al probar las animaciones. El cursor aparece, y es bastante molesto
+
+Existe un código ANSI para **ocultar** el cursor, y otro para **visualizarlo** de nuevo
+
+En este ejemplo se borra la pantalla, se imprime un mensaje mostrando el cursor y se espera unos segundos para apreciar el cursor. Después se oculta el cursor y se muestra otro mensaje. Por último se muestra el cursor  y se termina
+
+* **Fichero**: 26-ansi-cursor-on-off.py 
+
+```python
+#!/usr/bin/env python3
+import time
+
+# ───────────────────────────────────────
+#            CODIGOS ANSI
+# ───────────────────────────────────────
+
+# ── Llevar el cursor a la posicion (1,1)
+HOME = "\x1b[H"
+
+# ── Borrar la pantalla
+CLEAR = "\x1b[2J"
+
+# ── CLS: Borrar la pantalla y llevar cursor a home
+CLS = CLEAR + HOME
+
+# ── Ocultar el cursor
+CURSOR_OFF = "\x1b[?25l"
+
+# ── Mostrar el cursor
+CURSOR_ON = "\x1b[?25h"
+
+# ─────────── COLORES DE LA TINTA ───────────
+# ── Colores normales
+GREY = "\x1B[30m"
+RED = "\x1B[31m"
+GREEN = "\x1B[32m"
+YELLOW = "\x1B[33m"
+BLUE = "\x1B[34m"
+MAGENTA = "\x1B[35m"
+CYAN = "\x1B[36m"
+WHITE = "\x1B[37m"
+
+# ── Colores brillantes
+LGRAY = "\x1B[90m"
+LRED = "\x1B[91m"
+LGREEN = "\x1B[92m"
+LYELLOW = "\x1B[93m"
+LBLUE = "\x1B[94m"
+LMAGENTA = "\x1B[95m"
+LCYAN = "\x1B[96m"
+LWHITE = "\x1B[97m"
+
+# ─────────── COLORES DEL FONDO ───────────
+BACK_BLACK = "\x1B[40m"
+BACK_RED = "\x1B[41m"
+BACK_GREEN = "\x1B[42m"
+BACK_YELLOW = "\x1B[43m"
+BACK_BLUE = "\x1B[44m"
+BACK_MAGENTA = "\x1B[45m"
+BACK_CYAN = "\x1B[46m"
+BACK_WHITE = "\x1B[47m"
+
+
+# ──── Otros caracteres especiales
+# ── Volver al color por defecto
+DEFAULT = "\x1B[0m"
+
+
+# ──────────────────────
+# MAIN
+# ──────────────────────
+
+# ── Borrar pantalla
+print(CLS, end='', flush=True)
+
+# ── Imprimir mensaje
+print("El cursor está visible: ", end='', flush=True)
+time.sleep(3)
+
+# ── Ocultar el cursor
+print(CURSOR_OFF)
+print("El cursor está oculto...", end='', flush=True)
+time.sleep(3)
+
+# ── Enseñar el cursor antes de terminar
+print(CURSOR_ON)
+```
+
+En esta animación se muestra el funcionamiento:
+
 (DEBUG)  
 🚧 TODO 🚧  
 
