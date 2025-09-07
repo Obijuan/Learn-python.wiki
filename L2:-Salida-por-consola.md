@@ -1769,7 +1769,7 @@ Y luego el resto del comando. As√≠, por ejemplo, el comando HOME quera ahora as√
 HOME = ESC + '[H'
 ```
 
-Para posicionar el cursor en el punto (x=10, y=5) usamos este comando:
+Para **posicionar el cursor** en el punto (x=10, y=5) usamos este comando:
 
 ```python
 ESC + '[5;10f'
