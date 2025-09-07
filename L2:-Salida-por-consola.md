@@ -56,8 +56,7 @@
   * [Cambiando el color del fondo](#cambiando-el-color-del-fondo)  
   * [Ocultando/mostrando el cursor](#ocultandomostrando-el-cursor)  
   * [Posicionando el cursor](#posicionando-el-cursor)  
-
-
+  * [Desplazando el cursor](#desplazando-el-cursor)  
 
 🚧 TODO 🚧
 
@@ -1903,11 +1902,10 @@ Este es el **resultado**:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-08-cursor-locate.gif)  
 
+## Desplazando el cursor
+
 (DEBUG)  
 🚧 TODO 🚧  
-
-
-## Desplazando el cursor
 
 ## Guardando/recuperando la posición del cursor
 
