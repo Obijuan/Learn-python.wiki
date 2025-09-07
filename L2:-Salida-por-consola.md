@@ -1753,6 +1753,156 @@ En esta animación se muestra el funcionamiento:
 
 ## Posicionando el cursor
 
+El cursor lo podemos colocar en **cualquier posición de la pantalla**. Esto es muy útil para hacer interfaces bonitas, y crear animaciones de elementos que se mueven por la pantalla
+
+Supongamos que queremos llevar el cursor al punto (x,y) de la pantalla. Recordemos que el origen está en el punto (1,1), situado en la parte superior izquierda de la pantalla. Para hacerlo tenemos que usar el siguiente código ANSI: `\x1b[y;xf`. Observa que primer se especifica la **línea** (y) y luego la **columna** (x)
+
+Para hacer los comandos ANSI **más legibles**, a partir de ahora definimos primero el carácter de escape como:
+ 
+```python
+ESC = '\x1b'
+```
+
+Y luego el resto del comando. Así, por ejemplo, el comando HOME quera ahora así:
+
+```python
+HOME = ESC + '[H'
+```
+
+Para posicionar el cursor en el punto (x=10, y=5) usamos este comando:
+
+```python
+ESC + '[5;10f'
+```
+
+En este ejemplo imprimimos 4 puntos verdes en diferentes posiciones de la pantalla. Cada vez que se imprime un punto se espera un segundo. Así podemos ver cómo los puntos van apareciendo en la pantalla
+
+* **Fichero**: 27-ansi-cursor-locate.py
+
+```python
+#!/usr/bin/env python3
+import time
+
+# ───────────────────────────────────────
+#            CODIGOS ANSI
+# ───────────────────────────────────────
+
+# ── Secuencia de ESCAPE
+ESC = '\x1b'
+
+# ── Llevar el cursor a la posicion (1,1)
+HOME = ESC + '[H'
+
+# ── Borrar la pantalla
+CLEAR = ESC + '[2J'
+
+# ── CLS: Borrar la pantalla y llevar cursor a home
+CLS = CLEAR + HOME
+
+# ── Ocultar el cursor
+CURSOR_OFF = ESC + '[?25l'
+
+# ── Mostrar el cursor
+CURSOR_ON = ESC + '[?25h'
+
+# ─────────── COLORES DE LA TINTA ───────────
+# ── Colores normales
+GREY = ESC + '[30m'
+RED = ESC + '[31m'
+GREEN = ESC + '[32m'
+YELLOW = ESC + '[33m'
+BLUE = ESC + '[34m'
+MAGENTA = ESC + '[35m'
+CYAN = ESC + '[36m'
+WHITE = ESC + '[37m'
+
+# ── Colores brillantes
+LGRAY = ESC + '[90m'
+LRED = ESC + '[91m'
+LGREEN = ESC + '[92m'
+LYELLOW = ESC + '[93m'
+LBLUE = ESC + '[94m'
+LMAGENTA = ESC + '[95m'
+LCYAN = ESC + '[96m'
+LWHITE = ESC + '[97m'
+
+# ─────────── COLORES DEL FONDO ───────────
+BACK_BLACK = ESC + '[40m'
+BACK_RED = ESC + '[41m'
+BACK_GREEN = ESC + '[42m'
+BACK_YELLOW = ESC + '[43m'
+BACK_BLUE = ESC + '[44m'
+BACK_MAGENTA = ESC + '[45m'
+BACK_CYAN = ESC + '[46m'
+BACK_WHITE = ESC + '[47m'
+
+
+# ──── Otros caracteres especiales
+# ── Volver al color por defecto
+DEFAULT = ESC + '[0m'
+
+
+# ──────────────────────
+# MAIN
+# ──────────────────────
+
+# -- Ocultar el cursor
+print(CURSOR_OFF)
+
+# ── Borrar pantalla
+print(CLS, end='', flush=True)
+
+# ── Cambiar color a VERDE
+print(GREEN)
+
+# ── Tiempo a esperar tras imprimir cada punto
+# ── En segundos
+WAIT = 1
+
+time.sleep(WAIT)
+
+# ──────────── Imprimir 4 puntos en la pantalla
+
+# ── Ir a la primera posicion (x=15, y=8)
+# ── Primero se escribe la fila, luego la columna
+print(ESC + '[8;15f', end='', flush=True)
+
+# ── Imprimir primer punto
+print('●')
+time.sleep(WAIT)
+
+# ── Ir a la segunda posicion (x=12, y=9)
+print(ESC + '[9;12f', end='', flush=True)
+
+# ── Imprimir segundo punto
+print('●')
+time.sleep(WAIT)
+
+# ── Ir a la tercera posicion (x=15, y=9)
+print(ESC + '[9;18f', end='', flush=True)
+
+# ── Imprimir tercer punto
+print('●')
+time.sleep(WAIT)
+
+# ── Ir a la cuarta posicion (x=15, y=9)
+print(ESC + '[10;15f', end='', flush=True)
+
+# ── Imprimir cuarto punto
+print('●')
+time.sleep(WAIT)
+
+# ── Establecer atributos iniciales
+print(DEFAULT)
+
+# ── Enseñar el cursor antes de terminar
+print(CURSOR_ON)
+```
+
+Este es el **resultado**: 
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-08-cursor-locate.gif)  
+
 (DEBUG)  
 🚧 TODO 🚧  
 
