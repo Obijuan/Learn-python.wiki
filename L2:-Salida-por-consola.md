@@ -58,6 +58,7 @@
   * [Posicionando el cursor](#posicionando-el-cursor)  
   * [Desplazando el cursor](#desplazando-el-cursor)  
   * [Guardando/recuperando la posición del cursor](#guardandorecuperando-la-posici%C3%B3n-del-cursor)  
+  * [Borrando una línea](#borrando-una-linea)  
 
 🚧 TODO 🚧
 
