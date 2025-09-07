@@ -1904,6 +1904,10 @@ Este es el **resultado**:
 
 ## Desplazando el cursor
 
+El cursor, además de llevarlo a **POSICIONES ABSOLUTAS** con el comando anterior, lo podemos mover relativamente en las cuatro direcciones: Arriba, Abajo, derecha e izquierda.  Los compandos para este movimiento son los mostrados en esta tabla:
+
+(Tabla)  
+
 (DEBUG)  
 🚧 TODO 🚧  
 
