@@ -55,6 +55,7 @@
   * [Cambiando el color del primer plano](#cambiando-el-color-del-primer-plano)  
   * [Cambiando el color del fondo](#cambiando-el-color-del-fondo)  
   * [Ocultando/mostrando el cursor](#ocultandomostrando-el-cursor)  
+  * [Posicionando el cursor](#posicionando-el-cursor)  
 
 
 
