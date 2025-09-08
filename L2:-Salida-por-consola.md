@@ -2211,7 +2211,6 @@ Este es el resultado:
 ## ANSI
 * Colorama
 * Termcolor
-* https://es.wikipedia.org/wiki/C%C3%B3digo_escape_ANSI
 * https://www2.ccs.neu.edu/research/gpc/VonaUtils/vona/terminal/vtansi.htm
 
 # Enlaces
@@ -2219,3 +2218,4 @@ Este es el resultado:
 * [Código ascii](https://github.com/Obijuan/Learn-computers/wiki/Terminales#c%C3%B3digo-ascii). Apartado dentro del cuaderno técnico sobre Terminales: De la pluma al terminal  
 * [Tabla completa de caracteres unicode](https://symbl.cc/es/unicode-table/)  
 * [Otra web con los caracteres y conceptos definidos en UNICODE](https://www.compart.com/en/unicode/)  
+* [Códigos ANSI](https://en.wikipedia.org/wiki/ANSI_escape_code)  
