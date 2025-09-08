@@ -2499,6 +2499,20 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-12-clear-screen.gif)  
 
+## Resumen de los códigos ANSI
+
+En esta tabla se resumen todos los códigos ANSI que hemos visto
+
+| Código ANSI | Descripción |
+|-------------|-------------|
+| `ESC[H`     | HOME. Llevar el cursor a la posicion (1,1), en la esquina superior izquierda de la pantalla |
+| `ESC[0J`    | CLEAR_DOWN. Borrar la pantalla parcialmente, desde el cursor hacia abajo |
+| `ESC[1J`    | CLEAR_UP. Borrar la pantalla parcialmente, desde el cursor hacia arriba |
+
+(DEBUG)  
+🚧 TODO 🚧 
+
+
 # Mi módulo ANSI
 
 (DEBUG)  
