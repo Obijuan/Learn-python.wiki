@@ -2506,9 +2506,23 @@ En esta tabla se resumen todos los códigos ANSI que hemos visto
 
 | Código ANSI | Nombre     | Descripción |
 |-------------|------------|-------------|
+| `\x1b`      | ESC        | Secuencia de escape |
 | `ESC[H`     | HOME       | Llevar el cursor a la posicion (1,1), en la esquina superior izquierda de la pantalla |
 | `ESC[0J`    | CLEAR_DOWN | Borrar la pantalla parcialmente, desde el cursor hacia abajo |
 | `ESC[1J`    | CLEAR_UP   | Borrar la pantalla parcialmente, desde el cursor hacia arriba |
+| `ESC[2J`    | CLEAR_DOWN | Borrar la pantalla totalmente. La posición del cursor NO se modifica |
+| `ESC[2JESC[H| CLS        | Borrar la pantalla y lleva el cursor a HOME |
+| `ESC[0K`    | CLEAR_LINE_RIGHT | Borrar línea. Desde el cursor hacia la derecha |
+| `ESC[1K`    | CLEAR_LINE_LEFT  | Borrar línea. Desde el   
+
+CLEAR_LINE_RIGHT = ESC + '[0K'
+
+# ── Borrar linea: Desde el cursor a la izquierda
+CLEAR_LINE_LEFT = ESC + '[1K'
+
+# ── Borrar linea completa
+CLEAR_LINE = ESC + '[2K'
+
 
 (DEBUG)  
 🚧 TODO 🚧 
