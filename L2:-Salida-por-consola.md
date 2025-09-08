@@ -2558,11 +2558,13 @@ En esta tabla se resumen todos los códigos ANSI que hemos visto
 🚧 TODO 🚧 
 
 * Cómo crear tu propio módulo
+* Ejemplo 32
 
 # Módulo Colorama
 
 (DEBUG)  
 🚧 TODO 🚧
+* Modulo que contiene las secuencias ANSI
 
 # Otros módulos ANSI
 
