@@ -2504,24 +2504,52 @@ Este es el resultado:
 
 En esta tabla se resumen todos los códigos ANSI que hemos visto
 
-| Código ANSI | Nombre     | Descripción |
-|-------------|------------|-------------|
-| `\x1b`      | ESC        | Secuencia de escape |
-| `ESC[H`     | HOME       | Llevar el cursor a la posicion (1,1), en la esquina superior izquierda de la pantalla |
-| `ESC[0J`    | CLEAR_DOWN | Borrar la pantalla parcialmente, desde el cursor hacia abajo |
-| `ESC[1J`    | CLEAR_UP   | Borrar la pantalla parcialmente, desde el cursor hacia arriba |
-| `ESC[2J`    | CLEAR_DOWN | Borrar la pantalla totalmente. La posición del cursor NO se modifica |
-| `ESC[2JESC[H| CLS        | Borrar la pantalla y lleva el cursor a HOME |
-| `ESC[0K`    | CLEAR_LINE_RIGHT | Borrar línea. Desde el cursor hacia la derecha |
-| `ESC[1K`    | CLEAR_LINE_LEFT  | Borrar línea. Desde el   
+| Código ANSI  | Nombre     | Descripción |
+|--------------|------------|-------------|
+| `\x1b`       | ESC        | Secuencia de escape |
+| `ESC[H`      | HOME       | Llevar el cursor a la posicion (1,1), en la esquina superior izquierda de la pantalla |
+| `ESC[0J`     | CLEAR_DOWN | Borrar la pantalla parcialmente, desde el cursor hacia abajo |
+| `ESC[1J`     | CLEAR_UP   | Borrar la pantalla parcialmente, desde el cursor hacia arriba |
+| `ESC[2J`     | CLEAR_DOWN | Borrar la pantalla totalmente. La posición del cursor NO se modifica |
+| `ESC[2JESC[H`| CLS        | Borrar la pantalla y lleva el cursor a HOME |
+| `ESC[0K`     | CLEAR_LINE_RIGHT | Borrar línea. Desde el cursor hacia la derecha |
+| `ESC[1K`     | CLEAR_LINE_LEFT  | Borrar línea. Desde el cursor hacia la izquierda |
+| `ESC[2K`     | CLEAR_LINEA      | Borrar la línea completamente. No se modifica la posición del cursor |
+| `ESC[?25l`   | CURSOR_OFF     | Ocultar el cursor |
+| `ESC[?25h`   | CURSOR_ON      | Mostrar el cursor |
+| `ESC[s`      | CURSOR_SAVE    | Guardar la posición del cursor |
+| `ESC[u`      | CURSOR_RESTORE | Restaurar la posición del cursor |
+| `ESC[y;xf`   | CURSOR_LOCATE  | Posicionar el cursor en la posicion (x,y) |
+| `ESC[nA`     | CURSOR_UP      | Mover el cursor n caracteres hacia ARRIBA |
+| `ESC[nB`     | CURSOR_DOWN    | Mover el cursor n posiciones hacia ABAJO  |
+| `ESC[nC`     | CURSOR_RIGHT   | Mover el cursor n posiciones hacia la DERECHA |
+| `ESC[nD`     | CURSOR_LEFT    | Mover el cursor n posiciones hacia la IZQUIERDA |
+| `ESC[30m     | GREY           | Establecer **TINTA** gris       |
+| `ESC[31m     | RED            | Establecer TINTA roja       |
+| `ESC[32m     | GREEN          | Establecer TINTA verde      |
+| `ESC[33m     | YELLOW         | Establecer TINTA amarilla   |
+| `ESC[34m     | BLUE           | Establecer TINTA azul       |
+| `ESC[35m     | MAGENTA        | Establecer TINTA violeta    |
+| `ESC[36m     | CYAN           | Establecer TINTA azul claro |
+| `ESC[37m     | WHITE          | Establecer TINTA blanca     |
+| `ESC[40m     | BLACK          | Establecer **FONDO** Negro      |
+| `ESC[41m     | RED            | Establecer FONDO roja       |
+| `ESC[42m     | GREEN          | Establecer FONDO verde      |
+| `ESC[43m     | YELLOW         | Establecer FONDO amarilla   |
+| `ESC[44m     | BLUE           | Establecer FONDO azul       |
+| `ESC[45m     | MAGENTA        | Establecer FONDO violeta    |
+| `ESC[46m     | CYAN           | Establecer FONDO azul claro |
+| `ESC[47m     | WHITE          | Establecer FONDO blanca     |
+| `ESC[90m     | GREY           | Establecer **TINTA** gris brillante  |
+| `ESC[91m     | RED            | Establecer TINTA roja brillante      |
+| `ESC[92m     | GREEN          | Establecer TINTA verde brillante     |
+| `ESC[93m     | YELLOW         | Establecer TINTA amarilla brillante  |
+| `ESC[94m     | BLUE           | Establecer TINTA azul brillante       |
+| `ESC[95m     | MAGENTA        | Establecer TINTA violeta brillante   |
+| `ESC[96m     | CYAN           | Establecer TINTA azul claro brillante|
+| `ESC[97m     | WHITE          | Establecer TINTA blanca brillante    |
 
-CLEAR_LINE_RIGHT = ESC + '[0K'
 
-# ── Borrar linea: Desde el cursor a la izquierda
-CLEAR_LINE_LEFT = ESC + '[1K'
-
-# ── Borrar linea completa
-CLEAR_LINE = ESC + '[2K'
 
 
 (DEBUG)  
