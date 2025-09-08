@@ -2208,10 +2208,25 @@ Este es el resultado:
 (DEBUG)  
 🚧 TODO 🚧  
 
-## ANSI
-* Colorama
+# Mi módulo ANSI
+
+(DEBUG)  
+🚧 TODO 🚧 
+
+* Cómo crear tu propio módulo
+
+# Módulo Colorama
+
+(DEBUG)  
+🚧 TODO 🚧
+
+# Otros módulos ANSI
+
+(DEBUG)  
+🚧 TODO 🚧
+
 * Termcolor
-* https://www2.ccs.neu.edu/research/gpc/VonaUtils/vona/terminal/vtansi.htm
+* Buscar otros más avanzados: ncurses, ....
 
 # Enlaces
 * [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)   
