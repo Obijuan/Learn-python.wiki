@@ -2524,36 +2524,31 @@ En esta tabla se resumen todos los códigos ANSI que hemos visto
 | `ESC[nB`     | CURSOR_DOWN    | Mover el cursor n posiciones hacia ABAJO  |
 | `ESC[nC`     | CURSOR_RIGHT   | Mover el cursor n posiciones hacia la DERECHA |
 | `ESC[nD`     | CURSOR_LEFT    | Mover el cursor n posiciones hacia la IZQUIERDA |
-| `ESC[30m     | GREY           | Establecer **TINTA** gris       |
-| `ESC[31m     | RED            | Establecer TINTA roja       |
-| `ESC[32m     | GREEN          | Establecer TINTA verde      |
-| `ESC[33m     | YELLOW         | Establecer TINTA amarilla   |
-| `ESC[34m     | BLUE           | Establecer TINTA azul       |
-| `ESC[35m     | MAGENTA        | Establecer TINTA violeta    |
-| `ESC[36m     | CYAN           | Establecer TINTA azul claro |
-| `ESC[37m     | WHITE          | Establecer TINTA blanca     |
-| `ESC[40m     | BLACK          | Establecer **FONDO** Negro      |
-| `ESC[41m     | RED            | Establecer FONDO roja       |
-| `ESC[42m     | GREEN          | Establecer FONDO verde      |
-| `ESC[43m     | YELLOW         | Establecer FONDO amarilla   |
-| `ESC[44m     | BLUE           | Establecer FONDO azul       |
-| `ESC[45m     | MAGENTA        | Establecer FONDO violeta    |
-| `ESC[46m     | CYAN           | Establecer FONDO azul claro |
-| `ESC[47m     | WHITE          | Establecer FONDO blanca     |
-| `ESC[90m     | GREY           | Establecer **TINTA** gris brillante  |
-| `ESC[91m     | RED            | Establecer TINTA roja brillante      |
-| `ESC[92m     | GREEN          | Establecer TINTA verde brillante     |
-| `ESC[93m     | YELLOW         | Establecer TINTA amarilla brillante  |
-| `ESC[94m     | BLUE           | Establecer TINTA azul brillante       |
-| `ESC[95m     | MAGENTA        | Establecer TINTA violeta brillante   |
-| `ESC[96m     | CYAN           | Establecer TINTA azul claro brillante|
-| `ESC[97m     | WHITE          | Establecer TINTA blanca brillante    |
-
-
-
-
-(DEBUG)  
-🚧 TODO 🚧 
+| `ESC[30m`     | GREY           | Establecer **TINTA** gris       |
+| `ESC[31m`     | RED            | Establecer TINTA roja       |
+| `ESC[32m`     | GREEN          | Establecer TINTA verde      |
+| `ESC[33m`     | YELLOW         | Establecer TINTA amarilla   |
+| `ESC[34m`     | BLUE           | Establecer TINTA azul       |
+| `ESC[35m`     | MAGENTA        | Establecer TINTA violeta    |
+| `ESC[36m`     | CYAN           | Establecer TINTA azul claro |
+| `ESC[37m`     | WHITE          | Establecer TINTA blanca     |
+| `ESC[40m`     | BLACK          | Establecer **FONDO** Negro      |
+| `ESC[41m`     | RED            | Establecer FONDO roja       |
+| `ESC[42m`     | GREEN          | Establecer FONDO verde      |
+| `ESC[43m`     | YELLOW         | Establecer FONDO amarilla   |
+| `ESC[44m`     | BLUE           | Establecer FONDO azul       |
+| `ESC[45m`     | MAGENTA        | Establecer FONDO violeta    |
+| `ESC[46m`     | CYAN           | Establecer FONDO azul claro |
+| `ESC[47m`     | WHITE          | Establecer FONDO blanca     |
+| `ESC[90m`     | GREY           | Establecer **TINTA** gris brillante  |
+| `ESC[91m`     | RED            | Establecer TINTA roja brillante      |
+| `ESC[92m`     | GREEN          | Establecer TINTA verde brillante     |
+| `ESC[93m`     | YELLOW         | Establecer TINTA amarilla brillante  |
+| `ESC[94m`     | BLUE           | Establecer TINTA azul brillante       |
+| `ESC[95m`     | MAGENTA        | Establecer TINTA violeta brillante   |
+| `ESC[96m`     | CYAN           | Establecer TINTA azul claro brillante|
+| `ESC[97m`     | WHITE          | Establecer TINTA blanca brillante    |
+| `ESC[0m`      | DEFAULT        | Establecer los atributos por defecto |
 
 
 # Mi módulo ANSI
