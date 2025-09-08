@@ -2504,11 +2504,11 @@ Este es el resultado:
 
 En esta tabla se resumen todos los códigos ANSI que hemos visto
 
-| Código ANSI | Descripción |
-|-------------|-------------|
-| `ESC[H`     | HOME. Llevar el cursor a la posicion (1,1), en la esquina superior izquierda de la pantalla |
-| `ESC[0J`    | CLEAR_DOWN. Borrar la pantalla parcialmente, desde el cursor hacia abajo |
-| `ESC[1J`    | CLEAR_UP. Borrar la pantalla parcialmente, desde el cursor hacia arriba |
+| Código ANSI | Nombre     | Descripción |
+|-------------|------------|-------------|
+| `ESC[H`     | HOME       | Llevar el cursor a la posicion (1,1), en la esquina superior izquierda de la pantalla |
+| `ESC[0J`    | CLEAR_DOWN | Borrar la pantalla parcialmente, desde el cursor hacia abajo |
+| `ESC[1J`    | CLEAR_UP   | Borrar la pantalla parcialmente, desde el cursor hacia arriba |
 
 (DEBUG)  
 🚧 TODO 🚧 
