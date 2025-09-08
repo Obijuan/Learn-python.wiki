@@ -59,6 +59,7 @@
   * [Desplazando el cursor](#desplazando-el-cursor)  
   * [Guardando/recuperando la posición del cursor](#guardandorecuperando-la-posici%C3%B3n-del-cursor)  
   * [Borrando una línea](#borrando-una-linea)  
+  * [Borrado parcial de la pantalla](#borrando-parcial-de-la-pantalla)  
 
 🚧 TODO 🚧
 
@@ -2342,9 +2343,6 @@ print()
 Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-11-clear-line.gif)  
-
-(DEBUG)  
-🚧 TODO 🚧  
 
 ## Borrando parcial de la pantalla
 
