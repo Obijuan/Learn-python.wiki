@@ -2346,8 +2346,158 @@ Este es el resultado:
 
 ## Borrando parcial de la pantalla
 
-(DEBUG)  
-🚧 TODO 🚧 
+La pantalla también se puede borrar total o parcialmente. El comando es `ESC[nJ`, donde `n` puede valer `0`, `1` ó `2`. Cuando vale `2` se borra la pantalla completamente (CLEAR) aunque la posición del cursor no se modifica (por eso no lo llamamos CLS)
+
+En esta tabla se resumen los comandos de borrade de pantalla:
+
+| Código ANSI |  Descripción |
+|-------------|--------------|
+|  `ESC[0J`   | Borrado parcial de la pantalla, desde el cursor hasta abajo |
+|  `ESC[1J`   | Borrado parcial de la pantalla, desde el cursor hasta arriba |
+|  `ESC[2J`   | Borrado completo de la pantalla. El cursor se mantiene en su posición |
+
+En este ejemplo se pinta la pantalla con asteriscos `*`, se sitúa el cursor en la línea central, primero se borra la parte superior de la pantalla, desde el cursor hacia arriba, y luego la inferior, desde el cursor hasta abajo
+
+* **Fichero**: 31-ansi-clear-screen.py
+
+```python
+#!/usr/bin/env python3
+import time
+
+# ───────────────────────────────────────
+#            CODIGOS ANSI
+# ───────────────────────────────────────
+
+# ── Secuencia de ESCAPE
+ESC = '\x1b'
+
+# ── Llevar el cursor a la posicion (1,1)
+HOME = ESC + '[H'
+
+# ── Borrar la pantalla
+CLEAR = ESC + '[2J'
+
+# ── CLS: Borrar la pantalla y llevar cursor a home
+CLS = CLEAR + HOME
+
+# ── Borrar pantalla desde el cursor hacia abajo
+CLEAR_DOWN = ESC + '[0J'
+
+# ── Borrar pantalla desde el cursor hacia arriba
+CLEAR_UP = ESC + '[1J'
+
+# ── Borrar linea: Desde el cursor a la derecha
+CLEAR_LINE_RIGHT = ESC + '[0K'
+
+# ── Borrar linea: Desde el cursor a la izquierda
+CLEAR_LINE_LEFT = ESC + '[1K'
+
+# ── Borrar linea completa
+CLEAR_LINE = ESC + '[2K'
+
+# ── Ocultar el cursor
+CURSOR_OFF = ESC + '[?25l'
+
+# ── Mostrar el cursor
+CURSOR_ON = ESC + '[?25h'
+
+# ── Guardar la posicion del cursor
+CURSOR_SAVE = ESC + '[s'
+
+# ── Guardar la posicion del cursor
+CURSOR_RESTORE = ESC + '[u'
+
+
+# ─────────── COLORES DE LA TINTA ───────────
+# ── Colores normales
+GREY = ESC + '[30m'
+RED = ESC + '[31m'
+GREEN = ESC + '[32m'
+YELLOW = ESC + '[33m'
+BLUE = ESC + '[34m'
+MAGENTA = ESC + '[35m'
+CYAN = ESC + '[36m'
+WHITE = ESC + '[37m'
+
+# ── Colores brillantes
+LGRAY = ESC + '[90m'
+LRED = ESC + '[91m'
+LGREEN = ESC + '[92m'
+LYELLOW = ESC + '[93m'
+LBLUE = ESC + '[94m'
+LMAGENTA = ESC + '[95m'
+LCYAN = ESC + '[96m'
+LWHITE = ESC + '[97m'
+
+# ─────────── COLORES DEL FONDO ───────────
+BACK_BLACK = ESC + '[40m'
+BACK_RED = ESC + '[41m'
+BACK_GREEN = ESC + '[42m'
+BACK_YELLOW = ESC + '[43m'
+BACK_BLUE = ESC + '[44m'
+BACK_MAGENTA = ESC + '[45m'
+BACK_CYAN = ESC + '[46m'
+BACK_WHITE = ESC + '[47m'
+
+
+# ──── Otros caracteres especiales
+# ── Volver al color por defecto
+DEFAULT = ESC + '[0m'
+
+
+# ──────────────────────
+# MAIN
+# ──────────────────────
+
+# ── Tiempo a esperar tras cada operacion de borrado
+# ── En segundos
+WAIT = 2
+
+# ── Borrar pantalla
+print(CLS, end='', flush=True)
+
+# ── Imprimir varias líneas con asteriscos
+# ── Más a delante veremos cómo automatizar esto. De momento
+# ── las imprimimos a saco
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+print("*" * 60)
+
+# ── Posicionar cursor en la fila intermedia
+print(ESC + '[10;1f', end='', flush=True)
+time.sleep(WAIT)
+
+# ── Borrar desde el cursor hacia arriba
+print(CLEAR_UP, end='', flush=True)
+time.sleep(WAIT)
+
+# ── Borrar desde el cursor hacia abajo
+print(CLEAR_DOWN, end='', flush=True)
+time.sleep(WAIT)
+
+print()
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-12-clear-screen.gif)  
 
 # Mi módulo ANSI
 
