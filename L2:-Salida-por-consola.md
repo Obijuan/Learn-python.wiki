@@ -2703,10 +2703,43 @@ Si el fichero ansi.py NO está en el mismo directorio, en el VSCode veremos que 
 
 # Módulo Colorama
 
+El módulo [Colorama](https://pypi.org/project/colorama/) contiene las definiciones de los códigos ANSI, y funciones para su utilización. Es como el módulo ansi que hemos creado, pero ampliado. Y al estar disponible en [pypi](https://pypi.org/) se puede instalar fácilmente como paquete
+
+Ya sabemos cómo se instalan los paquetes de python. De hecho, en esta sección [L1: Python-y-VSCode: Instalación de paquetes](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode#instalaci%C3%B3n-de-paquetes) se utilizó el paquete colorama como ejemplo
+
+## Ejemplo de uso
+
+Una vez que está instalado el paquete lo usamos como un módulo normal. Primero lo importamos con `import colorama`, y luego lo usamos colocando la palabra `colorama` como prefijo, seguido de un punto `.` y el nombre del objeto a utilizar
+
+En este ejemplo se imprimen mensajes en diferentes colores, y luego se vuelve al atributo por defecto
+
+* **Fichero: **33-colorama-test.py**
+
+```python
+# ──────────────────────────────────────────────────────
+# ── Imprimir mensajes en colores
+# ── usando el modulo colorama
+# ──────────────────────────────────────────────────────
+import colorama
+
+print("══════════════════════════════")
+print("Mensaje con atributos normales")
+print(f"{colorama.Fore.RED}Mensaje en rojo")
+print(f"{colorama.Fore.GREEN}Mensaje en verde")
+
+# ── Establecer colores por defecto
+print(colorama.Style.RESET_ALL, end="")
+print("──────────────────────────────")
+```
+
+Si el módulo está bien instalado, el VSCode no nos mostrará ningún error y podemos ejecutar el programa con normalidad:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-01-test.png)  
+
+## Importando con otro nombre
+
 (DEBUG)  
 🚧 TODO 🚧
-* Modulo que contiene las secuencias ANSI
-* https://pypi.org/project/colorama/
 
 # Otros módulos ANSI
 
