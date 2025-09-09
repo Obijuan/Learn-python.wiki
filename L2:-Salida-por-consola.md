@@ -2713,7 +2713,7 @@ Una vez que está instalado el paquete lo usamos como un módulo normal. Primero
 
 En este ejemplo se imprimen mensajes en diferentes colores, y luego se vuelve al atributo por defecto
 
-* **Fichero: **33-colorama-test.py**
+* **Fichero**: 33-colorama-test.py
 
 ```python
 # ──────────────────────────────────────────────────────
