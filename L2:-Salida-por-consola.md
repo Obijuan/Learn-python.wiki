@@ -2773,17 +2773,12 @@ print(col.Style.RESET_ALL, end="")
 print("──────────────────────────────")
 ```
 
-## Operaciones de borrado
+## Estableciendo los atributos
 
 (DEBUG)  
 🚧 TODO 🚧
 
 * https://github.com/tartley/colorama/blob/master/colorama/ansi.py
-
-## Estableciendo los atributos
-
-(DEBUG)  
-🚧 TODO 🚧
 
 ## Movimiento del cursor
 
