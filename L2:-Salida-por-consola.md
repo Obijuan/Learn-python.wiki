@@ -2700,9 +2700,6 @@ Si el fichero ansi.py NO está en el mismo directorio, en el VSCode veremos que 
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/miansi-02.png)  
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 # Módulo Colorama
 
 (DEBUG)  
