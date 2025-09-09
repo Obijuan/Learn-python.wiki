@@ -65,6 +65,7 @@
   * [Creando el módulo ansi.py](#creando-el-modulo-ansipy)  
   * [Usando el módulo ansi](#usando-el-m%C3%B3dulo-ansi)  
 * [El módulo colorama](#m%C3%B3dulo-colorama)  
+  * [Ejemplo de uso](#ejemplo-de-uso)  
   * [Importando con otro nombre](#importando-con-otro-nombre)  
 
 🚧 TODO 🚧
