@@ -2554,6 +2554,17 @@ En esta tabla se resumen todos los códigos ANSI que hemos visto
 
 # Mi módulo ANSI
 
+En los ejemplos que hemos visto en la sección anterior, se definen los **comandos ANSI** y luego se **usan**. El problema está en que hay que definirlos para cada uno de los programas que tenemos. Es decir, que hay que estar haciendo un "copy" y "paste" todo el rato
+
+Lo ideal sería agrupar todas esas definiciones en **un módulo** que se puediese **reutilizar** para todos los ejemplos
+
+Esa es preciamente la idea de **Módulo**: Un conjunto de erramientas de programación (funciones, constantes...) que se pueden utilizar dentro de nuestros programas. Lo que se quiere es **reutilizar** el código. Así es todo más fácil de mantener, y mucho más legible
+
+## Creando el modulo ansi.py
+
+
+
+
 (DEBUG)  
 🚧 TODO 🚧 
 
