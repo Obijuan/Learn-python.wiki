@@ -2740,6 +2740,40 @@ Si el módulo está bien instalado, el VSCode no nos mostrará ningún error y p
 
 ## Importando con otro nombre
 
+El nombre del módulo que se importa a veces es muy largo (como `colorama`), o tiene un nombre raro. La instrucción `import` nos permite modificar el nombre de lo que se importa utilizando el comando `as`
+
+Así, por ejemplo, nos puede interesar denotar el módulo `colorama` simplemente como `col`, que es más rápido de escribir. Tendríamos que hacer esto:
+
+```python
+import colorama as col
+```
+
+Este es el mismo ejemplo anterior pero utilizando el nuevo nombre `col` para `colorama`
+
+* **Fichero**: 34-colorama-test2.py
+
+```python
+# ──────────────────────────────────────────────────────
+# ── Imprimir mensajes en colores
+# ── usando el modulo colorama
+# ──────────────────────────────────────────────────────
+
+# ── Renombrar el módulo como 'col'
+import colorama as col
+
+print("══════════════════════════════")
+print("Mensaje con atributos normales")
+
+# ── Usamos el nuevo nombre 'col' como prefijo
+print(f"{col.Fore.RED}Mensaje en rojo")
+print(f"{col.Fore.GREEN}Mensaje en verde")
+
+# ── Establecer colores por defecto
+print(col.Style.RESET_ALL, end="")
+print("──────────────────────────────")
+```
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
