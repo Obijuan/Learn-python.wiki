@@ -2773,6 +2773,17 @@ print(col.Style.RESET_ALL, end="")
 print("──────────────────────────────")
 ```
 
+## Operaciones de borrado
+
+(DEBUG)  
+🚧 TODO 🚧
+
+## Estableciendo los atributos
+
+(DEBUG)  
+🚧 TODO 🚧
+
+## Movimiento del cursor
 
 (DEBUG)  
 🚧 TODO 🚧
