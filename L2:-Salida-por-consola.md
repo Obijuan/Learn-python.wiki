@@ -2561,16 +2561,146 @@ Lo ideal sería agrupar todas esas definiciones en **un módulo** que se puedies
 
 Esa es preciamente la idea de **Módulo**: Un conjunto de erramientas de programación (funciones, constantes...) que se pueden utilizar dentro de nuestros programas. Lo que se quiere es **reutilizar** el código. Así es todo más fácil de mantener, y mucho más legible
 
+En esta sección vamos a crear **nuestro propio módulo ansi.py**, y lo vamos a utilizar desde otros ejemplos
+
 ## Creando el modulo ansi.py
 
+Para construir el **módulo ansi** sólo hay que crear el **fichero ansi.py** en nuestro directorio de trabajo y colocar en él las constantes a utilizar
+
+* **Fichero ansi.py**
+
+```python
+# ─────────────────────────────────────────────────
+#    MODULO ANSI
+# ─────────────────────────────────────────────────
+
+# ────────────────────────────────────
+#  Definicion de los códigos ANSI
+# ────────────────────────────────────
+
+# ── Secuencia de ESCAPE
+ESC = '\x1b'
+
+# ── Llevar el cursor a la posicion (1,1)
+HOME = ESC + '[H'
+
+# ── Borrar la pantalla
+CLEAR = ESC + '[2J'
+
+# ── CLS: Borrar la pantalla y llevar cursor a home
+CLS = CLEAR + HOME
+
+# ── Borrar pantalla desde el cursor hacia abajo
+CLEAR_DOWN = ESC + '[0J'
+
+# ── Borrar pantalla desde el cursor hacia arriba
+CLEAR_UP = ESC + '[1J'
+
+# ── Borrar linea: Desde el cursor a la derecha
+CLEAR_LINE_RIGHT = ESC + '[0K'
+
+# ── Borrar linea: Desde el cursor a la izquierda
+CLEAR_LINE_LEFT = ESC + '[1K'
+
+# ── Borrar linea completa
+CLEAR_LINE = ESC + '[2K'
+
+# ── Ocultar el cursor
+CURSOR_OFF = ESC + '[?25l'
+
+# ── Mostrar el cursor
+CURSOR_ON = ESC + '[?25h'
+
+# ── Guardar la posicion del cursor
+CURSOR_SAVE = ESC + '[s'
+
+# ── Guardar la posicion del cursor
+CURSOR_RESTORE = ESC + '[u'
 
 
+# ─────────── COLORES DE LA TINTA ───────────
+# ── Colores normales
+GREY = ESC + '[30m'
+RED = ESC + '[31m'
+GREEN = ESC + '[32m'
+YELLOW = ESC + '[33m'
+BLUE = ESC + '[34m'
+MAGENTA = ESC + '[35m'
+CYAN = ESC + '[36m'
+WHITE = ESC + '[37m'
+
+# ── Colores brillantes
+LGRAY = ESC + '[90m'
+LRED = ESC + '[91m'
+LGREEN = ESC + '[92m'
+LYELLOW = ESC + '[93m'
+LBLUE = ESC + '[94m'
+LMAGENTA = ESC + '[95m'
+LCYAN = ESC + '[96m'
+LWHITE = ESC + '[97m'
+
+# ─────────── COLORES DEL FONDO ───────────
+BACK_BLACK = ESC + '[40m'
+BACK_RED = ESC + '[41m'
+BACK_GREEN = ESC + '[42m'
+BACK_YELLOW = ESC + '[43m'
+BACK_BLUE = ESC + '[44m'
+BACK_MAGENTA = ESC + '[45m'
+BACK_CYAN = ESC + '[46m'
+BACK_WHITE = ESC + '[47m'
+
+# ──── Otros caracteres especiales
+# ── Volver al color por defecto
+DEFAULT = ESC + '[0m'
+```
+
+¡Y ya está!
+
+## Usando el módulo ansi
+
+Para utilizar un módulo basta con utilizar la instrucción `import` que ya conocemos, y escribir el nombre del módulo. Los módulos siempre estará en un fichero python, con extensión .py. Pero al utilizar `import` no hace falta poner la extensión
+
+Así, para utilizar nuestro módulo desde un programa bastará con incluir la instrucción 
+
+```python
+import ansi
+```
+
+Es importante que el fichero **ansi.py** se encuentre en el **mismo directorio** que el programa python que se quiere ejecutar
+
+Ahora, para acceder a cualquiera de las constantes definidas en ansi.py bastará con escribir el nombre del módulo (ansi), un punto `.` y el nombre de la constante a usar. Por ejemplo, para acceder al código ANSI de borrado de pantalla (cls) utilizamos `ansi.CLS`
+
+Veamos un ejemplo sencillo, en el que se borra la pantalla y se imprime un mensaje en verde
+
+* **Fichero**: 32-miansi-test.py
+
+```python
+#!/usr/bin/env python3
+
+# ── Hacer accesible el fichero ansi.py
+import ansi
+
+# ── Borrar pantalla
+print(ansi.CLS, end='', flush=True)
+
+# ── Imprimir mensaje en color verde
+print(ansi.GREEN + "Probando el modulo ansy.py...")
+print()
+
+# ── Establecer colores por defecto
+print(ansi.DEFAULT, end='', flush=True)
+```
+
+El resultado es el esperado. Si el fichero `ansi.py` está en el mismo directorio que el ejemplo, lo ejecutamos normalmente como ya sabemo y veremos la salida con normalidad
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/miansi-01.png)  
+
+Si el fichero ansi.py NO está en el mismo directorio, en el VSCode veremos que se nos **subraya** el nombre del módulo, indicando que no lo encuentra. Si en esas condiciones lo ejecutamos obtendremos el error: `ModuleNotFoundError: No module named 'ansi'`
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/miansi-02.png)  
 
 (DEBUG)  
 🚧 TODO 🚧 
-
-* Cómo crear tu propio módulo
-* Ejemplo 32
 
 # Módulo Colorama
 
