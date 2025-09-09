@@ -2780,6 +2780,8 @@ print("────────────────────────�
 🚧 TODO 🚧
 
 * https://github.com/tartley/colorama/blob/master/colorama/ansi.py
+* Explicación de la api de colorama, y algunos ejemplos
+
 
 ## Movimiento del cursor
 
