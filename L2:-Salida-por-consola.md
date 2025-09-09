@@ -2706,6 +2706,7 @@ Si el fichero ansi.py NO está en el mismo directorio, en el VSCode veremos que 
 (DEBUG)  
 🚧 TODO 🚧
 * Modulo que contiene las secuencias ANSI
+* https://pypi.org/project/colorama/
 
 # Otros módulos ANSI
 
