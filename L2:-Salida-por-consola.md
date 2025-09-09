@@ -2778,6 +2778,8 @@ print("────────────────────────�
 (DEBUG)  
 🚧 TODO 🚧
 
+* https://github.com/tartley/colorama/blob/master/colorama/ansi.py
+
 ## Estableciendo los atributos
 
 (DEBUG)  
