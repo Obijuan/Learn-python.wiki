@@ -64,6 +64,7 @@
 * [Mi módulo ANSI](#mi-m%C3%B3dulo-ansi)  
   * [Creando el módulo ansi.py](#creando-el-modulo-ansipy)  
   * [Usando el módulo ansi](#usando-el-m%C3%B3dulo-ansi)  
+* [El módulo colorama](#m%C3%B3dulo-colorama)  
 
 🚧 TODO 🚧
 
