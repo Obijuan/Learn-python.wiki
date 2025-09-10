@@ -67,7 +67,8 @@
 * [El módulo colorama](#m%C3%B3dulo-colorama)  
   * [Ejemplo de uso](#ejemplo-de-uso)  
   * [Importando con otro nombre](#importando-con-otro-nombre)  
-  * [Estableciendo los atributos](#estableciendo-los-atributos)  
+  * [Atributos de estilo](#atributos-de-estilo)  
+
 
 🚧 TODO 🚧
 
