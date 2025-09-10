@@ -2950,6 +2950,8 @@ print()
 
 Este es el **resultado**:
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-04-back.png)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
