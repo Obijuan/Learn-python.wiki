@@ -3077,7 +3077,13 @@ Este es el **resultado**:
 🚧 TODO 🚧
 
 * Termcolor
-* Buscar otros más avanzados: ncurses, ....
+* ncurses (👍)
+* urwid
+* prompt_toolkit
+* blessed (👍)
+* textual (👍)
+* npyscreen
+* asciimatics (👍)
 
 # Enlaces
 * [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)   
