@@ -2835,6 +2835,29 @@ Para cambiar el color del primer plano (Tinta) se utiliza el objeto `Fore`, que 
 | LIGHTCYAN_EX  | Color cyan claro |
 | LIGHTWHITE_EX | Color blanco claro |
 
+
+El color de fondo se cambia con el objeto `Back`, que puede tener estos valores:
+
+| Fondo   | Descripción |
+|---------|-------------|
+| BLACK   | Fondo negro |
+| RED     | Fondo rojo  | 
+| GREEN   | Fondo verde |
+| YELLOW  | Fondo Amarillo |
+| BLUE    | Fondo violeta  |
+| MAGENTA | Fondo CYAN     |
+| WHITE   | Fondo blanco   |
+| RESET   | Color del fondo por defecto |
+| LIGHTBLACK_EX  | Fondo negro claro |
+| LIGHTRED_EX    | Fondo rojo claro  |
+| LIGHTGREEN_EX  | Fondo verde claro |
+| LIGHTYELLOW_EX | Fondo amarillo claro |
+| LIGHTBLUE_EX   | Fondo azul claro     |
+| LIGHTMAGENTA_EX | Fondo violeta claro |
+| LIGHTCYAN_EX    | Fondo azul claro    |
+| LIGHTWHITE_EX   | Fondo blanco claro  |
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
