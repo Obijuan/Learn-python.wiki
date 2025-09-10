@@ -2776,6 +2776,38 @@ print("────────────────────────�
 
 ## Estableciendo los atributos
 
+El texto puede tener 3 tipos de atributos: Normal, Brillante y apagado. Se accede a ellos a través del objeto `Style`. Esto son los valores que puede tener:
+
+| Estilo            | Descripción         |
+|-------------------|---------------------|
+| `Style.NORMAL`    | Estilo por defecto  |
+| `Style.BRIGHT`    | Estilo resaltado    |
+| `Style.DIM`       | Estilo apagado      |
+| `Style.RESET_ALL` | Reiniciar todos los atributos |
+
+En este ejemplo se muestra la diferencia de los estilos
+
+* **Fichero**: 35-colorama-style.py
+
+```python
+# ──────────────────────────────────────────────────────
+# ── Pruebas de estilo
+# ──────────────────────────────────────────────────────
+import colorama as col
+
+# ── Impresión en diferentes estilos
+print(f"{col.Style.NORMAL}Mensaje con estilo normal...")
+print(f"{col.Style.BRIGHT}Mensaje con estilo resaltado...")
+print(f"{col.Style.DIM}Mensaje con estilo apagado....")
+
+# ── Establecer colores por defecto
+print(col.Style.RESET_ALL)
+```
+
+Este es el resultado:
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
