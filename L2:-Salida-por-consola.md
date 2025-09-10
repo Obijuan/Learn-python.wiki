@@ -2813,7 +2813,7 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-02-style.png)  
 
-Para cambiar el color del primer plano (Tinta) se utiliza el objeto `Fore`, que puede tener estos valores:
+Para cambiar el color del **primer plano** (Tinta) se utiliza el objeto `Fore`, que puede tener estos valores:
 
 | Tinta   | Descripción |
 |---------|-------------|
@@ -2835,29 +2835,7 @@ Para cambiar el color del primer plano (Tinta) se utiliza el objeto `Fore`, que 
 | LIGHTCYAN_EX  | Color cyan claro |
 | LIGHTWHITE_EX | Color blanco claro |
 
-
-El color de fondo se cambia con el objeto `Back`, que puede tener estos valores:
-
-| Fondo   | Descripción |
-|---------|-------------|
-| BLACK   | Fondo negro |
-| RED     | Fondo rojo  | 
-| GREEN   | Fondo verde |
-| YELLOW  | Fondo Amarillo |
-| BLUE    | Fondo violeta  |
-| MAGENTA | Fondo CYAN     |
-| WHITE   | Fondo blanco   |
-| RESET   | Color del fondo por defecto |
-| LIGHTBLACK_EX  | Fondo negro claro |
-| LIGHTRED_EX    | Fondo rojo claro  |
-| LIGHTGREEN_EX  | Fondo verde claro |
-| LIGHTYELLOW_EX | Fondo amarillo claro |
-| LIGHTBLUE_EX   | Fondo azul claro     |
-| LIGHTMAGENTA_EX | Fondo violeta claro |
-| LIGHTCYAN_EX    | Fondo azul claro    |
-| LIGHTWHITE_EX   | Fondo blanco claro  |
-
-En este ejemplo se prueba todos los valores de la tinta y el fondo
+En este ejemplo se prueba todos los valores de la tinta
 
 * **Fichero**: 36-colorama-fore.py
 
@@ -2904,6 +2882,73 @@ print()
 Este es el **resultado**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-03-fore-back.png)  
+
+El **color de fondo** se cambia con el objeto `Back`, que puede tener estos valores:
+
+| Fondo   | Descripción |
+|---------|-------------|
+| BLACK   | Fondo negro |
+| RED     | Fondo rojo  | 
+| GREEN   | Fondo verde |
+| YELLOW  | Fondo Amarillo |
+| BLUE    | Fondo violeta  |
+| MAGENTA | Fondo CYAN     |
+| WHITE   | Fondo blanco   |
+| RESET   | Color del fondo por defecto |
+| LIGHTBLACK_EX  | Fondo negro claro |
+| LIGHTRED_EX    | Fondo rojo claro  |
+| LIGHTGREEN_EX  | Fondo verde claro |
+| LIGHTYELLOW_EX | Fondo amarillo claro |
+| LIGHTBLUE_EX   | Fondo azul claro     |
+| LIGHTMAGENTA_EX | Fondo violeta claro |
+| LIGHTCYAN_EX    | Fondo azul claro    |
+| LIGHTWHITE_EX   | Fondo blanco claro  |
+
+En este ejemplo se prueban todos los valores del color de fondo
+
+* **Fichero**: 37-colorama-back.py
+
+```python
+# ──────────────────────────────────────────────────────
+# ── Pruebas del color del fondo
+# ──────────────────────────────────────────────────────
+import colorama as col
+
+print()
+
+# ── Impresión en diferentes colores
+print("══════════════════════════════")
+print(f"{col.Back.BLACK}[BLACK] Mensaje de prueba")
+print(f"{col.Back.LIGHTBLACK_EX}[LIGHTBLACK_EX] Mensaje de prueba")
+
+print(f"{col.Back.RED}[RED] Mensaje de prueba")
+print(f"{col.Back.LIGHTRED_EX}[LIGHTRED_EX] Mensaje de prueba")
+
+print(f"{col.Back.GREEN}[GREEN] Mensaje de prueba")
+print(f"{col.Back.LIGHTGREEN_EX}[LIGHTGREEN_EX] Mensaje de prueba")
+
+print(f"{col.Back.YELLOW}[YELLOW] Mensaje de prueba")
+print(f"{col.Back.LIGHTYELLOW_EX}[LIGHTYELLOW_EX] Mensaje de prueba")
+
+print(f"{col.Back.BLUE}[BLUE] Mensaje de prueba")
+print(f"{col.Back.LIGHTBLUE_EX}[LIGHTBLUE_EX] Mensaje de prueba")
+
+print(f"{col.Back.MAGENTA}[MAGENTA] Mensaje de prueba")
+print(f"{col.Back.LIGHTMAGENTA_EX}[LIGHTMAGENTA_EX] Mensaje de prueba")
+
+print(f"{col.Back.CYAN}[CYAN] Mensaje de prueba")
+print(f"{col.Back.LIGHTCYAN_EX}[LIGHTCYAN_EX] Mensaje de prueba")
+
+print(f"{col.Back.WHITE}[WHITE] Mensaje de prueba")
+print(f"{col.Back.LIGHTWHITE_EX}[LIGHTWHITE_EX] Mensaje de prueba")
+
+# ── Establecer colores por defecto
+print(col.Style.RESET_ALL, end="")
+print("──────────────────────────────")
+print()
+```
+
+Este es el **resultado**:
 
 (DEBUG)  
 🚧 TODO 🚧
