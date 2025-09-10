@@ -2811,7 +2811,29 @@ print()
 
 Este es el resultado:
 
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-02-style.png)  
 
+Para cambiar el color del primer plano (Tinta) se utiliza el objeto `Fore`, que puede tener estos valores:
+
+| Tinta   | Descripción |
+|---------|-------------|
+| BLACK   | Color negro |
+| RED     | Color rojo  |
+| GREEN   | Color verde |
+| YELLOW  | Color amarillo |
+| BLUE    | Color azul  |
+| MAGENTA | Color violeta |
+| CYAN    | Color cyan   |
+| WHITE   | Color blanco |
+| RESET   | Color de la tinta por defecto |
+| LIGHTBLACK_EX | Color negro claro |
+| LIGHTRED_EX   | Color rojo claro  |
+| LIGHTGREEN_EX | Color verde claro |
+| LIGHTYELLOW_EX | Color amarillo claro |
+| LIGHTBLUE_EX  | Color azul claro |
+| LIGHTMAGENTA_EX | Color violeta claro |
+| LIGHTCYAN_EX  | Color cyan claro |
+| LIGHTWHITE_EX | Color blanco claro |
 
 (DEBUG)  
 🚧 TODO 🚧
