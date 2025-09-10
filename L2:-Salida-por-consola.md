@@ -3067,11 +3067,7 @@ print()
 
 Este es el **resultado**:
 
-(DEBUG)  
-🚧 TODO 🚧
-
-
-* https://github.com/tartley/colorama/blob/master/colorama/ansi.py
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-06-localte.gif)  
 
 # Otros módulos ANSI
 
