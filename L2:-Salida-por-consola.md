@@ -68,6 +68,7 @@
   * [Ejemplo de uso](#ejemplo-de-uso)  
   * [Importando con otro nombre](#importando-con-otro-nombre)  
   * [Atributos de estilo](#atributos-de-estilo)  
+  * [Atributos del primer plano](#atributos-del-primer-plano)  
 
 
 🚧 TODO 🚧
