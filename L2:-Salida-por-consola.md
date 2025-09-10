@@ -2774,7 +2774,7 @@ print(col.Style.RESET_ALL, end="")
 print("──────────────────────────────")
 ```
 
-## Estableciendo los atributos
+## Atributos de estilo
 
 El texto puede tener 3 tipos de atributos: Normal, Brillante y apagado. Se accede a ellos a través del objeto `Style`. Esto son los valores que puede tener:
 
@@ -2812,6 +2812,8 @@ print()
 Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-02-style.png)  
+
+## Atributos del primer plano
 
 Para cambiar el color del **primer plano** (Tinta) se utiliza el objeto `Fore`, que puede tener estos valores:
 
@@ -2882,6 +2884,8 @@ print()
 Este es el **resultado**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-03-fore-back.png)  
+
+## Atributos del fondo
 
 El **color de fondo** se cambia con el objeto `Back`, que puede tener estos valores:
 
