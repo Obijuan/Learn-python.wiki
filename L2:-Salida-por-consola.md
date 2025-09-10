@@ -70,6 +70,7 @@
   * [Atributos de estilo](#atributos-de-estilo)  
   * [Atributos del primer plano](#atributos-del-primer-plano)  
   * [Atributos del fondo](#atributos-del-fondo)  
+  * [Uso de from ... import ...](#uso-de-from--import-)  
 
 
 🚧 TODO 🚧
