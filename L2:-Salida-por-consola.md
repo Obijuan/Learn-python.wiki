@@ -2999,8 +2999,77 @@ Este es el resultado:
 
 ## Movimiento del cursor
 
+Para actuar sobre el cursor se dispone del objeto `Cursor` que puede tener los siguientes valores
+
+| Cursor            |  Descripción |
+|-------------------|--------------|
+| Cursor.UP(n)      | Mover el cursor n posiciones hacia arriba |
+| Cursor.DOWN(n)    | Mover el cursor n posiciones hacia abajo |
+| Cursor.FORWARD(n) | Mover el cursor n posiciones hacia la derecha |
+| Cursor.BACK(n)    | Mover el cursor n posiciones hacia al izquierda | 
+| Cursor.POS(x,y)   | Llevar el cursor a la posicion (x,y)   |
+
+El módulo **colorama** NO TIENE TODAS LAS SECUENCIAS ANSI. Por ello, las que nos faltan las tomamos de nuestro módulo ansi, que ya sabemos cómo importar
+
+En este ejemplo imprimimos 4 puntos en diferentes posiciones, esperando un tiempo entre impresiones. Para borrar la pantalla así como esconder el cursor y volver a mostrarlo utilizamos el módulo ansi
+
+* **Fichero**:  39-colorama-locate.py
+
+```python
+# ──────────────────────────────────────────────────────
+# ── Pruebas de posicionamiento del cursor
+# ──────────────────────────────────────────────────────
+import time
+import ansi
+from colorama import Fore, Style, Cursor
+
+
+# ── Ocultar el cursor
+print(ansi.CURSOR_OFF)
+
+# ── Borrar pantalla
+print(ansi.CLS, end='', flush=True)
+
+# ── Cambiar color a VERDE
+print(Fore.GREEN)
+
+# ── Tiempo a esperar tras imprimir cada punto
+# ── En segundos
+WAIT = 1
+time.sleep(WAIT)
+
+# ──────────── Imprimir 4 puntos en la pantalla
+print(Cursor.POS(x=15, y=8), end='', flush=True)
+print('●')
+time.sleep(WAIT)
+
+print(Cursor.POS(x=12, y=9), end='', flush=True)
+print('●')
+time.sleep(WAIT)
+
+print(Cursor.POS(x=18, y=9), end='', flush=True)
+print('●')
+time.sleep(WAIT)
+
+print(Cursor.POS(x=15, y=10), end='', flush=True)
+print('●')
+time.sleep(WAIT)
+
+# ── Establecer colores por defecto
+print(Style.RESET_ALL, end='')
+
+# ── Enseñar el cursor antes de terminar
+print(ansi.CURSOR_ON)
+
+print("──────────────────────────────")
+print()
+```
+
+Este es el **resultado**:
+
 (DEBUG)  
 🚧 TODO 🚧
+
 
 * https://github.com/tartley/colorama/blob/master/colorama/ansi.py
 
