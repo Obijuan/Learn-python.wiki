@@ -2972,19 +2972,37 @@ from colorama import Fore, Back, Style
 
 En este ejemplo se muestra su uso para imprimir mensajes con diferentes atributos:
 
-* **Fichero**:  
+* **Fichero**:  38-colorama-from-import.py
 
-(DEBUG)  
-🚧 TODO 🚧
+```python
+# ──────────────────────────────────────────────────────
+# ── Pruebas de from ... import
+# ──────────────────────────────────────────────────────
+from colorama import Fore, Back, Style
 
-* https://github.com/tartley/colorama/blob/master/colorama/ansi.py
-* Explicación de la api de colorama, y algunos ejemplos
+print()
 
+# ── Impresión en diferentes colores
+print("══════════════════════════════")
+print(f"{Fore.GREEN}[GREEN] Mensaje de prueba")
+print(f"{Back.GREEN}[GREEN] Mensaje de prueba")
+
+# ── Establecer colores por defecto
+print(Style.RESET_ALL, end='')
+print("──────────────────────────────")
+print()
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-05-from.png)  
 
 ## Movimiento del cursor
 
 (DEBUG)  
 🚧 TODO 🚧
+
+* https://github.com/tartley/colorama/blob/master/colorama/ansi.py
 
 # Otros módulos ANSI
 
