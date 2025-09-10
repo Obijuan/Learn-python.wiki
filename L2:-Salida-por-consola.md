@@ -3078,6 +3078,7 @@ Existe muchos módulos python, instalables como paquetes a través de PyPi, que 
 Aquí se resumen algunos:
 
 * [Termcolor](https://pypi.org/project/termcolor/). Módulo básico para Imprimir texto con colores y estilos. Similar a Colorama
+* [Blessed](https://pypi.org/project/blessed/). Módulo avanzado que permite manejar colores, estilos de texto, posicionamiento del cursor, detección de teclas y redimensionamiento de ventana de forma portátil y sencilla
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -3085,7 +3086,6 @@ Aquí se resumen algunos:
 * ncurses (👍)
 * urwid
 * prompt_toolkit
-* blessed (👍)
 * textual (👍)
 * npyscreen
 * asciimatics (👍)
