@@ -2712,7 +2712,7 @@ Si el fichero ansi.py NO está en el mismo directorio, en el VSCode veremos que 
 
 # Módulo Colorama
 
-El módulo [Colorama](https://pypi.org/project/colorama/) contiene las definiciones de los códigos ANSI, y funciones para su utilización. Es como el módulo ansi que hemos creado, pero ampliado. Y al estar disponible en [pypi](https://pypi.org/) se puede instalar fácilmente como paquete
+El módulo [Colorama](https://pypi.org/project/colorama/) contiene las definiciones de algunos códigos ANSI, y funciones para su utilización. Es similar al módulo ansi que hemos creado, pero de utilización más sencilla para el posicionamiento del cursor. Al estar disponible en [pypi](https://pypi.org/) se puede instalar fácilmente como paquete
 
 Ya sabemos cómo se instalan los paquetes de python. De hecho, en esta sección [L1: Python-y-VSCode: Instalación de paquetes](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode#instalaci%C3%B3n-de-paquetes) se utilizó el paquete colorama como ejemplo
 
@@ -3085,3 +3085,6 @@ Este es el **resultado**:
 * [Tabla completa de caracteres unicode](https://symbl.cc/es/unicode-table/)  
 * [Otra web con los caracteres y conceptos definidos en UNICODE](https://www.compart.com/en/unicode/)  
 * [Códigos ANSI](https://en.wikipedia.org/wiki/ANSI_escape_code)  
+* [Paquete Colorama](https://pypi.org/project/colorama/)
+* [Colorama en Github](https://github.com/tartley/colorama/tree/master)    
+
