@@ -3073,10 +3073,15 @@ Este es el **resultado**:
 
 # Otros módulos ANSI
 
+Existe muchos módulos python, instalables como paquetes a través de PyPi, que nos permiten trabajar con código ANSI para hacer ventanas de texto, diálogos de entrada, animaciones, menús...
+
+Aquí se resumen algunos:
+
+* [Termcolor](https://pypi.org/project/termcolor/). Módulo básico para Imprimir texto con colores y estilos. Similar a Colorama
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* Termcolor
 * ncurses (👍)
 * urwid
 * prompt_toolkit
