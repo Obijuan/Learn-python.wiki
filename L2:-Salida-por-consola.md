@@ -739,15 +739,15 @@ Este es el resultado:
 
 # Cadenas de caracteres II
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Ya conocemos las cadenas de caracteres **normales** y las **formateadas**. Por ejemplo `"Hola"` es una cadena de texto normal, formada por 4 caracteres, mientras que `f'valor: {a}'` es una **cadena de texto formateada**. A priori no sabemos su valor concreto, sino que depende de la variable `a`, que puede ser otra cadena, un número o cualquier otro objeto
 
 Veremos dos nuevos tipos de cadenas: las **cadenas tipo raw** (crudas) y las **cadenas tipo byte**
 
 ## Carácter especial \
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 El carácter `\` es **especial**. Se denomina **carácter de escape** (no confundir con la secuencia de escape que veremos más adelante). Es el carácter que usamos para definir otros **caracteres especiales**, como por ejemplo el **salto de línea** `\n` o la **tabulación** `\t`
 
