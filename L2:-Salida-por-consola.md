@@ -664,7 +664,7 @@ El buffer también se vacía, y se vuelca en la pantalla, cuando recibe la orden
 En cualquier momento, sin necesidad de que llegue un carácter `\n`, si se hace un **print** con el parámetro `flush` a `True`, se vuelca el buffer en la pantalla (y se vacía)
 
 Esto resulta útil para crear barras de progreso o **animaciones**
-`
+
 Para entender el funcionamiento de print, su buffer y el efecto de **flush** vamos a hacer un experimento. Queremos crear una barra de progreso formada por 4 caracteres `*`. Cada segundo se imprime uno. De esta forma deberíamos ver cómo van apareciendo asteriscos de izquierda a derecha, uno por segundo
 
 Como los queremos imprimir todos en la misma línea, eliminamos el final de línea con el parámetro `end=''`. Este es el programa:
