@@ -2722,9 +2722,6 @@ Si el fichero ansi.py NO está en el mismo directorio, en el VSCode veremos que 
 
 # Módulo Colorama
 
-🚧 TODO 🚧  
-(DEBUG)
-
 El módulo [Colorama](https://pypi.org/project/colorama/) contiene las definiciones de algunos códigos ANSI, y funciones para su utilización. Es similar al módulo ansi que hemos creado, pero de utilización más sencilla para el posicionamiento del cursor. Al estar disponible en [pypi](https://pypi.org/) se puede instalar fácilmente como paquete
 
 Ya sabemos cómo se instalan los paquetes de python. De hecho, en esta sección [L1: Python-y-VSCode: Instalación de paquetes](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode#instalaci%C3%B3n-de-paquetes) se utilizó el paquete colorama como ejemplo
@@ -2759,6 +2756,10 @@ Si el módulo está bien instalado, el VSCode no nos mostrará ningún error y p
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-01-test.png)  
 
 ## Importando con otro nombre
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 El nombre del módulo que se importa a veces es muy largo (como `colorama`), o tiene un nombre raro. La instrucción `import` nos permite modificar el nombre de lo que se importa utilizando el comando `as`
 
