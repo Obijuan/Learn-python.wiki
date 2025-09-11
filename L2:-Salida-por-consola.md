@@ -2229,9 +2229,6 @@ Este es el resultado:
 
 ## Borrando una linea
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Para borrar una línea se utiliza el comando `ESC[nK`, donde `n` es un parámetro que puede valer `0`, `1` ó `2`. En esta tabla se resume lo que hace cada código:
 
 | Código ANSI  | Descripción |
@@ -2371,6 +2368,9 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-11-clear-line.gif)  
 
 ## Borrando parcial de la pantalla
+
+🚧 TODO 🚧  
+(DEBUG)
 
 La pantalla también se puede borrar total o parcialmente. El comando es `ESC[nJ`, donde `n` puede valer `0`, `1` ó `2`. Cuando vale `2` se borra la pantalla completamente (CLEAR) aunque la posición del cursor no se modifica (por eso no lo llamamos CLS)
 
