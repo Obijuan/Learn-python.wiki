@@ -771,10 +771,6 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 En la siguiente **tabla** se definen algunos de los **caracteres especiales**:
 
 | Secuencia | Carácter que representa | Descripción |
@@ -786,7 +782,12 @@ En la siguiente **tabla** se definen algunos de los **caracteres especiales**:
 | `\t`        |  `\t`                   | Tabulación horizontal |
 | `\b`        |  `\b`                   | Backspace: Retroceso del cursor |
 
-Utilizando el caraćter `\` también podemos definir cualquier otro carácter por su **código**. Por ejemplo, el carácter `A` tiene asignado el código 0x41. También lo podemos especificar como `\x41`. Así, el comando `print('\x41')` imprime el carácter `A` en la consola:
+
+🚧 TODO 🚧  
+(DEBUG)
+
+
+Utilizando el carácter `\` también podemos definir cualquier otro carácter por su **código**. Por ejemplo, el carácter `A` tiene asignado el código 0x41. También lo podemos especificar como `\x41`. Así, el comando `print('\x41')` imprime el carácter `A` en la consola:
 
 ```python
 (.venv) obijuan@JANEL:~/Develop/Learn-python$ python
