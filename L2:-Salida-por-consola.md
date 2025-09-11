@@ -171,9 +171,6 @@ Los programas de python son **interpretados**. Por ello primero se ejecuta el in
 
 ## Programa ejecutable en python
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Hay una manera de crear un fichero **ejecutable** que se puede arrancar sin escribir primero `python3`. Este fichero ejecutable se comporta como cualquier otro
 
 Este segundo ejemplo es el mismo "hola mundo" que el primero, pero ahora se puede convertir en ejecutable. Basta con añadir esta primera línea: `#!/usr/bin/env python3` 
@@ -192,6 +189,9 @@ Para ejecutarlo hay que escribir `./02-hola-mundo.py`
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/hello-world-03-ejecucion-directa.png)  
 
 # Cadenas de caracteres
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Los programas se comunican con el usuario mediante el envío de **mensajes** a la salida estándar, que se muestran en la consola de salida, en la posición del **cursor**. Estos mensajes de texto están compuestos por **caracteres**
 
