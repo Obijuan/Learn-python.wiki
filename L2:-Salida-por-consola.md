@@ -2792,10 +2792,6 @@ print("────────────────────────�
 
 ## Atributos de estilo
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 El texto puede tener 3 tipos de atributos: Normal, Brillante y apagado. Se accede a ellos a través del objeto `Style`. Estos son los valores que puede tener:
 
 | Estilo            | Descripción         |
@@ -2977,6 +2973,9 @@ Este es el **resultado**:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/colorama-04-back.png)  
 
 ## Uso de from ... import ...
+
+🚧 TODO 🚧  
+(DEBUG)
 
 En los ejemplos anteriores de colorama hemos usado el prefijo `col` para acceder a todos los objetos de esta biblioteca. Es posible importarlos directamente sin tener que usar este prefijo. Esto lo conseguimos indicando **explícitamente** los nombres de los objetos de colorama que queremos usar
 
