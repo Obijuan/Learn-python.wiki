@@ -523,10 +523,6 @@ Este es e resultado:
 
 # El módulo time
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Aunque esta sesión es sobre la **consola de salida**, vamos a introducir el **módulo time**, que lo necesitaremos en los ejemplos de la siguiente sección
 
 La función **print** que hemos estado usando hasta ahora forma parte del **núcleo** del lenguaje python, y por eso la podemos utilizar directamente. Es una **función primitiva**
@@ -534,6 +530,9 @@ La función **print** que hemos estado usando hasta ahora forma parte del **núc
 Sin embargo, hay muchas otras funciones que se encuentran en **módulos** separados. Para utilizar estas funciones tenemos primero que **importar** el módulo. Lo hacemos con la palabra reservada `import`
 
 ## La función sleep
+
+🚧 TODO 🚧  
+(DEBUG)
 
 En el módulo `time` hay varias funciones definidas. Una de ellas es `sleep(n)` que nos permite **hacer una pausa** de `n` segundos. Para utilizarla importamos el módulo `time` con `import time`. Para acceder a **sleep** utilizamos la notación `time.sleep()`
 
