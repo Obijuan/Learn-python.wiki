@@ -3090,6 +3090,18 @@ Aquí se resumen algunos:
 * [npyscren](https://npyscreen.readthedocs.io/introduction.html): Creación rápida de interfaces gráfcas en modo texto
 * [ascimatics](https://asciimatics.readthedocs.io/en/stable/): Creación de animaciones ASCII    
 
+# Conclusiones
+
+🚧 TODO 🚧
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
 # Enlaces
 * [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)   
 * [Código ascii](https://github.com/Obijuan/Learn-computers/wiki/Terminales#c%C3%B3digo-ascii). Apartado dentro del cuaderno técnico sobre Terminales: De la pluma al terminal  
