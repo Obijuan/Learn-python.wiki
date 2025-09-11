@@ -745,10 +745,6 @@ Veremos dos nuevos tipos de cadenas: las **cadenas tipo raw** (crudas) y las **c
 
 ## Carácter especial \
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 El carácter `\` es **especial**. Se denomina **carácter de escape** (no confundir con la secuencia de escape que veremos más adelante). Es el carácter que usamos para definir otros **caracteres especiales**, como por ejemplo el **salto de línea** `\n` o la **tabulación** `\t`
 
 ¿Qué ocurre si intentamos imprimir únicamente este carácter?. Vamos a probarlo. Abrimos el intérprete de python. Esto es lo que ocurre
@@ -775,16 +771,20 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
 
+🚧 TODO 🚧  
+(DEBUG)
+
+
 En la siguiente **tabla** se definen algunos de los **caracteres especiales**:
 
 | Secuencia | Carácter que representa | Descripción |
 |-----------|-------------------------| ------------|
-| \\        |  `\`                    | Barra invertida |
-| \"        |  `"`                    | Comillas dobles |
-| \n        |  `\n`                   | Salto de liena  |
-| \r        |  `\r`                   | Retorno de carro |
-| \t        |  `\t`                   | Tabulación horizontal |
-| \b        |  `\b`                   | Backspace: Retroceso del cursor |
+| `\\`        |  `\`                    | Barra invertida |
+| `\"`        |  `"`                    | Comillas dobles |
+| `\n`        |  `\n`                   | Salto de liena  |
+| `\r`        |  `\r`                   | Retorno de carro |
+| `\t`        |  `\t`                   | Tabulación horizontal |
+| `\b`        |  `\b`                   | Backspace: Retroceso del cursor |
 
 Utilizando el caraćter `\` también podemos definir cualquier otro carácter por su **código**. Por ejemplo, el carácter `A` tiene asignado el código 0x41. También lo podemos especificar como `\x41`. Así, el comando `print('\x41')` imprime el carácter `A` en la consola:
 
