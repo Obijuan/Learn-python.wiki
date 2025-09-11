@@ -905,7 +905,7 @@ Puedes encontrar más información sobre el código ASCII en el apartado [Códig
 🚧 TODO 🚧  
 (DEBUG)
 
-La función **print**, por defecto, imprime los números en formato decimal. Así por ejemplo, si inicializamos la variable con el valor `0xFF` (que es 255 en decimal), y luego la imprimimos con print, se obtiene el valor `255`
+La función **print**, por defecto, imprime los números en **formato decimal**. Así por ejemplo, si inicializamos la variable con el valor `0xFF` (que es 255 en decimal), y luego la imprimimos con print, se obtiene el valor `255`
 
 ```python
 (.venv) obijuan@JANEL:~/Develop/Learn-python$ python
