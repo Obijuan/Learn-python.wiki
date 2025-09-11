@@ -3126,6 +3126,10 @@ Al pulsar un botón la ventana se cierra y se puede ver el terminal que hay deba
 🚧 TODO 🚧  
 (DEBUG)
 
+* Cambiando la posicion del cursor
+* Ocultando/visualizando el cursor
+* Borrando la pantalla
+
 # Otros módulos ANSI
 
 Existe muchos módulos python, instalables como paquetes a través de PyPi, que nos permiten trabajar con códigos ANSI para hacer ventanas de texto, diálogos de entrada, animaciones, menús...
