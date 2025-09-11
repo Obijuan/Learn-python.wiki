@@ -2374,7 +2374,7 @@ Este es el resultado:
 
 La pantalla también se puede borrar total o parcialmente. El comando es `ESC[nJ`, donde `n` puede valer `0`, `1` ó `2`. Cuando vale `2` se borra la pantalla completamente (CLEAR) aunque la posición del cursor no se modifica (por eso no lo llamamos CLS)
 
-En esta tabla se resumen los comandos de borrade de pantalla:
+En esta tabla se resumen los comandos de borrado de pantalla:
 
 | Código ANSI |  Descripción |
 |-------------|--------------|
