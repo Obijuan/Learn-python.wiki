@@ -2977,7 +2977,7 @@ Este es el **resultado**:
 🚧 TODO 🚧  
 (DEBUG)
 
-En los ejemplos anteriores de colorama hemos usado el prefijo `col` para acceder a todos los objetos de esta biblioteca. Es posible importarlos directamente sin tener que usar este prefijo. Esto lo conseguimos indicando **explícitamente** los nombres de los objetos de colorama que queremos usar
+En los ejemplos anteriores de colorama hemos usado el prefijo `col` para acceder a todos los objetos de esta biblioteca. Es posible **importarlos directamente** sin tener que usar este prefijo. Esto lo conseguimos indicando **explícitamente** los nombres de los objetos de colorama que queremos usar
 
 Los objetos que normalmente usamos son `Fore`, `Back` y `Style`. Para acceder directamente basta con importarlos de esta forma:
 
