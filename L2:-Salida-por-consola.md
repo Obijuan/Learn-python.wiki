@@ -2084,8 +2084,8 @@ En la siguiente tabla se muestran los dos códigos para estas operaciones
 
 | Código ANSI | Descripción                      |
 |-------------|----------------------------------|
-| ESC [s      | Guardar la posición del cursor   |
-| ESC [u      | Recuperar la posición del cursor |
+| `ESC [s`      | Guardar la posición del cursor   |
+| `ESC [u`      | Recuperar la posición del cursor |
 
 En este ejemplo se imprime 4 fotogramas (de 4 caracteres) para realizar la animación de la bola. Para cada fotograma se recupera la posición del cursor donde imprimir el fotograma. Esta posición se ha grabado al comienzo
 
