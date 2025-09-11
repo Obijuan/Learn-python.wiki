@@ -976,10 +976,6 @@ Este es el resultado:
 
 ## La funcion ord()
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 La **función ord()** es la inversa de `chr()`. Es también una función del núcleo de python, que se puede usar sin tener que importar ningún módulo adicional. Se le pasa como argumento una cadena con un carácter y devuelve el punto de código unicode
 
 En este ejemplo se parte de los mismos caracteres anteriores, y se calculan sus códigos, que se imprimen en hexadecimal
@@ -1014,6 +1010,10 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/unicode-02-Ej-16-ord.png)  
 
 ## Codificación UTF8
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 El código UNICODE es **Abstracto**. Asigna un número a cada carácter. Sin embargo, este número **NO SE USA** directamente para representar los caracteres. Se transforma a otro código más adecuado. Uno de los más extendidos y utilizados es lo que se conoce como [codificación UTF-8](https://es.wikipedia.org/wiki/UTF-8)  
 
