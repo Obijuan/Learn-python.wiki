@@ -1015,9 +1015,6 @@ El código UNICODE es **Abstracto**. Asigna un número a cada carácter. Sin emb
 
 La mayoría de los caracteres se pueden representar con el código ASCII, es decir, que sólo se necesita 1 byte para su prepresentación. Por eso, en UTF-8 los caracteres del código ascii se codifican con sus correspondientes código ASCII. El resto de caracteres se codifican con más de 1 byte. Veamos un ejemplo:
 
-🚧 TODO 🚧  
-(DEBUG)
-
 | Caracter | Código Unicode | UTF8                | Tamaño UTF8 |
 |----------|----------------|---------------------|-------------|
 |   A      |  U+0041        | 0x41                | 1 byte      |
@@ -1028,6 +1025,9 @@ La mayoría de los caracteres se pueden representar con el código ASCII, es dec
 Como vemos, hay caracteres que ocupan 1 byte, 2 bytes, 3 bytes ó 4 bytes
 
 ## Método encode()
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Las cadenas tienen un **método** llamado `encode()` que generan una **cadena nueva de bytes** con la codificación indicada. Si no se indica nada, por defecto se codifica en UTF8
 
