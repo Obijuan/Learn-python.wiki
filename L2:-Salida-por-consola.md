@@ -252,9 +252,6 @@ Observamos cómo los números se han distribuido en dos regiones. Ambas están s
 
 ## Concatenación de cadenas literales
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Dos cadenas literales separadas por espacios se consideran como si fuesen la misma cadena única. Por ejemplo si tenemos estas dos cadenas `"Hola " "Mundo"`, es equivalente a tener sólo una cadena: `"Hola Mundo"`
 
 Esto nos permite escribir mensajes multilínea con un único **print()**
@@ -315,6 +312,10 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-03-Ej-05.png)  
 
 ## Cadenas multilíneas
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 Existe otra manera de imprimir mensajes multilinea, utilizando como delimitador 3 comillas simples (`"""`). Las cadenas delimitadas de esa forma pueden contener directamente varias líneas, sin tener que poner explícitamente el carácter `\n`
 
