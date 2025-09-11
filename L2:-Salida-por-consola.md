@@ -73,6 +73,10 @@
   * [Uso de from ... import ...](#uso-de-from--import-)  
   * [Movimiento del cursor](#movimiento-del-cursor)  
 * [Otros módulos ANSI](#otros-m%C3%B3dulos-ansi)  
+* [Conclusiones](#conclusiones)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
+* [Enlaces](#enlaces)  
 
 
 🚧 TODO 🚧
