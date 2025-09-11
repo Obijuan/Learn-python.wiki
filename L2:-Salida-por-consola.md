@@ -143,10 +143,6 @@ Por defecto,  el cursor **avanza** una posición hacia la derecha cada vez que s
 
 # Programa Hola Mundo
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Llega el momento de programar. Empezamos por **el programa más sencillo posible**, que ya conocemos. Pero ahora utilizamos los conocimientos que tenemos para describirlo. La misión del programa "hola mundo" es **imprimir** la cadena `"Hola mundo"` en la **consola de salida**
 
 * **Fichero**: 01-hola_mundo.py
@@ -155,11 +151,12 @@ Llega el momento de programar. Empezamos por **el programa más sencillo posible
 print("Hola mundo")
 ```
 
-
 Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los ficheros python, los **editamos**, los **ejecutamos** y los **depuramos**. Todo esto ya lo vimos en la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode)  
 
-
 ## Ejecución desde el terminal
+
+🚧 TODO 🚧  
+(DEBUG)
 
 En la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode) también vimos cómo podemos configurar el VSCode para que el programa python se ejecute en una **terminal externo** (Configuración RUN File 2). Con externo nos referimos a uno que está fuera del VSCode
 
