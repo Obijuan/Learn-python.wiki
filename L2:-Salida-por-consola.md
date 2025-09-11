@@ -127,9 +127,6 @@ obijuan@JANEL:~/Develop/Learn-python/wiki$ tput lines cols
 
 La pantalla del terminal gráfico es nuestra **consola de salida**. Es el lugar por donde nuestros **programas en python** mostrarán los mensajes que se quieren enseñar al usuario
 
-🚧 TODO 🚧
-(DEBUG)
-
 Cuando se **ejecutan** los programas en python **desde la terminal**, heredan esta consola de salida, que pasa a llamarse la **salida estándar**. Cuando se usa el comando `print` para generar un mensaje, se saca por su salida estándar. Todos los programas python tiene asociada esta salida estándar
 
 Cuando se ejecutan los programas desde el entorno VSCode, la salida estándar está asociada a una **ventana del VSCode**. Pero desde el punto de vista del programa da igual. Simplemente se sacan mensajes por esta salida estándar
@@ -139,6 +136,9 @@ En esta sesión nos centraremos en el **manejo de la pantalla de texto** de nues
 Puedes encontrar **más información** sobre los terminales y su evolución en la [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)  
 
 ## El cursor
+
+🚧 TODO 🚧
+(DEBUG)
 
 Cuando desde nuestros programas mandamos imprimir un mensaje en la consola de salida, ¿en qué posición de la pantalla sale?. Existe un elemento gráfico, llamado **cursor** que nos indica **la posición de pantalla activa**. Es la posición donde se va a imprmir el **siguiente carácte**r que se envíe. Esto es importante, porque la posición del cursor la podemos modificar, para así poder imprimir caracteres en la posición que queramos
 
