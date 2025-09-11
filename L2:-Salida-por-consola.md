@@ -1043,9 +1043,6 @@ Cuando estamos trabajando a bajo nivel, y queremos por ejemplo enviar una cadena
 
 ## Método decode()
 
-🚧 TODO 🚧  
-(DEBUG)
-
 El método **decode()** es el contrario a **encode()**. Convierte una cadena de bytes a su equivalente cadena normal. Su principal utilidad es para obtener cadenas recibidas de un dispositivo externo por puerto serie. Lo que se reciben son los bytes, y con el método **decode()** se convierten en su cadena correspondiente
 
 ```python
@@ -1056,6 +1053,10 @@ El método **decode()** es el contrario a **encode()**. Convierte una cadena de 
 ```
 
 # Métodos de cadena
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 Cuando definimos una cadena, bien literal o bien mediante una variable de tipo `str`, disponemos de una serie de **métodos** para crear cadenas nuevas a partir de ellas
 
