@@ -438,10 +438,6 @@ Este es el resultado:
 
 ## Longitud de las cadenas, en caracteres
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Las cadenas están formadas por caracteres, visibles o de control. La función `len()` devuelve **la longitud en caracteres** de una cadena. Da igual el tipo de caracteres que tenga la cadena: emojis, letras acentuadas, letras normales, números... Cada carácter cuenta como 1
 
 * **Fichero**: 08-len-car.py
@@ -482,6 +478,11 @@ Este es el resultado:
 En el último ejemplo nos fijamos que la longitud de "Hola" es de 5, porque se está contando también el carácter de salto de línea
 
 ## Tipo str
+
+🚧 TODO 🚧  
+(DEBUG)
+
+
 
 Las **cadenas** son uno de los tipos básicos de python. Para conocer de qué tipo es una constante o una variable utilizamos la palabra reservada `type()`
 
