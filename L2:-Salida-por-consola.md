@@ -1029,7 +1029,7 @@ Como vemos, hay caracteres que ocupan 1 byte, 2 bytes, 3 bytes ó 4 bytes
 🚧 TODO 🚧  
 (DEBUG)
 
-Las cadenas tienen un **método** llamado `encode()` que generan una **cadena nueva de bytes** con la codificación indicada. Si no se indica nada, por defecto se codifica en UTF8
+Las cadenas tienen un **método** llamado `encode()` que genera una **cadena nueva de bytes** con la codificación indicada. Si no se indica nada, por defecto se codifica en UTF8
 
 En este ejemplo almacenamos la cadena `"Hola🙂"` en la variable `cad`, la convertimos a cadena de bytes y calculamos su **Longitud en bytes**
 
