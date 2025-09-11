@@ -654,7 +654,9 @@ En esta **animación** se muestra el funcionamiento. Los caracteres se almacenan
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-04-buffer-anim.gif)   
 
-El buffer también se vacía, volcándose en la pantalla, cuando recibe la orden **flush**
+Así, el **carácter de control** `\n` tiene 2 funciones. Por un lado provoca que se **vacíe el buffer**, mostrando todos los caracteres en la pantalla. Por otro hace que el **cursor avance** a la siquiente línea y se sitúe en su comienzo
+
+El buffer también se vacía, y se vuelca en la pantalla, cuando recibe la orden **flush**
 
 ## El parámetro flush
 
