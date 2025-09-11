@@ -230,7 +230,7 @@ El otro grupo de caracteres son los de **control**, que NO están asociados a un
 
 Un ejemplo es el carácter de control de **salto de línea**, que se representa con este símbolo: `\n`. Cuando la consola recibe este carácter provoca que el **cursor** se sitúe en el extremo izquierdo de la línea siguiente
 
-Esto nos permite crear cadenas literales que contengan saltos de línea en su interior. Por ejemplo la cadena `"PRIMERA LINEA\nSEGUNDA LINEA"` provoca que se imprime el mensaje en dos líneas separadas
+Esto nos permite crear cadenas literales que contengan saltos de línea en su interior. Por ejemplo la cadena `"PRIMERA LINEA\nSEGUNDA LINEA"` provoca que se imprima el mensaje en dos líneas separadas
 
 Otro ejemplo de carácter de control es el de **tabulación**, que se representa como `\t`. Cuando la consola recibe este carácter avanza el cursor hacia la derecha hasta alcanzar el comienzo de la siguiente región
 
