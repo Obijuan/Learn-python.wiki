@@ -1327,10 +1327,6 @@ Este es el resultado:
 
 ## Subcadenas fuera de rango
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 A diferencia del acceso a los caracteres individuales usando un índice, en el caso de las slices NO SE PRODUCE UN ERROR. Si se lee una subcadena que cae fuera de la cadena, se devuelve la cadena nula ''
 
 ```python
@@ -1345,6 +1341,11 @@ A diferencia del acceso a los caracteres individuales usando un índice, en el c
 NO se produce NINGUNA excepción
 
 # Códigos ANSI
+
+🚧 TODO 🚧  
+(DEBUG)
+
+
 
 Los códigos ansi son cadenas de caracteres que al imprimirse en la consola permiten controlar su funcionamiento. Son como los **caracteres de control**, pero con formato de cadena. Con estos códigos podemos cambiar el color del texto que se imprime en la consola, posicionar el cursor en cualquier posición, borrar la pantalla...
 
