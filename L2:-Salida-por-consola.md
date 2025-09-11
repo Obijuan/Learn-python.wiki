@@ -2580,9 +2580,6 @@ En los ejemplos que hemos visto en la sección anterior, se definen los **comand
 
 Lo ideal sería agrupar todas esas definiciones en **un módulo** que se puediese **reutilizar** para todos los ejemplos
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Esa es precisamente la idea de **Módulo**: Un conjunto de herramientas de programación (funciones, constantes...) que se pueden utilizar dentro de nuestros programas. Lo que se quiere es **reutilizar** el código. Así es todo más fácil de mantener, y mucho más legible
 
 En esta sección vamos a crear **nuestro propio módulo ansi.py**, y lo vamos a utilizar desde otros ejemplos
@@ -2681,6 +2678,9 @@ DEFAULT = ESC + '[0m'
 ¡Y ya está!
 
 ## Usando el módulo ansi
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Para utilizar un módulo basta con utilizar la instrucción `import` que ya conocemos, y escribir el nombre del módulo. Los módulos siempre estará en un fichero python, con extensión .py. Pero al utilizar `import` no hace falta poner la extensión
 
