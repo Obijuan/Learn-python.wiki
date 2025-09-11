@@ -1231,10 +1231,6 @@ Por ello, siempre que se accede a la lectura de un carácter, hay que asegurarse
 
 ## Acceso a subcadenas
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Dada una cadena podemos obtener una subcadena dentro de ella aportando los índices del carácter inicial (`i`) y final (`f`) usando la notación `cadena[i:f]`. La subcadena extraida se denomina `slice` (rodaja). En este ejemplo partimos de la cadena `HOLA🙂` y obtenemos la subcadena `HO`, que contiene solo los dos primeros caracteres
 
 ```python
@@ -1329,7 +1325,11 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-04-hola-anim.gif)  
 
-## subcadenas fuera de rango
+## Subcadenas fuera de rango
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 A diferencia del acceso a los caracteres individuales usando un índice, en el caso de las slices NO SE PRODUCE UN ERROR. Si se lee una subcadena que cae fuera de la cadena, se devuelve la cadena nula ''
 
