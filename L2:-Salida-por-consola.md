@@ -495,9 +495,6 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 ## El operador *
 
-🚧 TODO 🚧  
-(DEBUG)
-
 El operador `*` se usa para construir una nueva cadena formada por la **repetición** de la cadena original. Así por ejemplo, la cadena `"H" * 3` se transforma en una cadena que tiene 3 caracteres `H`: "HHH"
 
 * **Fichero**: 09-operador-asterisco.py
@@ -525,6 +522,10 @@ Este es e resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-07-Ej-09-asterisco.png)  
 
 # El módulo time
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 Aunque esta sesión es sobre la **consola de salida**, vamos a introducir el **módulo time**, que lo necesitaremos en los ejemplos de la siguiente sección
 
