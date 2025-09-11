@@ -2682,7 +2682,7 @@ DEFAULT = ESC + '[0m'
 🚧 TODO 🚧  
 (DEBUG)
 
-Para utilizar un módulo basta con emplear la instrucción `import` que ya conocemos, y escribir el nombre del módulo. Los módulos siempre estará en un fichero python, con extensión .py. Pero al utilizar `import` no hace falta poner la extensión
+Para utilizar un módulo basta con emplear la instrucción `import` que ya conocemos, y escribir el nombre del módulo. Los módulos siempre estarán en un fichero python, con extensión .py. Pero al utilizar `import` no hace falta poner la extensión
 
 Así, para utilizar nuestro módulo desde un programa bastará con incluir la instrucción 
 
