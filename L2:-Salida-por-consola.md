@@ -155,9 +155,6 @@ Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los f
 
 ## Ejecución desde el terminal
 
-🚧 TODO 🚧  
-(DEBUG)
-
 En la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode) también vimos cómo podemos configurar el VSCode para que el programa python se ejecute en una **terminal externo** (Configuración RUN File 2). Con externo nos referimos a uno que está fuera del VSCode
 
 Para **ejecutarlo desde el terminal**, al margen del VSCode, lo que hacemos es abrir el terminal, situarnos en el directorio donde se encuentra el fichero `01-hola_mundo.py` y escribir este comando: `python 01-hola_mundo.py`
@@ -173,6 +170,9 @@ En esta **animación** se muestra el proceso
 Los programas de python son **interpretados**. Por ello primero se ejecuta el intérprete de python y este a su vez ejecuta el programa en python
 
 ## Programa ejecutable en python
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Hay una manera de crear un fichero **ejecutable** que se puede arrancar sin escribir primero `python3`. Este fichero ejecutable se comporta como cualquier otro
 
