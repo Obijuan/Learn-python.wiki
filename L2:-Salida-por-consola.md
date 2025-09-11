@@ -579,9 +579,6 @@ La función **print** ya la conocemos y la hemos estado usando en los ejemplos a
 
 ## Parametro sep: separador de elementos
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Podemos imprimir todos los elementos que queramos, pasándolos como argumentos separados por una coma (`,`). Estos elementos no sólo pueden ser cadenas (con o sin formato), sino cualquier otra variable, de cualquier tipo. Por defecto, los diferentes elementos se imprimen usando como separador un espacio
 
 Sin embargo esto lo podemos modificar cambiando el valor del parámetro `sep`, que por defecto vale `" "` (Un espacio en blanco)
@@ -611,6 +608,9 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-01-Ej-10-sep.png)  
 
 ## Parametro end: terminador de líneas
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Cuando la instrucción print ha terminado de imprimir todos los elementos pasados como parámetros, añade un **carácter final de terminación**, que por defecto es `\n` (Salto de línea). Es decir, que por defecto, print imprime un mensaje y realiza un **salto de línea**, para que el siguiente print se produzca en la siguiente línea
 
