@@ -1520,9 +1520,6 @@ Este es el resultado:
 
 ## Cambiando el color del fondo
 
-🚧 TODO 🚧  
-(DEBUG)
-
 En este ejemplo se cambia el color del fondo. Los códigos ANSI se van acumulando, por eso los programas cada vez son más grandes
 
 * **Fichero**: 24-ansi-color-fondo.py
@@ -1684,6 +1681,10 @@ print()
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-06-color-fondo-azul.png)  
 
 ## Ocultando/Mostrando el cursor
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 Normalmente el cursor se muestra en la consola. Esto es interesante para la introducción de datos. Moviendo el cursor podemos editar la información que introducimos, borrarla, actualizarla... Sabemos en todo momento dónde se escribirá el siguiente carácter
 
