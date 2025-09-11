@@ -479,11 +479,6 @@ En el último ejemplo nos fijamos que la longitud de "Hola" es de 5, porque se e
 
 ## Tipo str
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
-
 Las **cadenas** son uno de los tipos básicos de python. Para conocer de qué tipo es una constante o una variable utilizamos la palabra reservada `type()`
 
 Si lo que le pasamos como argumento a type es una cadena, responde con `<class 'str'>`. Nos indica que el elemento pertenece a la clase str (que es la que define el tipo str)
@@ -499,6 +494,9 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>>
 ```
 ## El operador *
+
+🚧 TODO 🚧  
+(DEBUG)
 
 El operador `*` se usa para construir una nueva cadena formada por la **repetición** de la cadena original. Así por ejemplo, la cadena `"H" * 3` se transforma en una cadena que tiene 3 caracteres `H`: "HHH"
 
