@@ -609,9 +609,6 @@ Este es el resultado:
 
 ## Parametro end: terminador de líneas
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Cuando la instrucción print ha terminado de imprimir todos los elementos pasados como parámetros, añade un **carácter final de terminación**, que por defecto es `\n` (Salto de línea). Es decir, que por defecto, print imprime un mensaje y realiza un **salto de línea**, para que el siguiente print se produzca en la siguiente línea
 
 Sin embargo, con el parámetro `end` podemos indicar que se escriba otro carácter diferente al final, o incluso que no se escriba ninguno
@@ -643,6 +640,9 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-02-Ej-11-end.png)  
 
 ## El buffer de salida
+
+🚧 TODO 🚧  
+(DEBUG)
 
 La impresiones de mensaje en la pantalla se realizan a través del **sistema operativo**. La instrucción `print` envía la cadena de caracteres al sistema operativo, y éste la procesa **carácter a carácter**. Pero en vez de imprimir carácter a carácter, el sistema operativo los almacena en un **buffer**
 
