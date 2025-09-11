@@ -926,9 +926,6 @@ En los ejemplos de las siguientes secciones necesitamos **mostrar números en he
 >>>
 ```
 
-🚧 TODO 🚧  
-(DEBUG)
-
 * Por otro lado se pueden utilizar **cadenas f**. Tras el nombre de la variable a imprimir, se coloca el sufijo `:x`, que significa que se imprima el valor en hexadecimal. Si se utiliza el sufijo `:X` (x en mayúsculas) se imprime el número en hexadecimal pero utilizando caracteres en mayúsculas. Con este método no se imprime el prefijo `0x`
 
 ```python
@@ -942,6 +939,10 @@ FF, ff
 ```
 
 ## La funcion chr()
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 La función `chr()` forma parte del núcleo de python, por lo que no es necesario importar ningún módulo para utilizarla. Esta función toma como entrada un **punto de código unicode** y devuelve una **cadena** con el carácter unicode correspondiente
 
