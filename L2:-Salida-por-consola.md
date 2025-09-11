@@ -83,9 +83,6 @@
 🚧 TODO 🚧
 
 
-🚧 TODO 🚧
-(DEBUG)
-
 Empezamos nuestra aventura de **programar en python**. Pero antes, veremos primero algunos **conceptos fundamentales**, que nos pondrán en contexto
 
 ## La consola
@@ -109,6 +106,9 @@ Aunque los ordenadores de ahora son gráficos, en las **máquinas Linux** todav�
 Pulsando **Ctrl+Alt+F2** vuelves al entorno gráfico
 
 ## Terminales gráficos
+
+🚧 TODO 🚧
+(DEBUG)
 
 Actualmente **los terminales son gráficos**. Son ventanas que se abren en el escritorio, y en su interior aparece la **línea de comandos**. Si tenemos la ventana seleccionada, el teclado sólo envía caracteres a ese terminal, y los mensajes devueltos por el sistema operativo se muestran sólo en esa ventana
 
