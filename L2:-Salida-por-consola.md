@@ -223,9 +223,6 @@ Observamos que cada cadena literal se ha impreso en la consola en **líneas dife
 
 ## Caracteres de control
 
-🚧 TODO 🚧  
-(DEBUG)
-
 El otro grupo de caracteres son los de **control**, que NO están asociados a una representación gráfica, sino a una **acción de control** de la consola de salida. Estos caracteres, cuando se envían a la consola de salida, modifican su comportamiento
 
 Un ejemplo es el carácter de control de **salto de línea**, que se representa con este símbolo: `\n`. Cuando la consola recibe este carácter provoca que el **cursor** se sitúe en el extremo izquierdo de la línea siguiente
@@ -254,6 +251,9 @@ Esta es la salida en la consola:
 Observamos cómo los números se han distribuido en dos regiones. Ambas están separadas por un tab. Los números se alinean a la izquierda de cada región
 
 ## Concatenación de cadenas literales
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Dos cadenas literales separadas por espacios se consideran como si fuesen la misma cadena única. Por ejemplo si tenemos estas dos cadenas `"Hola " "Mundo"`, es equivalente a tener sólo una cadena: `"Hola Mundo"`
 
