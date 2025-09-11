@@ -940,10 +940,6 @@ FF, ff
 
 ## La funcion chr()
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 La función `chr()` forma parte del núcleo de python, por lo que no es necesario importar ningún módulo para utilizarla. Esta función toma como entrada un **punto de código unicode** y devuelve una **cadena** con el carácter unicode correspondiente
 
 En este ejemplo se parte de los códigos 0x41, 0xD1, 0x2591, 0x1F642, que se corresponden con los caracteres `A`, `Ñ`, `░` y `🙂` respectivamente. Estos códigos se convierten al carácter correspondiente mediante `chr()` y se imprimen en la consola
@@ -979,6 +975,10 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/unicode-01-Ej-15-chr.png)  
 
 ## La funcion ord()
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 La **función ord()** es la inversa de `chr()`. Es también una función del núcleo de python, que se puede usar sin tener que importar ningún módulo adicional. Se le pasa como argumento una cadena con un carácter y devuelve el punto de código unicode
 
