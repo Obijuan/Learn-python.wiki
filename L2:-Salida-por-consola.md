@@ -657,10 +657,6 @@ El buffer también se vacía, y se vuelca en la pantalla, cuando recibe la orden
 
 ## El parámetro flush
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 En cualquier momento, sin necesidad de que llegue un carácter `\n`, si se hace un **print** con el parámetro `flush` a `True`, se vuelca el buffer en la pantalla (y se vacía)
 
 Esto resulta útil para crear barras de progreso o **animaciones**
@@ -742,6 +738,10 @@ Este es el resultado:
 ¡Ahora si! Cada vez que se imprime un asterisco se visualiza en la pantalla, y hasta que no pasa un segundo no se muestra el siguiente. Ya sabemos cómo utilizar el parámetro `flush`. Nos resultará muy útil de ahora en adelante
 
 # Cadenas de caracteres II
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 Ya conocemos las cadenas de caracteres **normales** y las **formateadas**. Por ejemplo `"Hola"` es una cadena de texto normal, formada por 4 caracteres, mientras que `f'valor: {a}'` es una **cadena de texto formateada**. A priori no sabemos su valor concreto, sino que depende de la variable `a`, que puede ser otra cadena, un número o cualquier otro objeto
 
