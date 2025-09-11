@@ -1124,7 +1124,7 @@ Este es el resultado:
 
 
 
-Cuando definimos cadenas, podemos acceder fragmentos de ellas, con caracteres contiguos. El fragmento más pequeño posible es un único carácter
+Cuando definimos cadenas, podemos acceder a fragmentos de ellas, con caracteres contiguos. El fragmento más pequeño posible es un único carácter
 
 ## Acceso a caracteres individuales
 
