@@ -113,9 +113,6 @@ En este pantallazo se muestra un terminal gráfico en mi ordenador con Ubuntu/Li
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/Intro-03-ubuntu-terminal.png)  
 
-🚧 TODO 🚧
-(DEBUG)
-
 Los terminales gráficos imitan los antiguos terminales de texto. Y aunque podemos cambiar su resolución sin más que modificar el tamaño de la ventana, por defecto tienen una resolución de 80x24
 
 Con el comando `tput lines cols` se muestra la resolución actual de la consola
@@ -130,7 +127,10 @@ obijuan@JANEL:~/Develop/Learn-python/wiki$ tput lines cols
 
 La pantalla del terminal gráfico es nuestra **consola de salida**. Es el lugar por donde nuestros **programas en python** mostrarán los mensajes que se quieren enseñar al usuario
 
-Cuando se **ejecutan** los programas **desde la terminal**, heredan esta consola de salida, que pasa a llamarse la **salida estándar**. Cuando se usa el comando `print` para generar un mensaje, se saca por su salida estándar. Todos los programas python tiene asociada esta salida estándar
+🚧 TODO 🚧
+(DEBUG)
+
+Cuando se **ejecutan** los programas en python **desde la terminal**, heredan esta consola de salida, que pasa a llamarse la **salida estándar**. Cuando se usa el comando `print` para generar un mensaje, se saca por su salida estándar. Todos los programas python tiene asociada esta salida estándar
 
 Cuando se ejecutan los programas desde el entorno VSCode, la salida estándar está asociada a una **ventana del VSCode**. Pero desde el punto de vista del programa da igual. Simplemente se sacan mensajes por esta salida estándar
 
