@@ -137,14 +137,14 @@ Puedes encontrar **más información** sobre los terminales y su evolución en l
 
 ## El cursor
 
-🚧 TODO 🚧
-(DEBUG)
-
 Cuando desde nuestros programas mandamos imprimir un mensaje en la consola de salida, ¿en qué posición de la pantalla sale?. Existe un elemento gráfico, llamado **cursor** que nos indica **la posición de pantalla activa**. Es la posición donde se va a imprmir el **siguiente carácte**r que se envíe. Esto es importante, porque la posición del cursor la podemos modificar, para así imprimir caracteres en diferentes lugares de la pantalla
 
 Por defecto,  el cursor **avanza** una posición hacia la derecha cada vez que se imprime un carácter.  Una vez que alcanza el extremo derecho, pasa automáticamente al primer carácter de la **línea siguiente**. Si resulta que es la **linea inferior**, se hace un desplazamiento de la pantalla hacia arriba (scroll)
 
 # Programa Hola Mundo
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Ya sabemos utilizar el VSCode con python. Con esta herramienta **creamos** los ficheros python, los **editamos**, los **ejecutamos** y los **depuramos**. Todo esto ya lo vimos en la [sesión L1](https://github.com/Obijuan/Learn-python/wiki/L1:-Python-y-VScode)  
 
