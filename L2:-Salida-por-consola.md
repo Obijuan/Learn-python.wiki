@@ -1692,7 +1692,7 @@ Sin embargo en aplicaciones donde se muestra información en la pantalla el curs
 
 Existe un código ANSI para **ocultar** el cursor, y otro para **visualizarlo** de nuevo
 
-En este ejemplo se borra la pantalla, se imprime un mensaje mostrando el cursor y se espera unos segundos para apreciar el cursor. Después se oculta el cursor y se muestra otro mensaje. Por último se muestra el cursor  y se termina
+En este ejemplo se borra la pantalla, se imprime un mensaje mostrando el cursor y se espera unos segundos. Después se oculta el cursor y se muestra otro mensaje. Por último se muestra el cursor  y se termina
 
 * **Fichero**: 26-ansi-cursor-on-off.py 
 
