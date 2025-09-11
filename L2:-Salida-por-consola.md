@@ -78,10 +78,9 @@
 * [Licencia](#licencia)  
 * [Enlaces](#enlaces)  
 
+# Introducción
 
 🚧 TODO 🚧
-
-# Introducción
 
 Empezamos nuestra aventura de **programar en python**. Pero antes, veremos primero algunos **conceptos fundamentales**, que nos pondrán en contexto
 
