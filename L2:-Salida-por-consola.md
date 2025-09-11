@@ -575,16 +575,16 @@ En esta **animación** se muestra el resultado
 # La función PRINT
 
 
-🚧 TODO 🚧  
-(DEBUG)
-
 La función **print** ya la conocemos y la hemos estado usando en los ejemplos anteriores. Vamos a analizar qué otros parámetros tiene
 
 ## Parametro sep: separador de elementos
 
+🚧 TODO 🚧  
+(DEBUG)
+
 Podemos imprimir todos los elementos que queramos, pasándolos como argumentos separados por una coma (`,`). Estos elementos no sólo pueden ser cadenas (con o sin formato), sino cualquier otra variable, de cualquier tipo. Por defecto, los diferentes elementos se imprimen usando como separador un espacio
 
-Sin embargo esto lo podemos modificar cambiando el valor de parámetro `sep`, que por defecto vale `" "`
+Sin embargo esto lo podemos modificar cambiando el valor del parámetro `sep`, que por defecto vale `" "`
 
 En este ejemplo se muestra 4 elementos, primero usando el separador por defecto (espacio) y luego usando como separador una coma (`,`)
 
