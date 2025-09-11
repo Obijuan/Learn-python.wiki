@@ -1347,7 +1347,7 @@ NO se produce NINGUNA excepción
 
 
 
-Los códigos ansi son cadenas de caracteres que al imprimirse en la consola permiten controlar su funcionamiento. Son como los **caracteres de control**, pero con formato de cadena. Con estos códigos podemos cambiar el color del texto que se imprime en la consola, posicionar el cursor en cualquier posición, borrar la pantalla...
+Los códigos ansi son cadenas de caracteres que al imprimirse en la consola permiten controlar su funcionamiento. Son como los **caracteres de control**, pero con formato de cadena. Con estos códigos podemos cambiar el color del texto que se imprime en la consola, mover el cursor a cualquier posición, borrar la pantalla...
 
 Estos códigos tienen la característica de que empiezan por el carácter `\x1b` (Código de control ESC) seguido por `[`.  Esto indica el **comienzo de un commando**. A continuación se envía el **comando** en sí, que suelen ser números y letras con un formato determinado
 
