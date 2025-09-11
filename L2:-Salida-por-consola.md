@@ -872,9 +872,6 @@ Esta representación de caracteres mediante números la llamamamos **codificaci�
 
 ## Unicode
 
-🚧 TODO 🚧  
-(DEBUG)
-
 El estándard [unicode](https://es.wikipedia.org/wiki/Unicode) define más de **medio millón de símbolos**. Incluye los caracteres de todas las lenguas, números, símbolos matemáticos, emoticonos, símbolos para dibujar recuadros...
 
 Unicode asigna un **nombre** a cada carácter y un **código**, denominado **punto de código** (code point). Los puntos de código se denotan mediante el prefijo `U+` seguido del código en hexadecimal
@@ -896,6 +893,9 @@ Estos son algunos ejemplos de caracteres y sus **puntos de código** correspondi
 En este enlace se puede encontrar la **tabla completa** con TODOS los caracteres unicode: https://symbl.cc/es/unicode-table/
 
 ## Código ASCII
+
+🚧 TODO 🚧  
+(DEBUG)
 
 El **código ASCII** fue el primer estándar para la representación de los caracteres. Es un código de **7 bits** (que permite representar 128 caracteres). Los 32 primeros caracteres (del 0 al 31) son **caracteres de control** (no visibles). Incluye las letras  minúsuculas, mayúsculas, números, operaciones matemáticas y símbolos de puntuación. NO INCLUYE la ñ y ni los caracteres con acento
 
