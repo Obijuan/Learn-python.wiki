@@ -1342,11 +1342,6 @@ NO se produce NINGUNA excepción
 
 # Códigos ANSI
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
-
 Los códigos ansi son cadenas de caracteres que al imprimirse en la consola permiten controlar su funcionamiento. Son como los **caracteres de control**, pero con formato de cadena. Con estos códigos podemos cambiar el color del texto que se imprime en la consola, mover el cursor a cualquier posición, borrar la pantalla...
 
 Estos códigos tienen la característica de que empiezan por el carácter `\x1b` (Código de control ESC) seguido por `[`.  Esto indica el **comienzo de un commando**. A continuación se envía el **comando** en sí, que suelen ser números y letras con un formato determinado
@@ -1356,6 +1351,10 @@ Las pantallas de texto tienen típicamente un tamaño de 80 x 24: 24 líneas de 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-01-size.svg)  
 
 ## Cursor a Home
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 El cursor se lleva a la posición de origen (1,1) mediante el comando `ESC[H`. En este ejemplo se imprime el carácter '🙂' en la posición (1,1). Previamente se imprime la cadena "HOLA...". Antes de ejecutar el programa dar varias veces a la tecla enter para que salgan varios prompts del sistema operativo y comprobar que efectivamente se imprime en home
 
