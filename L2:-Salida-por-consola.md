@@ -3116,10 +3116,11 @@ curses.endwin()
 
 Este es el resultado al ejecutamos. Observamos que inicialmente en el terminal hay información (se ha ejecutado previamente el comando `ls`). Al arrancar el programa aparece una ventana nueva encima del terminal. Esta ventana no tiene bordes y tiene el fondo negro. En ella se realiza la impresión de la cadena
 
-(Animación)  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/curses-01-hello-world.gif)  
 
 Al pulsar un botón la ventana se cierra y se puede ver el terminal que hay debajo de ella. No se ha perdido información   
 
+## Imprimiendo en colores
 
 🚧 TODO 🚧  
 (DEBUG)
