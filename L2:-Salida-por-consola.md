@@ -147,7 +147,7 @@ Por defecto,  el cursor **avanza** una posición hacia la derecha cada vez que s
 (DEBUG)
 
 
-Llega el momento de programar. Empezamos por el programa más sencillo posible, que ya conocemos. Pero ahora utilizamos los conocimientos que tenemos para describirlo. La misión del programa "hola mundo" es **imprimir** la cadena `"Hola mundo"` en la **consola de salida**
+Llega el momento de programar. Empezamos por **el programa más sencillo posible**, que ya conocemos. Pero ahora utilizamos los conocimientos que tenemos para describirlo. La misión del programa "hola mundo" es **imprimir** la cadena `"Hola mundo"` en la **consola de salida**
 
 * **Fichero**: 01-hola_mundo.py
 
