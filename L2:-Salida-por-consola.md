@@ -402,10 +402,6 @@ Este es el resultado:
 
 ## Cadenas formateadas
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Las cadenas formateadas nos permiten crear una cadena a partir de **variables**. Estas variables se meten dentro de la propia cadena como **parámetros**. Las cadenas formateadas comienzan por `f"` o `f'`
 
 En el ejemplo 7 vemos estas cadenas en funcionamiento. Primero se definen las variables, y luego se construye una cadena formateada con todas ellas. Esta cadena se imprime en la consola
@@ -441,6 +437,10 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-05-Ej-07-format.png)  
 
 ## Longitud de las cadenas, en caracteres
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 Las cadenas están formadas por caracteres, visibles o de control. La función `len()` devuelve **la longitud en caracteres** de una cadena. Da igual el tipo de caracteres que tenga la cadena: emojis, letras acentuadas, letras normales, números... Cada carácter cuenta como 1
 
