@@ -1778,13 +1778,12 @@ En esta animación se muestra el funcionamiento:
 
 ## Posicionando el cursor
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 El cursor lo podemos colocar en **cualquier posición de la pantalla**. Esto es muy útil para hacer interfaces bonitas, y crear animaciones de elementos que se mueven por la pantalla
 
-Supongamos que queremos llevar el cursor al punto (x,y) de la pantalla. Recordemos que el origen está en el punto (1,1), situado en la parte superior izquierda de la pantalla. Para hacerlo tenemos que usar el siguiente código ANSI: `\x1b[y;xf`. Observa que primer se especifica la **línea** (y) y luego la **columna** (x)
+Supongamos que queremos llevar el cursor al punto (x,y) de la pantalla. Recordemos que el origen está en el punto (1,1), situado en la parte superior izquierda de la pantalla. Para hacerlo tenemos que usar el siguiente código ANSI: `\x1b[y;xf`. Observa que primero se especifica la **línea** (y) y luego la **columna** (x)
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Para hacer los comandos ANSI **más legibles**, a partir de ahora definimos primero el carácter de escape como:
  
