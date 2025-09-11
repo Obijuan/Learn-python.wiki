@@ -641,9 +641,6 @@ Este es el resultado:
 
 ## El buffer de salida
 
-🚧 TODO 🚧  
-(DEBUG)
-
 La impresiones de mensajes en la pantalla se realizan a través del **sistema operativo**. La instrucción `print` envía la cadena de caracteres al sistema operativo, y éste la procesa **carácter a carácter**. Pero en vez de imprimir carácter a carácter, el sistema operativo los almacena en un **buffer**
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-03-buffer.svg)   
@@ -659,6 +656,10 @@ Así, el **carácter de control** `\n` tiene 2 funciones. Por un lado provoca qu
 El buffer también se vacía, y se vuelca en la pantalla, cuando recibe la orden **flush**
 
 ## El parámetro flush
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 En cualquier momento, sin necesidad de que llegue un carácter `\n`, si se hace un **print** con el parámetro `flush` a `True`, se vuelca el buffer en la pantalla (y se vacía)
 
