@@ -1682,10 +1682,6 @@ print()
 
 ## Ocultando/Mostrando el cursor
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Normalmente el cursor se muestra en la consola. Esto es interesante para la introducción de datos. Moviendo el cursor podemos editar la información que introducimos, borrarla, actualizarla... Sabemos en todo momento dónde se escribirá el siguiente carácter
 
 Sin embargo en aplicaciones donde se muestra información en la pantalla el cursor puede estorbar. Esto ya lo hemos padecido al probar las animaciones. El cursor aparece, y es bastante molesto
@@ -1781,6 +1777,10 @@ En esta animación se muestra el funcionamiento:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-07-cursor-on-off.gif)  
 
 ## Posicionando el cursor
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 El cursor lo podemos colocar en **cualquier posición de la pantalla**. Esto es muy útil para hacer interfaces bonitas, y crear animaciones de elementos que se mueven por la pantalla
 
