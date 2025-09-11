@@ -1054,10 +1054,6 @@ El método **decode()** es el contrario a **encode()**. Convierte una cadena de 
 
 # Métodos de cadena
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Cuando definimos una cadena, bien literal o bien mediante una variable de tipo `str`, disponemos de una serie de **métodos** para crear cadenas nuevas a partir de ellas
 
 Por ejemplo, si tenemos la cadena "hola", podemos obtener su correspondiente cadena en mayúsculas aplicando directamente el método `upper()`. Desde el intérprete de python lo probamos fácilmente:
@@ -1122,6 +1118,11 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/string-methods-02.png)  
 
 # Slice: Extrayendo subcadenas a partir de las posiciones
+
+🚧 TODO 🚧  
+(DEBUG)
+
+
 
 Cuando definimos cadenas, podemos acceder fragmentos de ellas, con caracteres contiguos. El fragmento más pequeño posible es un único carácter
 
