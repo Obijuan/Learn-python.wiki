@@ -82,6 +82,10 @@
 
 🚧 TODO 🚧
 
+
+🚧 TODO 🚧
+(DEBUG)
+
 Empezamos nuestra aventura de **programar en python**. Pero antes, veremos primero algunos **conceptos fundamentales**, que nos pondrán en contexto
 
 ## La consola
