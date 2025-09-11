@@ -3088,6 +3088,8 @@ El módulo [Curses](https://docs.python.org/es/3/howto/curses.html#curses-howto)
 
 Nos permite crear ventanas, imprimir en diferentes posiciones, borrar la pantalla, imprimir con colores... sin necesidad de saber nada de los códigos ANSI
 
+## Puesta en marcha
+
 🚧 TODO 🚧  
 (DEBUG)
 
