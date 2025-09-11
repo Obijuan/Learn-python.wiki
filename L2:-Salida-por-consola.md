@@ -1187,10 +1187,6 @@ En esta **animación** se muestra en funcionamiento:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-02-hola-anim.gif)  
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 También es posible acceder a los caracteres **en orden inverso**. El índice -1 se refiere al último carácter, el -2 al penúltimo y así sucesivamente
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-03-hola.svg)  
@@ -1234,6 +1230,10 @@ IndexError: string index out of range
 Por ello, siempre que se accede a la lectura de un carácter, hay que asegurarse que el índice está dentro del rango
 
 ## Acceso a subcadenas
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 Dada una cadena podemos obtener una subcadena dentro de ella aportando los índices del carácter inicial (`i`) y final (`f`) usando la notación `cadena[i:f]`. Las subcadena extraida se denomina `slice` (rodaja). En este ejemplo partimos de la cadena `HOLA🙂` y obtenemos la subcadena `HO`, que contiene solo los dos primeros caracteres
 
