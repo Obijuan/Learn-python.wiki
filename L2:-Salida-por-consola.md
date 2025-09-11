@@ -1355,9 +1355,6 @@ Las pantallas de texto tienen típicamente un tamaño de 80 x 24: 24 líneas de 
 
 El cursor se lleva a la posición de origen (1,1) mediante el comando `ESC[H`. En este ejemplo se imprime el carácter '🙂' en la posición (1,1). Previamente se imprime la cadena "HOLA...". Antes de ejecutar el programa se presiona varias veces la tecla enter para que salgan unos cuantos prompts del sistema operativo y comprobar que efectivamente se imprime en home
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Tras la impresión, el programa termina, el cursor pasa a la siguiente linea y el sistema operativo imprime otro prompt en la posición actual del cursor
 
 * **Fichero**: 20-ansi-home.py
@@ -1397,6 +1394,9 @@ print(HOME, end='', flush=True)
 ```
 
 ## Borrando la pantalla
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Para borrar la pantalla hay que usar 2 comandos ANSI. Con el primero se borra lo que hay desde el cursor hacia abajo, y desde el cursor hacia arriba. Pero la posición del cursor se queda donde está. Por ello aplicamos luego un HOME. Así logramos que se borre la pantalla y el cursor se posicione en el origen (1,1)
 
