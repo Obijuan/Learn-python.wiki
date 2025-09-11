@@ -1433,9 +1433,6 @@ El color de los mensajes impresos también se puede cambiar. Es lo que se denomi
 
 Con el código ansi **DEFAULT** se vuelve a los atributos originales, los que trae el terminal al arrancar
 
-🚧 TODO 🚧  
-(DEBUG)
-
 * **Fichero**: 23-ansi-color-tinta.py
 
 ```python
@@ -1522,6 +1519,9 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-04-color-tinta.png)  
 
 ## Cambiando el color del fondo
+
+🚧 TODO 🚧  
+(DEBUG)
 
 En este ejemplo se cambia el color del fondo. Los códigos ANSI se van acumulando, por eso los programas cada vez son más grandes
 
