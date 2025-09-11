@@ -794,9 +794,6 @@ A
 >>>
 ```
 
-🚧 TODO 🚧  
-(DEBUG)
-
 En este ejemplo utilizamos el carácter especial `\b` para generar una animación de una cuenta atrás desde 3 hasta 0. Antes de imprimir un dígito se imprime el carácter de retroceso `\b` para que el cursor retroceda un carácter y el siguiente número se sobreescriba sobre el anterior
 
 * **Fichero**: 14-print-countdown.py 
@@ -833,6 +830,10 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/print-07-countdown-anim.gif)  
 
 ## Cadenas crudas (raw)
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 Las **cadenas crudas** (raw) ignoran el carácter de espape `\` y lo tratan como un carácter normal. Se identifican mediante el prefijo `r` al comienzo de la cadena. Por ejemplo, vamos a imprimir la cadena cruda `r'\n'`:
 
