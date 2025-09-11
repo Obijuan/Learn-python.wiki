@@ -313,10 +313,6 @@ Este es el resultado:
 
 ## Cadenas multilíneas
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Existe otra manera de imprimir mensajes multilinea, utilizando como delimitador 3 comillas simples (`"""`). Las cadenas delimitadas de esa forma pueden contener directamente varias líneas, sin tener que poner explícitamente el carácter `\n`
 
 Este es un ejemplo de cadena multilínea
@@ -405,6 +401,10 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/cadenas-04-Ej-06.png)  
 
 ## Cadenas formateadas
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 Las cadenas formateadas nos permiten crear una cadena a partir de **variables**. Estas variables se meten dentro de la propia cadena como **parámetros**. Las cadenas formateadas comienzan por `f"` o `f'`
 
