@@ -2757,10 +2757,6 @@ Si el módulo está bien instalado, el VSCode no nos mostrará ningún error y p
 
 ## Importando con otro nombre
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 El nombre del módulo que se importa a veces es muy largo (como `colorama`), o tiene un nombre raro. La instrucción `import` nos permite modificar el nombre de lo que se importa utilizando el comando `as`
 
 Así, por ejemplo, nos puede interesar denotar el módulo `colorama` simplemente como `col`, que es más rápido de escribir. Tendríamos que hacer esto:
@@ -2796,7 +2792,11 @@ print("────────────────────────�
 
 ## Atributos de estilo
 
-El texto puede tener 3 tipos de atributos: Normal, Brillante y apagado. Se accede a ellos a través del objeto `Style`. Esto son los valores que puede tener:
+🚧 TODO 🚧  
+(DEBUG)
+
+
+El texto puede tener 3 tipos de atributos: Normal, Brillante y apagado. Se accede a ellos a través del objeto `Style`. Estos son los valores que puede tener:
 
 | Estilo            | Descripción         |
 |-------------------|---------------------|
