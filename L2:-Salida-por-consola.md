@@ -1940,7 +1940,7 @@ El cursor, además de llevarlo a **POSICIONES ABSOLUTAS** con el comando anterio
 |  `ESC [nA`    | Cursor arriba n posiciones         |
 |  `ESC [nB`    | Cursor abajo n posiciones          |
 |  `ESC [nC`    | Cursor a la derecha n posiciones   |
-|  ´ESC [nD´    | Cursor a la izquierda n posiciones |
+|  `ESC [nD`    | Cursor a la izquierda n posiciones |
 
 En este programa de ejemplo se imprimen 5 puntos azules, pero utilizando cordenadas relativas. Se imprime el primer punto en una posición absoluta. Luego el siguiente punto 5 posiciones a la derecha. El tercero 5 posiciones abajo. El cuarto 8 posiciones a la izquierda y el último 2 posiciones hacia arriba
 
