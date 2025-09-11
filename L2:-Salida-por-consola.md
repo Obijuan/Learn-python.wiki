@@ -2583,7 +2583,7 @@ Lo ideal sería agrupar todas esas definiciones en **un módulo** que se puedies
 🚧 TODO 🚧  
 (DEBUG)
 
-Esa es precisamente la idea de **Módulo**: Un conjunto de erramientas de programación (funciones, constantes...) que se pueden utilizar dentro de nuestros programas. Lo que se quiere es **reutilizar** el código. Así es todo más fácil de mantener, y mucho más legible
+Esa es precisamente la idea de **Módulo**: Un conjunto de herramientas de programación (funciones, constantes...) que se pueden utilizar dentro de nuestros programas. Lo que se quiere es **reutilizar** el código. Así es todo más fácil de mantener, y mucho más legible
 
 En esta sección vamos a crear **nuestro propio módulo ansi.py**, y lo vamos a utilizar desde otros ejemplos
 
