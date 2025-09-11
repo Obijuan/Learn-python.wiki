@@ -3123,6 +3123,39 @@ Al pulsar un botón la ventana se cierra y se puede ver el terminal que hay deba
 
 ## Imprimiendo en colores
 
+Para imprimir mensajes **en color** lo primero que hay que hacer es **inicializar** las funciones de colores, llamando a `start_color()`. Luego hay que crear un **atributo especial** que contiene el color del fondo y de la tinta. En la biblioteca curses se llaman "pares", y a cada uno de estos "pares" se le asigna un número
+
+Al llamar a la función `addstr()` de la ventana para imprimir el mensaje, hay que incluir el "par". El mensaje se imprimirá con esos atributos
+
+* **Fichero**: 41-curses-hello-color.py
+
+```python
+#!/usr/bin/env python3
+import curses
+
+# ────── Inicializacion
+stdscr = curses.initscr()
+
+# ── Inicializar los colores
+curses.start_color()
+
+# ── Definir el color '1' mediante su tinta y fondo
+curses.init_pair(1, curses.COLOR_WHITE, curses.COLOR_RED)
+
+# ── Imprimir un mensaje con el color definido ('1')
+stdscr.addstr("Holi...", curses.color_pair(1))
+
+# ── Esperar a que el usuario apriete una tecla
+stdscr.getch()
+
+# ── Terminar. Volver a la pantalla original del terminal
+curses.endwin()
+```
+
+Este es el resultado:
+
+(Pantallazo)
+
 🚧 TODO 🚧  
 (DEBUG)
 
