@@ -1395,9 +1395,6 @@ print(HOME, end='', flush=True)
 
 ## Borrando la pantalla
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Para borrar la pantalla hay que usar 2 comandos ANSI. Con el primero se borra lo que hay desde el cursor hacia abajo, y desde el cursor hacia arriba. Pero la posición del cursor se queda donde está. Por ello aplicamos luego un HOME. Así logramos que se borre la pantalla y el cursor se posicione en el origen (1,1)
 
 * **Fichero**: 22-ansi-cls.py
@@ -1431,6 +1428,9 @@ Cada vez que ejecutamos este programa se borra la pantalla y el cursor se sitúa
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-03-cls.png)  
 
 ## Cambiando el color del primer plano
+
+🚧 TODO 🚧  
+(DEBUG)
 
 El color de los mensajes impresos también se puede cambiar. Es lo que se denomina color del primer plano o **tinta**. En el siguiente programa de ejemplo se imprimen mensaje en los diferentes colores
 
