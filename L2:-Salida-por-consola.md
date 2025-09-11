@@ -73,6 +73,7 @@
   * [Uso de from ... import ...](#uso-de-from--import-)  
   * [Movimiento del cursor](#movimiento-del-cursor)  
 * [El módulo curses](#el-m%C3%B3dulo-curses)  
+  * [Puesta en marcha](#puesta-en-marcha)  
 * [Otros módulos ANSI](#otros-m%C3%B3dulos-ansi)  
 * [Conclusiones](#conclusiones)  
 * [Autor](#autor)  
@@ -3089,6 +3090,36 @@ El módulo [Curses](https://docs.python.org/es/3/howto/curses.html#curses-howto)
 Nos permite crear ventanas, imprimir en diferentes posiciones, borrar la pantalla, imprimir con colores... sin necesidad de saber nada de los códigos ANSI
 
 ## Puesta en marcha
+
+Este módulo trabaja con **ventanas virtuales**, que se dibujan en la terminal actual. Cada ventana tiene sus propias operaciones de borrado, impresión, etc...
+
+En este primer ejemplo vamos a crear una ventana nueva que ocupe el terminal completo, imprimimos un mensaje con los atributos actuales y terminanos. Para poder ver lo que ocurre en la nueva ventana creada, esperamos a que el usuario apriete una tecla
+
+* **Fichero**: 40-curses-hello-world.py
+
+```python
+#!/usr/bin/env python3
+import curses
+
+# ── Crear una ventana nueva, encima del terminal actual
+stdscr = curses.initscr()
+
+# ── Imprimir un mensaje
+stdscr.addstr("Holi...")
+
+# ── Esperar a que el usuario apriete una tecla
+stdscr.getch()
+
+# ── Terminar. Volver a la pantalla original del terminal
+curses.endwin()
+```
+
+Este es el resultado al ejecutamos. Observamos que inicialmente en el terminal hay información (se ha ejecutado previamente el comando `ls`). Al arrancar el programa aparece una ventana nueva encima del terminal. Esta ventana no tiene bordes y tiene el fondo negro. En ella se realiza la impresión de la cadena
+
+(Animación)  
+
+Al pulsar un botón la ventana se cierra y se puede ver el terminal que hay debajo de ella. No se ha perdido información   
+
 
 🚧 TODO 🚧  
 (DEBUG)
