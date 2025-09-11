@@ -3084,10 +3084,12 @@ Este es el **resultado**:
 
 # El módulo Curses
 
+El módulo [Curses](https://docs.python.org/es/3/howto/curses.html#curses-howto) forma parte de las bibliotecas estándares de python, y por tanto NO tiene que ser instalado de manera independiente (como Colorama, por ejemplo, que se instala a través de Pypi)
+
+Nos permite crear ventanas, imprimir en diferentes posiciones, borrar la pantalla, imprimir con colores... sin necesidad de saber nada de los códigos ANSI
+
 🚧 TODO 🚧  
 (DEBUG)
-
-* * [Curses](https://docs.python.org/es/3/library/curses.html). Crear interfaces de texto interactivas en la terminal, gestionando ventanas, colores, teclado y pantalla de forma eficiente  
 
 # Otros módulos ANSI
 
