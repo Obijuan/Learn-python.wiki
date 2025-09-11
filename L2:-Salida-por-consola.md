@@ -1352,13 +1352,13 @@ Las pantallas de texto tienen típicamente un tamaño de 80 x 24: 24 líneas de 
 
 ## Cursor a Home
 
-🚧 TODO 🚧  
-(DEBUG)
-
 
 El cursor se lleva a la posición de origen (1,1) mediante el comando `ESC[H`. En este ejemplo se imprime el carácter '🙂' en la posición (1,1). Previamente se imprime la cadena "HOLA...". Antes de ejecutar el programa se presiona varias veces la tecla enter para que salgan unos cuantos prompts del sistema operativo y comprobar que efectivamente se imprime en home
 
-Tras la impresión, el programa termina, el cursor pasa a la siguiente linea e imprime otro prompt
+🚧 TODO 🚧  
+(DEBUG)
+
+Tras la impresión, el programa termina, el cursor pasa a la siguiente linea y el sistema operativo imprime otro prompt en la posición actual del cursor
 
 * **Fichero**: 20-ansi-home.py
 
