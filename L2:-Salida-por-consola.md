@@ -190,14 +190,14 @@ Para ejecutarlo hay que escribir `./02-hola-mundo.py`
 
 # Cadenas de caracteres
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Los programas se comunican con el usuario mediante el envío de **mensajes** a la salida estándar, que se muestran en la consola de salida, en la posición del **cursor**. Estos mensajes de texto están compuestos por **caracteres**
 
 Los caracteres se dividen en dos grandes grupos: **caracteres visibles** y **caracteres de control**
 
 ## Caracteres visibles
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Los **caracteres visibles** son los que el usuario puede leer. Se trata de **Letras** (Mayúsculas y minúsculas), **Dígitos** (0-9), signos de puntuación (punto, punto y coma, dos puntos, paréntesis...), símbolos para operaciones (más, menos, asterisco...), etc. Los emoticonos también son caracteres válidos, así como el resto de caracteres gráficos
 
