@@ -1782,9 +1782,6 @@ El cursor lo podemos colocar en **cualquier posición de la pantalla**. Esto es 
 
 Supongamos que queremos llevar el cursor al punto (x,y) de la pantalla. Recordemos que el origen está en el punto (1,1), situado en la parte superior izquierda de la pantalla. Para hacerlo tenemos que usar el siguiente código ANSI: `\x1b[y;xf`. Observa que primero se especifica la **línea** (y) y luego la **columna** (x)
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Para hacer los comandos ANSI **más legibles**, a partir de ahora definimos primero el carácter de escape como:
  
 ```python
@@ -1932,6 +1929,9 @@ Este es el **resultado**:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-08-cursor-locate.gif)  
 
 ## Desplazando el cursor
+
+🚧 TODO 🚧  
+(DEBUG)
 
 El cursor, además de llevarlo a **POSICIONES ABSOLUTAS** con el comando anterior, lo podemos mover relativamente en las cuatro direcciones: Arriba, Abajo, derecha e izquierda.  Los comandos para estos movimientos son los mostrados en la tabla:
 
