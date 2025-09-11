@@ -531,9 +531,6 @@ Sin embargo, hay muchas otras funciones que se encuentran en **módulos** separa
 
 ## La función sleep
 
-🚧 TODO 🚧  
-(DEBUG)
-
 En el módulo `time` hay varias funciones definidas. Una de ellas es `sleep(n)` que nos permite **hacer una pausa** de `n` segundos. Para utilizarla importamos el módulo `time` con `import time`. Para acceder a **sleep** utilizamos la notación `time.sleep()`
 
 En este ejemplo se imprimen 4 cadenas "Hola", a razón de una por segundo
@@ -576,6 +573,10 @@ En esta **animación** se muestra el resultado
 
 
 # La función PRINT
+
+
+🚧 TODO 🚧  
+(DEBUG)
 
 La función **print** ya la conocemos y la hemos estado usando en los ejemplos anteriores. Vamos a analizar qué otros parámetros tiene
 
