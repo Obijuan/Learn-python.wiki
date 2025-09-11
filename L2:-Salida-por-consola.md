@@ -3086,14 +3086,15 @@ Este es el **resultado**:
 🚧 TODO 🚧  
 (DEBUG)
 
+* * [Curses](https://docs.python.org/es/3/library/curses.html). Crear interfaces de texto interactivas en la terminal, gestionando ventanas, colores, teclado y pantalla de forma eficiente  
+
 # Otros módulos ANSI
 
-Existe muchos módulos python, instalables como paquetes a través de PyPi, que nos permiten trabajar con código ANSI para hacer ventanas de texto, diálogos de entrada, animaciones, menús...
+Existe muchos módulos python, instalables como paquetes a través de PyPi, que nos permiten trabajar con códigos ANSI para hacer ventanas de texto, diálogos de entrada, animaciones, menús...
 
 Aquí se resumen algunos:
 
 * [Termcolor](https://pypi.org/project/termcolor/). Módulo básico para Imprimir texto con colores y estilos. Similar a Colorama
-* [Curses](https://docs.python.org/es/3/library/curses.html). Crear interfaces de texto interactivas en la terminal, gestionando ventanas, colores, teclado y pantalla de forma eficiente  
 * [Blessed](https://pypi.org/project/blessed/). Módulo avanzado que permite manejar colores, estilos de texto, posicionamiento del cursor, detección de teclas y redimensionamiento de ventana de forma portátil y sencilla
 * [Urwid](https://urwid.org/index.html). Crear interfaces de usuario completas, con widgets, manejo de eventos y layouts complejos  
 * [Prompt_toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit). Construcción de aplicaciones avanzadas e interactivas en la línea de comandos
