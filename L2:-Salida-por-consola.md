@@ -2084,9 +2084,6 @@ En la siguiente tabla se muestran los dos códigos para estas operaciones
 | `ESC [s`      | Guardar la posición del cursor   |
 | `ESC [u`      | Recuperar la posición del cursor |
 
-🚧 TODO 🚧  
-(DEBUG)
-
 En este ejemplo se imprimen 4 fotogramas (de 4 caracteres cada uno) para realizar la animación de la bola. Para cada fotograma se recupera la posición del cursor donde imprimir el fotograma. Esta posición se ha grabado al comienzo
 
 * **Fichero**: 29-ansi-cursor-save-load.py
@@ -2231,6 +2228,9 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-10-cursor-save-load.gif)  
 
 ## Borrando una linea
+
+🚧 TODO 🚧  
+(DEBUG)
 
 Para borrar una línea se utiliza el comando `ESC[nK`, donde `n` es un parámetro que puede valer `0`, `1` ó `2`. En esta tabla se resume lo que hace cada código:
 
