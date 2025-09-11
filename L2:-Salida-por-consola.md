@@ -2679,9 +2679,6 @@ DEFAULT = ESC + '[0m'
 
 ## Usando el módulo ansi
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Para utilizar un módulo basta con emplear la instrucción `import` que ya conocemos, y escribir el nombre del módulo. Los módulos siempre estarán en un fichero python, con extensión .py. Pero al utilizar `import` no hace falta poner la extensión
 
 Así, para utilizar nuestro módulo desde un programa bastará con incluir la instrucción 
@@ -2715,7 +2712,10 @@ print()
 print(ansi.DEFAULT, end='', flush=True)
 ```
 
-El resultado es el esperado. Si el fichero `ansi.py` está en el mismo directorio que el ejemplo, lo ejecutamos normalmente como ya sabemo y veremos la salida con normalidad
+🚧 TODO 🚧  
+(DEBUG)
+
+El resultado es el esperado. Si el fichero `ansi.py` está en el mismo directorio que el ejemplo, lo ejecutamos normalmente como ya sabemos. Y obtenemos el resultado esperado
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/miansi-01.png)  
 
