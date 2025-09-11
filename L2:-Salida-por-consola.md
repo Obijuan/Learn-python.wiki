@@ -196,9 +196,6 @@ Los caracteres se dividen en dos grandes grupos: **caracteres visibles** y **car
 
 ## Caracteres visibles
 
-🚧 TODO 🚧  
-(DEBUG)
-
 Los **caracteres visibles** son los que el usuario puede leer. Se trata de **Letras** (Mayúsculas y minúsculas), **Dígitos** (0-9), signos de puntuación (punto, punto y coma, dos puntos, paréntesis...), símbolos para operaciones (más, menos, asterisco...), etc. Los emoticonos también son caracteres válidos, así como el resto de caracteres gráficos
 
 Agrupando los caracteres construimos los **mensajes de texto**. Cuando los delimitamos por comillas dobles (`"`) o simples (`''`) obtenemos las **cadenas de caracteres**
@@ -225,6 +222,9 @@ Esta es la **salida** en la **consola integrada** del Visual Code:
 Observamos que cada cadena literal se ha impreso en la consola en **líneas diferentes**
 
 ## Caracteres de control
+
+🚧 TODO 🚧  
+(DEBUG)
 
 El otro grupo de caracteres son los de **control**, que NO están asociados a una representación gráfica, sino a una **acción de control** de la consola de salida. Estos caracteres, cuando se envían a la consola de salida, modifican su comportamiento
 
