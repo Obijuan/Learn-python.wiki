@@ -3081,14 +3081,10 @@ Aquí se resumen algunos:
 * [Curses](https://docs.python.org/es/3/library/curses.html). Crear interfaces de texto interactivas en la terminal, gestionando ventanas, colores, teclado y pantalla de forma eficiente  
 * [Blessed](https://pypi.org/project/blessed/). Módulo avanzado que permite manejar colores, estilos de texto, posicionamiento del cursor, detección de teclas y redimensionamiento de ventana de forma portátil y sencilla
 * [Urwid](https://urwid.org/index.html). Crear interfaces de usuario completas, con widgets, manejo de eventos y layouts complejos  
-
-(DEBUG)  
-🚧 TODO 🚧
-
-* prompt_toolkit
-* textual (👍)
-* npyscreen
-* asciimatics (👍)
+* [Prompt_toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit). Construcción de aplicaciones avanzadas e interactivas en la línea de comandos
+* [Textual](https://textual.textualize.io): Entorno para el desarrollo rápido de aplicaciones visuales en modo texto
+* [npyscren](https://npyscreen.readthedocs.io/introduction.html): Creación rápida de interfaces gráfcas en modo texto
+* [ascimatics](https://asciimatics.readthedocs.io/en/stable/): Creación de animaciones ASCII    
 
 # Enlaces
 * [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)   
