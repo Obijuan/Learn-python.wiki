@@ -1119,11 +1119,6 @@ Este es el resultado:
 
 # Slice: Extrayendo subcadenas a partir de las posiciones
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
-
 Cuando definimos cadenas, podemos acceder a fragmentos de ellas, con caracteres contiguos. El fragmento más pequeño posible es un único carácter
 
 ## Acceso a caracteres individuales
@@ -1192,7 +1187,11 @@ En esta **animación** se muestra en funcionamiento:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-02-hola-anim.gif)  
 
-También es posible acceder a los caracteres en orden inverso. El índice -1 se refiere al último carácter, el -2 al penúltimo y así sucesivamente
+🚧 TODO 🚧  
+(DEBUG)
+
+
+También es posible acceder a los caracteres **en orden inverso**. El índice -1 se refiere al último carácter, el -2 al penúltimo y así sucesivamente
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/slice-03-hola.svg)  
 
