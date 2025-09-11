@@ -902,9 +902,6 @@ Puedes encontrar más información sobre el código ASCII en el apartado [Códig
 
 ## Conversión a hexadecimal
 
-🚧 TODO 🚧  
-(DEBUG)
-
 La función **print**, por defecto, imprime los números en **formato decimal**. Así por ejemplo, si inicializamos la variable con el valor `0xFF` (que es 255 en decimal), y luego la imprimimos con print, se obtiene el valor `255`
 
 ```python
@@ -929,7 +926,10 @@ En los ejemplos de las siguientes secciones necesitamos **mostrar números en he
 >>>
 ```
 
-* Por otro lado se puede untilizar **cadenas f**. Tras el nombre de la variable a imprimir, se pueden colocar el sufijo `:x`, que significa que se imprima el valor en hexadecimal. Si se utiliza el sufijo `:X` (x en mayúsculas) se imprime el número en hexadecimal pero utilizando caracteres en mayúsculas. Con este método no se imprime el prefijo `0x`
+🚧 TODO 🚧  
+(DEBUG)
+
+* Por otro lado se pueden utilizar **cadenas f**. Tras el nombre de la variable a imprimir, se pueden colocar el sufijo `:x`, que significa que se imprima el valor en hexadecimal. Si se utiliza el sufijo `:X` (x en mayúsculas) se imprime el número en hexadecimal pero utilizando caracteres en mayúsculas. Con este método no se imprime el prefijo `0x`
 
 ```python
 >>> var1 = 255
