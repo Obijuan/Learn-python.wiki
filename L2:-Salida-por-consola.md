@@ -2369,9 +2369,6 @@ Este es el resultado:
 
 ## Borrando parcial de la pantalla
 
-🚧 TODO 🚧  
-(DEBUG)
-
 La pantalla también se puede borrar total o parcialmente. El comando es `ESC[nJ`, donde `n` puede valer `0`, `1` ó `2`. Cuando vale `2` se borra la pantalla completamente (CLEAR) aunque la posición del cursor no se modifica (por eso no lo llamamos CLS)
 
 En esta tabla se resumen los comandos de borrado de pantalla:
@@ -2577,6 +2574,10 @@ En esta tabla se resumen todos los códigos ANSI que hemos visto
 
 
 # Mi módulo ANSI
+
+🚧 TODO 🚧  
+(DEBUG)
+
 
 En los ejemplos que hemos visto en la sección anterior, se definen los **comandos ANSI** y luego se **usan**. El problema está en que hay que definirlos para cada uno de los programas que tenemos. Es decir, que hay que estar haciendo un "copy" y "paste" todo el rato
 
