@@ -783,10 +783,6 @@ En la siguiente **tabla** se definen algunos de los **caracteres especiales**:
 | `\b`        |  `\b`                   | Backspace: Retroceso del cursor |
 
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Utilizando el carácter `\` también podemos definir cualquier otro carácter por su **código**. Por ejemplo, el carácter `A` tiene asignado el código 0x41. También lo podemos especificar como `\x41`. Así, el comando `print('\x41')` imprime el carácter `A` en la consola:
 
 ```python
@@ -798,7 +794,10 @@ A
 >>>
 ```
 
-En este ejemplo utilizamos el caraćter especial `\b` para generar una animación de una cuenta atrás desde 3 hasta 0. Antes de imprimir un dígito se imprime el carácter de retroceso `\b` para que el cursor retroceda un carácter y el siguiente número se sobreescriba sobre el anterior
+🚧 TODO 🚧  
+(DEBUG)
+
+En este ejemplo utilizamos el carácter especial `\b` para generar una animación de una cuenta atrás desde 3 hasta 0. Antes de imprimir un dígito se imprime el carácter de retroceso `\b` para que el cursor retroceda un carácter y el siguiente número se sobreescriba sobre el anterior
 
 * **Fichero**: 14-print-countdown.py 
 
