@@ -1930,9 +1930,6 @@ Este es el **resultado**:
 
 ## Desplazando el cursor
 
-🚧 TODO 🚧  
-(DEBUG)
-
 El cursor, además de llevarlo a **POSICIONES ABSOLUTAS** con el comando anterior, lo podemos mover relativamente en las cuatro direcciones: Arriba, Abajo, derecha e izquierda.  Los comandos para estos movimientos son los mostrados en la tabla:
 
 | Código ANSI | Descripción                        |
@@ -2077,6 +2074,9 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/ansi-09-cursor%20desplaz.gif)  
 
 ## Guardando/recuperando la posición del cursor
+
+🚧 TODO 🚧  
+(DEBUG)
 
 La posición en la que está el cursor se puede **guardar** para recuperarla en cualquier momento con la operación de **restaurar**
 
