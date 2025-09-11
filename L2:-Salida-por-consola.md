@@ -2712,9 +2712,6 @@ print()
 print(ansi.DEFAULT, end='', flush=True)
 ```
 
-🚧 TODO 🚧  
-(DEBUG)
-
 El resultado es el esperado. Si el fichero `ansi.py` está en el mismo directorio que el ejemplo, lo ejecutamos normalmente como ya sabemos. Y obtenemos el resultado esperado
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/miansi-01.png)  
@@ -2724,6 +2721,9 @@ Si el fichero ansi.py NO está en el mismo directorio, en el VSCode veremos que 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/miansi-02.png)  
 
 # Módulo Colorama
+
+🚧 TODO 🚧  
+(DEBUG)
 
 El módulo [Colorama](https://pypi.org/project/colorama/) contiene las definiciones de algunos códigos ANSI, y funciones para su utilización. Es similar al módulo ansi que hemos creado, pero de utilización más sencilla para el posicionamiento del cursor. Al estar disponible en [pypi](https://pypi.org/) se puede instalar fácilmente como paquete
 
