@@ -866,15 +866,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 # Codificación de caracteres
 
-🚧 TODO 🚧  
-(DEBUG)
-
-
 Los humanos usamos los **caracteres** para construir palabras y frases. Para nosotros son **símbolos gráficos**, que podemos escribir sobre superficies como papel, pizarra, etc... Sin embargo, los ordenadores sólo trabajan internamente con **números**. Todo, absolutamente todo, se tiene que convertir a números para que los ordenadores lo procesen. Las imágenes son números. Los sonidos son números. Las aplicaciones son números... **¡los caracteres son números!**
 
 Esta representación de caracteres mediante números la llamamamos **codificación**. ¿Qué número le corresponde a cada carácter? Depende del **sistema de codificación** empleado. Se han creado muchos a lo largo de la historia de la informática, pero actualmente hay un estándard internacional adoptado por todos: [el unicode](https://es.wikipedia.org/wiki/Unicode)  
 
 ## Unicode
+
+🚧 TODO 🚧  
+(DEBUG)
 
 El estándard [unicode](https://es.wikipedia.org/wiki/Unicode) define más de **medio millón de símbolos**. Incluye los caracteres de todas las lenguas, números, símbolos matemáticos, emoticonos, símbolos para dibujar recuadros...
 
