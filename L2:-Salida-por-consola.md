@@ -3211,10 +3211,7 @@ curses.endwin()
 
 Este es el resultado, en un terminal externo:
 
-(Dibujo)  
-
-🚧 TODO 🚧  
-(DEBUG)
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/curses-03-cursor-on-off.gif)  
 
 ## Cambiando la posicion del cursor
 
