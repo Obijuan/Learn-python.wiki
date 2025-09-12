@@ -3162,6 +3162,10 @@ Este es el resultado. Se muestra en un terminal externo
 
 El estado del cursor (visible/no visible) se modifica con la función `curses.curs_set(n)`, donde `n` determina el estado. Si vale 0 el cursor está **oculto**. Si vale `2` el cursor se muestra totalmente (como un bloque cuadrado)
 
+En este programa de ejemplo se muestran dos mensajes que indican el estado del cursor. Primero se imprime uno, se espera un poco y luego se imprime otro. La impresión en la ventana NO aparece inmediatamente en la ventana, sino que se almacena en un buffer interno. Cuando se llama a la función `curses.refres()` es cuando se produce el volcado y se muestra el mensaje
+
+La biblioteca curses lo hace así por temas de eficiencia. En los ejemplos anteriores no lo hemos tenido que hacer porque se refresca automáticamente si se invoca la función `getch()`
+
 * **Fichero**: 42-curses-cursor-on-off.py
 
 ```python
@@ -3214,6 +3218,8 @@ Este es el resultado, en un terminal externo:
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/curses-03-cursor-on-off.gif)  
 
 ## Cambiando la posicion del cursor
+
+
 
 🚧 TODO 🚧  
 (DEBUG)
