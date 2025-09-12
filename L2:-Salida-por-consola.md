@@ -3157,12 +3157,16 @@ Este es el resultado. Se muestra en un terminal externo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/curses-02-colores.png)  
 
+## Ocultando/visualizando el cursor
+
+🚧 TODO 🚧  
+(DEBUG)
+
 ## Cambiando la posicion del cursor
 
 🚧 TODO 🚧  
 (DEBUG)
 
-* Ocultando/visualizando el cursor
 * Borrando la pantalla
 
 # Otros módulos ANSI
