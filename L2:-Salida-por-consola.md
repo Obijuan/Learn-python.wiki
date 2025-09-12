@@ -3296,9 +3296,15 @@ Este es el resultado:
 
 ## Borrando la pantalla
 
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/curses-05-cls.gif)  
+
 🚧 TODO 🚧  
 (DEBUG)
 
+* Cambiando el color del fondo
 
 # Otros módulos ANSI
 
