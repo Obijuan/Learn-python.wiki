@@ -3152,14 +3152,15 @@ stdscr.getch()
 curses.endwin()
 ```
 
-Este es el resultado:
+Este es el resultado. Se muestra en un terminal externo
 
-(Pantallazo)
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/curses-02-colores.png)  
+
+# Cambiando la posicion del cursor
 
 🚧 TODO 🚧  
 (DEBUG)
 
-* Cambiando la posicion del cursor
 * Ocultando/visualizando el cursor
 * Borrando la pantalla
 
