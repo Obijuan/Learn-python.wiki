@@ -3157,7 +3157,7 @@ Este es el resultado. Se muestra en un terminal externo
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/curses-02-colores.png)  
 
-# Cambiando la posicion del cursor
+## Cambiando la posicion del cursor
 
 🚧 TODO 🚧  
 (DEBUG)
