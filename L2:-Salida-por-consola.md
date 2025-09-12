@@ -77,6 +77,7 @@
   * [Imprimiendo en colores](#imprimiendo-en-colores)  
   * [Ocultando/visualizando el cursor](#ocultandovisualizando-el-cursor)  
   * [Cambiando la posición del cursor](#cambiando-la-posicion-del-cursor)  
+  * [Borrando la pantalla](#borrando-la-pantalla-1)  
 * [Otros módulos ANSI](#otros-m%C3%B3dulos-ansi)  
 * [Conclusiones](#conclusiones)  
 * [Autor](#autor)  
