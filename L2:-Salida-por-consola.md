@@ -75,6 +75,7 @@
 * [El módulo curses](#el-m%C3%B3dulo-curses)  
   * [Puesta en marcha](#puesta-en-marcha)  
   * [Imprimiendo en colores](#imprimiendo-en-colores)  
+  * [Ocultando/visualizando el cursor](#ocultandovisualizando-el-cursor)  
   * [Cambiando la posición del cursor](#cambiando-la-posicion-del-cursor)  
 * [Otros módulos ANSI](#otros-m%C3%B3dulos-ansi)  
 * [Conclusiones](#conclusiones)  
