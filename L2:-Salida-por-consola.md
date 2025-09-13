@@ -95,7 +95,7 @@ Para hacer que los ejemplos sean más fáciles de entender, se introduce tambié
 
 En la última parte aprenderemos las bases de cómo se **cambian los colores** y cómo se **posiciona el cursor**. Lo haremos desde lo más básico: **códigos ANSI** y luego utilizaremos otros módulos de python que nos permiten generar salidas más complejas
 
-Ahora que ya sabemos manejar el VSCode... ¡Empezamos nuestra aventura de **programar en python**!. Vamos a primero a por los conceptos fundamentales
+Ahora que ya sabemos manejar el VSCode... ¡Empezamos nuestra aventura de **programar en python**!. Vamos primero a por los conceptos fundamentales
 
 ## La consola
 
