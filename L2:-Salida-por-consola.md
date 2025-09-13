@@ -3304,7 +3304,14 @@ Este es el resultado:
 🚧 TODO 🚧  
 (DEBUG)
 
-* Cambiando el color del fondo
+## Cambiando el color del fondo
+
+Este es el resultado
+
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/curses-06-background.gif)  
+
+🚧 TODO 🚧  
+(DEBUG)
 
 # Otros módulos ANSI
 
