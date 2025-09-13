@@ -65,6 +65,8 @@ Al ejecutarlo esto es lo que vemos:
 
 ![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L3/Images/func-01-barra-progreso.gif)  
 
+## Nuestra primera función
+
 🚧 TODO 🚧
 
 
