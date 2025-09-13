@@ -87,10 +87,15 @@
 
 # Introducción
 
-🚧 TODO 🚧
+Una parte esencial de los ordenadores es su capacidad para **mostrar** los resultados de los programas. Si un ordenador no tuviese ninguna forma de mostrar resultados, o transmitirlos a cualquier otro dispositivo, sería un dispositivo inútil. En este sesión nos centraremos en cómo funciona este mecanismos de **mostrar información al usuario**, que denominamos **consola de salida**
 
+Tras conocer sus fundamentos, empezaremos por lo más básico: mostrar mensajes en la pantalla. Profundizaremos en los conceptos implicados: cadenas de caracteres, caracteres, codificación, unicode...
 
-Empezamos nuestra aventura de **programar en python**. Pero antes, veremos primero algunos **conceptos fundamentales**, que nos pondrán en contexto
+Para hacer que los ejemplos sean más fáciles de entender, se introduce también el concepto de **módulo** y se presenta el **módulo time** que nos permite realizar esperas en segundos
+
+En la última parte aprenderemos las bases de cómo se **cambian los colores** y cómo se **posiciona el cursor**. Lo haremos desde lo más básico: **códigos ANSI** y luego utilizaremos otros módulos de python que nos permiten generar salidas más complejas
+
+Ahora que ya sabemos manejar el VSCode... ¡Empezamos nuestra aventura de **programar en python**!. Vamos a primero a por los conceptos fundamentales
 
 ## La consola
 
