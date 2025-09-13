@@ -8,8 +8,9 @@
   * Bola rebotando. Necesitamos condiciones...  Rebote lineal
   * Rebote en la pantalla completa
   * Dos bolas rebotando?
-* L3: Repeticiones. Condiciones. Excepciones
-* L4: Entrada estandar. ncurses
+* L3: Funciones y excepciones
+* L3: Repeticiones. Condiciones
+* L4: Entrada estandar
 
 ## Enlaces con información a leer
 
