@@ -16,7 +16,7 @@
 
 Nuestro objetivo es hacer programas más fáciles de entender, y más sencillos. Para lograrlo hay una serie de conceptos que tenemos que aprender. Uno de ellos es el de **función**
 
-Para entenderlo bien, vamos a hacer algunos ejemplos. Partimos de este primer ejemplo, que ya conocemos de la sesión anterior, en el que hacemos una **barra de progreso**
+Para entenderlo bien, vamos a hacer algunos ejemplos. Partimos de este primer ejemplo, que ya conocemos de la sesión anterior, en el que hacemos una **barra de progreso**. Pero como ya sabemos utilizar los código ANSI para cambiar el color, haremos que esta barra de progreso sea más estética, usando el carácter `█` para indicar que se ha dado un paso en el progreso. Y también cambiamos a color azul
 
 * **Fichero**: 01-print-progress.py
 
@@ -27,26 +27,38 @@ Para entenderlo bien, vamos a hacer algunos ejemplos. Partimos de este primer ej
 # ── Código original
 # ──────────────────────────────────────────────────────
 import time
+import ansi
 
-# ── Imprimir un carácter, sin salto de línea
-print('*', end='', flush=True)
+
+# ── Inicializar la pantalla
+print(ansi.CLS)
+print(ansi.CURSOR_OFF)
+
+print("Barra de progreso:")
+time.sleep(1)
+
+# ── Imprimir el caracter de la barra, en azul
+print(f'{ansi.BLUE}█{ansi.DEFAULT}', end='', flush=True)
 
 # ── Pausa
 time.sleep(1)
 
 # ── Lo mismo: Impresión + pausa
-print('*', end='', flush=True)
+print(f'{ansi.BLUE}█{ansi.DEFAULT}', end='', flush=True)
 time.sleep(1)
 
 # ── Impresión + pausa
-print('*', end='', flush=True)
+print(f'{ansi.BLUE}█{ansi.DEFAULT}', end='', flush=True)
 time.sleep(1)
 
 # ── Impresión + pausa
-print('*', end='', flush=True)
+print(f'{ansi.BLUE}█{ansi.DEFAULT}', end='', flush=True)
 time.sleep(1)
 
 print()
+
+# ── Llevar la pantalla al estado inicial
+print(ansi.CURSOR_ON)
 ```
 
 Al ejecutarlo esto es lo que vemos:
