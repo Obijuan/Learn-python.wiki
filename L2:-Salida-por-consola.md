@@ -3489,7 +3489,9 @@ Aquí se resumen algunos:
 
 # Conclusiones
 
-🚧 TODO 🚧
+Ya sabemos cómo **mostrar información en la consola**, y controlarla para establecer **colores** y la **posición** donde imprimir. Por el caminos hemos aprendido también a utilizar **cadenas** y **variables de tipo string**. También hemos adquirido la capacidad de construir nuestros propios **módulos**, y cómo usarlos desde nuestros programas. Esta capacidad es muy importante. Nos permite **modularizar** y **simplificar** nuestros programas
+
+Lo siguiente que necesitamos aprender, para seguir simplificando los programas, es agrupar trozos de código en **funciones**, para así fomentar la **reutilización**, y poder llevarnosla a otros módulos. Esto es lo que veremos en la siguiente sesión
 
 # Autor
 
