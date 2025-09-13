@@ -149,7 +149,7 @@ print()
 # ── Llevar la pantalla al estado inicial
 print(ansi.CURSOR_ON)
 ```
-stamo
+
 El resultado es el mismo que el del ejemplo anterior: una barra de progreso avanzando cada segundo, pero ahora ¡estamos reutilizando el código!. Si queremos sustituir el carácter por otro, sólo hay que hacerlo en un sitio. No hay que modificar nada del resto del código.
 
 También hemos mejorado en **legibilidad**. El código se entiende mejor, y es más fácil de leer y probar
