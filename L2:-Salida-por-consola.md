@@ -1,4 +1,4 @@
-<!-- TODO: Portada -->  
+![](https://github.com/Obijuan/Learn-python/blob/main/wiki/L2/Portada/portada.svg)  
 
 # Descripción
 
