@@ -154,13 +154,19 @@ El resultado es el mismo que el del ejemplo anterior: una barra de progreso avan
 
 También hemos mejorado en **legibilidad**. El código se entiende mejor, y es más fácil de leer y probar
 
+## Funciones anidadas
+
 🚧 TODO 🚧
 
+* Función progreso() -> Crea la barra de progreso y la ejecuta. Es una función que llama a otra función. Mismo ejemplo anterior, refactorizado con la nueva función
+
+* Funcion ansi.cls() --> Llevarla al módulo ansi
+* Funcion ansi.cursor_on()
+* Función ansi.curosr_off()
 
 -----
 🚧 TODO 🚧
 # TODO
-* Reutilización de código. Primero sin parámetros
 * Reutilización de código. Con parámetros
 * Tipos de parámetros
 * Funciones anónimas
