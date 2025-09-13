@@ -8,6 +8,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Reutilizacion del código](#reutilizaci%C3%B3n-de-c%C3%B3digo)  
+  * [Nuestra primera función](#nuestra-primera-funci%C3%B3n)  
 🚧 TODO 🚧
 
 # Introducción
