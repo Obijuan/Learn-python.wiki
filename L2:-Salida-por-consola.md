@@ -2,7 +2,7 @@
 
 # Descripción
 
-🚧 TODO 🚧
+Profundización en la **consola de salida** y en la forma de **imprimir mensajes** en ella. Aprenderemos a trabajar con **cadenas de texto** y a **controlar** la consola de salida para imprimir caracteres en **colores** y en cualquier parte de la pantalla. Utilización de los **módulos time** y **curses**
 
 # Contenido
 
